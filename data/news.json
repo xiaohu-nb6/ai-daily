@@ -1,7 +1,232 @@
 {
-  "updatedAt": "2026-11-29T09:48:23+08:00",
-  "edition": "2026-11-29",
+  "updatedAt": "2026-11-30T16:51:13+08:00",
+  "edition": "2026-11-30",
   "articles": [
+    {
+      "id": "auto-afab9a9b8f",
+      "title": "单年下线破百万台，图达通构筑物理AI“感知基座”",
+      "category": "industry",
+      "date": "2026-11-30",
+      "time": "16:31",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4091974287850114?f=rss",
+      "featured": false,
+      "tags": [
+        "智能体",
+        "多模态",
+        "机器人"
+      ],
+      "summary": "11月30日，图像级激光雷达解决方案提供商图达通（Seyond）宣布， 今年以来公司激光雷达产品下线量已突破100万台，创下成立以来首次单年破百万台的纪录 。",
+      "body": [
+        "11月30日，图像级激光雷达解决方案提供商图达通（Seyond）宣布， 今年以来公司激光雷达产品下线量已突破100万台，创下成立以来首次单年破百万台的纪录 。",
+        "与生产端的突破相呼应，图达通今年的出货表现同样亮眼。就在今年4月，公司达成了成立以来累计出货量突破100万台的里程碑；而仅2026年前三季度，其出货量就达到约71.98万台，已超过2025年全年的2倍。",
+        "供需两端的同步放量，意味着 图达通已经走过前期的产能爬坡与试点阶段，正式迈入全面商业化的新阶段 。"
+      ]
+    },
+    {
+      "id": "auto-63205131fc",
+      "title": "亚马逊推出AI驱动的文档和电子表格应用",
+      "category": "model",
+      "date": "2026-11-30",
+      "time": "16:30",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4091987383483017?f=rss",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "亚马逊正推出AI驱动的文字处理和电子表格应用，以与微软的产品展开竞争。这些新工具包括Quick Docs、Quick Sheets和Quick Slides，旨在适应用户的工作方式",
+      "body": [
+        "亚马逊正推出AI驱动的文字处理和电子表格应用，以与微软的产品展开竞争。这些新工具包括Quick Docs、Quick Sheets和Quick Slides，旨在适应用户的工作方式，并借助AI编码代理开发而成。该软件的商业版定价为每用户每月3至40美元。（财联社）"
+      ]
+    },
+    {
+      "id": "auto-c65ea451c6",
+      "title": "一座AI之城的真实进度条",
+      "category": "policy",
+      "date": "2026-11-30",
+      "time": "15:14",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4091917985036676?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "算力",
+        "政策"
+      ],
+      "summary": "距离2026世界机器人大会（WRC）和人形机器人运动会落幕，已经过去一段时间。赛事的热度退去，反而更适合冷静观察：那些赛道上的奔跑、展台上的演示，究竟给北京亦庄留下了什么？",
+      "body": [
+        "距离2026世界机器人大会（WRC）和人形机器人运动会落幕，已经过去一段时间。赛事的热度退去，反而更适合冷静观察：那些赛道上的奔跑、展台上的演示，究竟给北京亦庄留下了什么？",
+        "如果把视角拉高一点，会发现一个更有意思的现象：2026年被业界公认为人形机器人规模化落地的关键元年。",
+        "这一年，工信部在北京亦庄发布了我国首个覆盖全产业链的国家级标准体系——《人形机器人与具身智能标准体系（2026版）》，产业从“野蛮生长”转向“有据可依”。同样在这一年，亦庄“十五五”规划系统发布，明确提出建设“全域人工智能之城”。"
+      ]
+    },
+    {
+      "id": "auto-3433dcc167",
+      "title": "未来不远机器人创始人张翼：从做出来到卖出去 家庭具身智能的商业化拐点 | 36氪 2026WISE商业之王大会",
+      "category": "industry",
+      "date": "2026-11-30",
+      "time": "14:50",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4091888459037321?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "融资",
+        "机器人"
+      ],
+      "summary": "2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天",
+      "body": [
+        "2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新交还给具体的人和公司。",
+        "今年的WISE不再是传统意义上的行业峰会，而是一次对商业叙事的重新校准：从具身智能产业联盟成立、上中下游第一次坐进同一张桌子，到一人公司站上讲台、10后极客分享黑客松经验——我们希望呈现的不仅是趋势，更是那些在产业一线被反复验证过的答案。",
+        "接下来，36氪将以现场忠实的记录者身份，完整刻录这三天台上的声音——每一个被念到的名字，都值得被逐字记下。"
+      ]
+    },
+    {
+      "id": "auto-0749bb11ba",
+      "title": "硬氪首发丨上交系物理AI公司获蚂蚁、元璟领投数亿元，数据综合成本低于行业30%",
+      "category": "model",
+      "date": "2026-11-30",
+      "time": "13:33",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4091817594960259?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "智能体",
+        "多模态"
+      ],
+      "summary": "作者 | 邱晓芬 编辑 | 袁斯来 硬氪获悉，物理AI公司「RhOS」近期完成数亿元天使轮、Pre-A轮两轮融资。",
+      "body": [
+        "作者 | 邱晓芬 编辑 | 袁斯来 硬氪获悉，物理AI公司「RhOS」近期完成数亿元天使轮、Pre-A轮两轮融资。其中，天使轮由元璟资本领投，清流资本、无限基金SEE Fund、Implic Cap、上海交大菡源资产跟投；Pre-A轮由蚂蚁集团领投，拙朴投资跟投。",
+        "两轮资金将用于物理直觉模型研发、具身数据基础设施（Data Infra）的规模化建设，以及核心研发人才引入与场景验证。",
+        "「RhOS」是一家致力于构建机器人基础系统（Robot Foundation Systems）的物理AI公司，名称取自Robot（机器人）、Human（人类）、Object（物体）、Scene（场景）四类研究主体。"
+      ]
+    },
+    {
+      "id": "auto-724f794014",
+      "title": "“AI六小虎”三年考，谁在领跑？谁在掉队的路上？",
+      "category": "model",
+      "date": "2026-11-30",
+      "time": "12:54",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8222619.html",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "三年大考结束，谁在领跑？谁在掉队的路上？",
+      "body": [
+        "三年大考结束，谁在领跑？谁在掉队的路上？"
+      ]
+    },
+    {
+      "id": "auto-7b003155ff",
+      "title": "个人智能体第一场硬仗打响：带着「记忆」办事，字节“小豆”撕开新战局",
+      "category": "model",
+      "date": "2026-11-30",
+      "time": "12:54",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8222474.html",
+      "featured": false,
+      "tags": [
+        "智能体"
+      ],
+      "summary": "当AI开始替人打电话、盯价格、跑流程，大厂的竞争边界，已经从“抢占屏幕时间”推进到了“用户行动之前”。",
+      "body": [
+        "当AI开始替人打电话、盯价格、跑流程，大厂的竞争边界，已经从“抢占屏幕时间”推进到了“用户行动之前”。"
+      ]
+    },
+    {
+      "id": "auto-5ada7cc49f",
+      "title": "物理AI的落地拷问：场景很ready，技术未及格",
+      "category": "model",
+      "date": "2026-11-30",
+      "time": "11:55",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8222429.html",
+      "featured": false,
+      "tags": [
+        "机器人"
+      ],
+      "summary": "当具身AI智能火了两年、Demo满天飞之后，一个更尖锐的问题摆在面前：在真实场景里，它到底能不能干活？",
+      "body": [
+        "当具身AI智能火了两年、Demo满天飞之后，一个更尖锐的问题摆在面前：在真实场景里，它到底能不能干活？"
+      ]
+    },
+    {
+      "id": "auto-687533ccda",
+      "title": "DeepSeek把大模型成本账摊到聊天框里",
+      "category": "model",
+      "date": "2026-11-30",
+      "time": "11:54",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8220874.html",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "算力"
+      ],
+      "summary": "DeepSeek开始向C端用户展示对话算力成本账单。",
+      "body": [
+        "DeepSeek开始向C端用户展示对话算力成本账单。"
+      ]
+    },
+    {
+      "id": "auto-af92fc6efc",
+      "title": "人形机器人与太空的十五年：在地球上寻找答案",
+      "category": "model",
+      "date": "2026-11-30",
+      "time": "10:30",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8222352.html",
+      "featured": false,
+      "tags": [
+        "机器人"
+      ],
+      "summary": "11月25日，神舟二十四号将三名航天员送入太空，一天后，一台俄罗斯人形机器人也抵达了国际空间站。鲜为人知的是，今天蓬勃发展的人形机器人产业，与十五年前的航天研究有着密切联系。",
+      "body": [
+        "11月25日，神舟二十四号将三名航天员送入太空，一天后，一台俄罗斯人形机器人也抵达了国际空间站。鲜为人知的是，今天蓬勃发展的人形机器人产业，与十五年前的航天研究有着密切联系。"
+      ]
+    },
+    {
+      "id": "auto-38878b5c6f",
+      "title": "36氪首发丨药物化学博士做量子芯片，获国富量子等投资，已握数千万元订单",
+      "category": "industry",
+      "date": "2026-11-30",
+      "time": "09:48",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4091597237975682?f=rss",
+      "featured": false,
+      "tags": [
+        "算力",
+        "政策",
+        "融资"
+      ],
+      "summary": "图源/企业 本文约 3100 字，建议阅读 8 分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，量子计算芯片公司高维量芯（QubeChip）已完成首轮数千万元融资",
+      "body": [
+        "图源/企业 本文约 3100 字，建议阅读 8 分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，量子计算芯片公司高维量芯（QubeChip）已完成首轮数千万元融资，此轮融资由产业资本国富量子（0290.HK）领投，晶凯资本、浩数资本、睿鸿量研等跟投。资金将主要用于商业交付芯片的订单锁定、流片厂商绑定，以及完成客户首轮交付。",
+        "高维量芯成立于2026年8月，定位为面向材料设计与化学领域的专用量子算法设计和芯片设计交付公司。公司同时布局超导与中性原子两条量子芯片技术路线。",
+        "硬氪了解到，高维量芯创始人李翛然为药物化学博士，计算方向出身，同时是医图生科（苏州）生命科学技术有限公司的创始人。医图生科在使用量子计算+AI方法进行创新药物设计中遇到通用量子芯片无法满足化学结构电子模拟需求的痛点，这一痛点直接催生了高维量芯：医图生科作为应用方提出需求，高维量芯承担专用量子芯片的设计与流片，形成“应用侧牵引硬件”的自下而上路径。"
+      ]
+    },
+    {
+      "id": "auto-740fc43a58",
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "category": "model",
+      "date": "2026-11-30",
+      "time": "05:29",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly record…",
+      "body": [
+        "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
+      ]
+    },
     {
       "id": "auto-9885601a3e",
       "title": "斯科特·阿伦森：AI实验室可能掌握重大密码分析突破，P≠NP证明或已不再遥远",
@@ -5155,221 +5380,6 @@
       "summary": "11月4日，腾讯混元Hy4正式上线，首次引入视觉理解，可操作电脑完成跨应用任务，综合表现跻身最强开源模型之列。Hy4已上线腾讯云TokenHub，每百万Tokens输入最低0.3元。",
       "body": [
         "11月4日，腾讯混元Hy4正式上线，首次引入视觉理解，可操作电脑完成跨应用任务，综合表现跻身最强开源模型之列。Hy4已上线腾讯云TokenHub，每百万Tokens输入最低0.3元。即日起至12月31日，通过TokenHub按量调用享5折；11月18日前通过Token Plan接入享2.5折，全球新老用户同享。"
-      ]
-    },
-    {
-      "id": "auto-db67e22c3f",
-      "title": "Edge AI Daily 早报（11月5日）",
-      "category": "industry",
-      "date": "2026-11-05",
-      "time": "08:36",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8194179.html",
-      "featured": false,
-      "tags": [
-        "融资"
-      ],
-      "summary": "AI资本竞赛步入重定价期：Meta连发美元与欧元债，Anthropic以五类差异化股权结构备战最高2万亿美元估值IPO，市场对资本开支回报率的质疑显性化。",
-      "body": [
-        "AI资本竞赛步入重定价期：Meta连发美元与欧元债，Anthropic以五类差异化股权结构备战最高2万亿美元估值IPO，市场对资本开支回报率的质疑显性化。"
-      ]
-    },
-    {
-      "id": "auto-210f3f6892",
-      "title": "国金证券：AI眼镜全彩化与AI交互共振，镜片与渠道有望提前受益",
-      "category": "model",
-      "date": "2026-11-05",
-      "time": "08:35",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4056136274465921?f=rss",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "36氪获悉，国金证券研报称，深圳智能眼镜产业发展论坛举办，Rokid Color发布，雷鸟iO+官宣，行业竞争重心转向全彩显示+Agent能力+内容生态的综合体验竞争。",
-      "body": [
-        "36氪获悉，国金证券研报称，深圳智能眼镜产业发展论坛举办，Rokid Color发布，雷鸟iO+官宣，行业竞争重心转向全彩显示+Agent能力+内容生态的综合体验竞争。AI眼镜向可承载社交内容、任务流交互等的下一代近眼终端演进。国金证券认为，内容承载能力提升会提高配套的近视配镜、功能镜片、线下体验、交付与售后体系的重要性，镜片与渠道的产业价值会明显抬升。"
-      ]
-    },
-    {
-      "id": "auto-1bad72cb03",
-      "title": "字节新规限制员工使用外部AI？知情人士回应",
-      "category": "model",
-      "date": "2026-11-05",
-      "time": "08:34",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4056135544165507?f=rss",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "据媒体报道，近日，字节跳动出台新规，将大面积限制Claude、Codex等个人账号的内部使用。消息称，本月起，字节跳动将会对所有L4级别的代码仓库和飞书文档进行外部AI访问封禁，覆盖范围全公司",
-      "body": [
-        "据媒体报道，近日，字节跳动出台新规，将大面积限制Claude、Codex等个人账号的内部使用。消息称，本月起，字节跳动将会对所有L4级别的代码仓库和飞书文档进行外部AI访问封禁，覆盖范围全公司，员工个人采买的AI账号不能再用。对此，有知情人士表示，“员工使用外部AI工具的个人账号处理市场上公开的工作信息，或者用于个人生活等非工作场景，是不受限制的。”（新浪科技）"
-      ]
-    },
-    {
-      "id": "auto-7e5bd8c213",
-      "title": "A One-Cent Livestream Does Not Make Office AI a Mass Habit",
-      "category": "model",
-      "date": "2026-11-05",
-      "time": "08:27",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8194255.html",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Alibaba used a top host and a near-free month card to put Qwen Office in front of a festival audien…",
-      "body": [
-        "Alibaba used a top host and a near-free month card to put Qwen Office in front of a festival audience.",
-        "The token slogans traveled far.",
-        "The business test starts when the discount ends."
-      ]
-    },
-    {
-      "id": "auto-78e69393a3",
-      "title": "【钛晨报】五部门最新部署：“一行一策”开展节能改造，加强原材料回收利用；字节限制外部AI工具访问内部资料？知情人士回应；倍轻松实控人被罚没1184万元、禁入证券市场5年",
-      "category": "industry",
-      "date": "2026-11-05",
-      "time": "07:20",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8194022.html",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "央行今日开展3000亿元买断式逆回购操作；华为、阿里等20家单位共建智能体互联基础设施，加速智能体赋能千行百业；比亚迪辟谣“天神之眼智驾方案更换及停产”；董宇辉官宣新品牌；",
-      "body": [
-        "央行今日开展3000亿元买断式逆回购操作；华为、阿里等20家单位共建智能体互联基础设施，加速智能体赋能千行百业；比亚迪辟谣“天神之眼智驾方案更换及停产”；董宇辉官宣新品牌；德明利拟每10股派现6元，控股股东承诺延长一年不减持；三环集团拟5亿元至10亿元回购公司股份。"
-      ]
-    },
-    {
-      "id": "auto-23dbcbf1ed",
-      "title": "AI PACs spent millions trying to shape Congress — here’s how they fared",
-      "category": "model",
-      "date": "2026-11-05",
-      "time": "06:45",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/04/ai-pacs-spent-millions-trying-to-shape-congress-heres-how-they-fared/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "AI industry PACs spent millions influencing the 2026 midterms, with mixed results.",
-      "body": [
-        "AI industry PACs spent millions influencing the 2026 midterms, with mixed results.",
-        "Political groups are already looking toward the next election cycle."
-      ]
-    },
-    {
-      "id": "auto-118d4ac9e1",
-      "title": "Nothing CEO says company’s mysterious AI-first device is dropping next month",
-      "category": "model",
-      "date": "2026-11-05",
-      "time": "06:13",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/04/nothing-ceo-says-companys-mysterious-ai-first-device-is-dropping-next-month/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "While it's not yet clear what kind of product the smartphone startup is cooking up, Nothing's CEO s…",
-      "body": [
-        "While it's not yet clear what kind of product the smartphone startup is cooking up, Nothing's CEO said the product is designed to leverage AI for productivity gains."
-      ]
-    },
-    {
-      "id": "auto-787e6b9b72",
-      "title": "Almost no one uses AI agents to book their Uber, company says",
-      "category": "model",
-      "date": "2026-11-05",
-      "time": "05:56",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/04/almost-no-one-uses-ai-agents-to-book-their-uber-company-says/",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "During its busiest week last quarter, Uber said only four people booked a ride using an AI agent.",
-      "body": [
-        "During its busiest week last quarter, Uber said only four people booked a ride using an AI agent."
-      ]
-    },
-    {
-      "id": "auto-5488338aca",
-      "title": "OpenAI is already trying to shape the 2028 election",
-      "category": "model",
-      "date": "2026-11-05",
-      "time": "05:25",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/04/openai-is-already-trying-to-shape-the-2028-election/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "OpenAI’s Chris Lehane wants AI to define the 2028 election, proposing a new social contract that co…",
-      "body": [
-        "OpenAI’s Chris Lehane wants AI to define the 2028 election, proposing a new social contract that could benefit Americans while also advancing the AI giant’s own business interests."
-      ]
-    },
-    {
-      "id": "auto-5fecffa6a5",
-      "title": "Meta acquires AI coding startup Conductor",
-      "category": "industry",
-      "date": "2026-11-05",
-      "time": "05:10",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/04/meta-acquires-ai-coding-startup-conductor/",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "The startup allows software engineers to deploy teams of agents to work on various aspects of a pro…",
-      "body": [
-        "The startup allows software engineers to deploy teams of agents to work on various aspects of a project simultaneously."
-      ]
-    },
-    {
-      "id": "auto-ed0ba2f331",
-      "title": "硬氪首发丨快手系AI芯片公司凌川科技完成10亿元B轮融资，3D芯片已回片，明年规模出货",
-      "category": "industry",
-      "date": "2026-11-04",
-      "time": "09:33",
-      "source": "36氪",
-      "url": "https://36kr.com/p/4054776980378758?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "多模态",
-        "算力"
-      ],
-      "summary": "作者 | 邱晓芬 编辑 | 袁斯来 硬氪获悉，人工智能芯片公司「凌川科技」近日完成10亿元B轮融资，本轮融资将主要用于下一代芯片研发与量产及全球市场拓展。",
-      "body": [
-        "作者 | 邱晓芬 编辑 | 袁斯来 硬氪获悉，人工智能芯片公司「凌川科技」近日完成10亿元B轮融资，本轮融资将主要用于下一代芯片研发与量产及全球市场拓展。",
-        "本轮由亦庄国投屹唐盛和基金、启明创投、朝晖资本联合领投，知名投资机构国泰海通开元、华控投资、国寿长三角科创基金、北工投资、建信（北京）投资、沛坤资本、香港科技园创投基金、鼎晖百孚、金舵投资、厦门恒兴、铭时资本，产业投资方石溪资本、龙芯创投、安徽文旅投参与投资，老股东顺禧基金、水木投资集团、九智资本持续追加。",
-        "「凌川科技」由北京市人工智能基金与快手集团共同发起设立，前身为快手集团的异构计算与芯片事业部，专注于智能视频与生成式视频等多模态大模型的底层算力。"
-      ]
-    },
-    {
-      "id": "auto-a16e4e8f09",
-      "title": "用“DNA活字印刷术”给AI造生物数据，「涌源合生」获5000万天使轮融资｜36氪首发",
-      "category": "industry",
-      "date": "2026-11-04",
-      "time": "09:00",
-      "source": "36氪",
-      "url": "https://36kr.com/p/4047812928518660?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "算力",
-        "融资"
-      ],
-      "summary": "文｜胡香赟 编辑｜海若镜 36氪获悉，涌源合生科技（深圳）有限公司（下称“涌源合生”）近期已完成5000万元天使轮融资。本轮融资由顺为资本、云沐资本联合投资。",
-      "body": [
-        "文｜胡香赟 编辑｜海若镜 36氪获悉，涌源合生科技（深圳）有限公司（下称“涌源合生”）近期已完成5000万元天使轮融资。本轮融资由顺为资本、云沐资本联合投资。本轮募集资金将用于生产高价值数据集、扩大自研创新的DNA合成技术产能和进一步建设数据铸造基础设施。",
-        "涌源合生定位“AI+生物领域的数据铸造平台”，为科研机构、药企和模型团队提供从序列构建、功能实验到数据整理的一体化服务，并交付AI-ready的序列—功能数据集。",
-        "创始人兼CEO杨宗颖解释，之所以选择这个方向创业，是因为对AI生物设计团队而言，生成候选序列之后，还有一个必须通过实验回答的问题：这些设计在指定条件下究竟表现如何，下一轮应该继续优化哪些方向？“我们希望承接这一环节，将DNA构建、功能测定和数据整理连接起来，围绕客户的研发问题生产序列—功能数据。"
       ]
     }
   ]
