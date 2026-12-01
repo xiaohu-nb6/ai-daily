@@ -1,8 +1,228 @@
 /* AI 前沿日报 · 数据文件（由 scripts/refresh_news.py 生成，可手工编辑） */
 window.AI_DAILY_DATA = {
-  "updatedAt": "2026-11-30T16:51:13+08:00",
-  "edition": "2026-11-30",
+  "updatedAt": "2026-12-02T00:27:35+08:00",
+  "edition": "2026-12-02",
   "articles": [
+    {
+      "id": "auto-a3779f7b86",
+      "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+      "category": "model",
+      "date": "2026-12-01",
+      "time": "22:55",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "featured": false,
+      "tags": [
+        "算力"
+      ],
+      "summary": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect…",
+      "body": [
+        "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space.",
+        "They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, built for cableless, […]"
+      ]
+    },
+    {
+      "id": "auto-3a3b5c71d1",
+      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+      "category": "industry",
+      "date": "2026-12-01",
+      "time": "22:00",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insigh…",
+      "body": [
+        "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S."
+      ]
+    },
+    {
+      "id": "auto-de666f8f05",
+      "title": "美股大型科技股盘前涨多跌少，英伟达涨超4%",
+      "category": "model",
+      "date": "2026-12-01",
+      "time": "20:46",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4093659882930945?f=rss",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "36氪获悉，美股大型科技股盘前涨多跌少，截至发稿，英伟达涨超4%，SK海力士涨超3%，英特尔涨超2%，闪迪涨超1%，Meta涨0.63%，特斯拉涨0.49%，谷歌涨0.35%；",
+      "body": [
+        "36氪获悉，美股大型科技股盘前涨多跌少，截至发稿，英伟达涨超4%，SK海力士涨超3%，英特尔涨超2%，闪迪涨超1%，Meta涨0.63%，特斯拉涨0.49%，谷歌涨0.35%；亚马逊跌超1%，苹果跌0.59%，微软跌0.47%，奈飞跌0.3%。"
+      ]
+    },
+    {
+      "id": "auto-89a1c3aab3",
+      "title": "币安的 AI 会劝人少交易吗？我们在曼谷问了何一",
+      "category": "model",
+      "date": "2026-12-01",
+      "time": "20:38",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4093116375368201?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "开源",
+        "安全"
+      ],
+      "summary": "11月28日，在曼谷的一场媒体群访中，36氪问了币安联合创始人、联席CEO何一一个问题：假如对一个用户最有利的选择是少交易，甚至不交易，币安的AI会给出这样的建议吗？",
+      "body": [
+        "11月28日，在曼谷的一场媒体群访中，36氪问了币安联合创始人、联席CEO何一一个问题：假如对一个用户最有利的选择是少交易，甚至不交易，币安的AI会给出这样的建议吗？如果这意味着平台要少收手续费，公司靠哪些产品规则或考核指标，确保用户利益优先？",
+        "何一从利润谈起。她说，行业有红利的时候，利润自然高，等竞争成熟，利润就会变薄。她算的是另一笔账。平台有足够多的用户，哪怕从每个人身上赚很少的钱，生意也能做下去。",
+        "一天后，在另一场面向华语用户的问答里，一位做新手教育的内容创作者，从用户一侧追问用户的利益和平台的手续费收入该如何平衡。何一这次说得很直接：“手续费确实是我们的核心商业模型。” 同一个周末，媒体和用户都在追问这件事，有个很现实的原因。币安已经开始展示如何用一句自然语言指令生成交易策略。当软件可以接手更多决定，一个人原先要犹豫几次才会做的事，现在可能只需要开一次口。这些被省掉的犹豫里，有多少本该保留？"
+      ]
+    },
+    {
+      "id": "auto-fa98446f24",
+      "title": "DeepSeek开源生产级昇腾推理代码",
+      "category": "model",
+      "date": "2026-12-01",
+      "time": "20:38",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4093652279902724?f=rss",
+      "featured": false,
+      "tags": [
+        "开源"
+      ],
+      "summary": "36氪获悉，DeepSeek宣布，正式开源DeepInfer在华为昇腾平台上的生产级推理代码。本次开源版本系统性地优化了核心算子、通信与内存管理、推理流程与任务调度等。",
+      "body": [
+        "36氪获悉，DeepSeek宣布，正式开源DeepInfer在华为昇腾平台上的生产级推理代码。本次开源版本系统性地优化了核心算子、通信与内存管理、推理流程与任务调度等。"
+      ]
+    },
+    {
+      "id": "auto-2bfe4c8089",
+      "title": "蔚来李斌：汽车行业将是AI最大的应用产业，蔚来AI Native CBU变革已显成效",
+      "category": "industry",
+      "date": "2026-12-01",
+      "time": "20:27",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4093641197945352?f=rss",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "蔚来创始人、董事长、CEO李斌在2026年三季度财报电话会上表示，智能电动汽车是规模最大、价值最高的物理AI产品，汽车行业也将是AI最大的应用产业，目前蔚来这场AI Native CBU变革",
+      "body": [
+        "蔚来创始人、董事长、CEO李斌在2026年三季度财报电话会上表示，智能电动汽车是规模最大、价值最高的物理AI产品，汽车行业也将是AI最大的应用产业，目前蔚来这场AI Native CBU变革，已经落地研发、供应链、用户服务等场景并显现成效。（证券时报）"
+      ]
+    },
+    {
+      "id": "auto-5e5c54ee71",
+      "title": "Deepseek官网正式放出具身智能方向人才岗位",
+      "category": "model",
+      "date": "2026-12-01",
+      "time": "20:23",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4093637672616452?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "多模态",
+        "机器人"
+      ],
+      "summary": "Deepseek官网“多模态理解研究员”岗位招聘包含数据、算法、具身三大领域。信息显示，团队使命是为AI注入“理解和改变世界”的灵魂，赋予模型眼睛与身体等；",
+      "body": [
+        "Deepseek官网“多模态理解研究员”岗位招聘包含数据、算法、具身三大领域。信息显示，团队使命是为AI注入“理解和改变世界”的灵魂，赋予模型眼睛与身体等；工作方向覆盖多模态理解基座模型全链路，包含视觉编码器优化、多模态预训练、多模态后训练、具身智能、评测体系建设等。该岗位其中一个核心要求包括，要能够理解具身数据、模型训练和机器人控制，能结合仿真或真机结果分析问题、优化模型表现。有行业人士表示，他们内部小圈子比较早就流传Deepseek在招聘具身智能人才，十月中上旬左右有了确切消息。（第一财经）"
+      ]
+    },
+    {
+      "id": "auto-05eff9528a",
+      "title": "有研粉材：新型散热铜粉稳定应用于昇腾910B芯片，其余产品尚在送样、验证中",
+      "category": "industry",
+      "date": "2026-12-01",
+      "time": "20:21",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4093636077699590?f=rss",
+      "featured": false,
+      "tags": [
+        "算力"
+      ],
+      "summary": "36氪获悉，有研粉材在互动平台表示，公司与华为在算力领域的合作主要围绕新型散热铜粉展开。该产品是公司与华为公司合作开发的成果，并由公司独家供应，目前公司通过下游客户最终供给华为公司。",
+      "body": [
+        "36氪获悉，有研粉材在互动平台表示，公司与华为在算力领域的合作主要围绕新型散热铜粉展开。该产品是公司与华为公司合作开发的成果，并由公司独家供应，目前公司通过下游客户最终供给华为公司。新型散热铜粉目前已稳定应用于华为昇腾910B芯片，其余产品尚在送样、验证中。"
+      ]
+    },
+    {
+      "id": "auto-d93a36afe1",
+      "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+      "category": "model",
+      "date": "2026-12-01",
+      "time": "19:48",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to…",
+      "body": [
+        "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\".",
+        "In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, and is instead shifting focus to ensure […]"
+      ]
+    },
+    {
+      "id": "auto-fdb58ba552",
+      "title": "AI“掏空”消费电子",
+      "category": "model",
+      "date": "2026-12-01",
+      "time": "19:40",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8223875.html",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "手机、电脑、智能影像和投影仪，谁最受伤？",
+      "body": [
+        "手机、电脑、智能影像和投影仪，谁最受伤？"
+      ]
+    },
+    {
+      "id": "auto-93e3a4a98d",
+      "title": "具身智能，先落在轮子上 | 36氪 2026WISE商业之王大会",
+      "category": "industry",
+      "date": "2026-12-01",
+      "time": "18:58",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4093524118422281?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "算力",
+        "机器人"
+      ],
+      "summary": "2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天",
+      "body": [
+        "2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新交还给具体的人和公司。",
+        "今年的WISE不再是传统意义上的行业峰会，而是一次对商业叙事的重新校准：从具身智能产业联盟成立、上中下游第一次坐进同一张桌子，到一人公司站上讲台、10后极客分享黑客松经验——我们希望呈现的不仅是趋势，更是那些在产业一线被反复验证过的答案。",
+        "接下来，36氪将以现场忠实的记录者身份，完整刻录这三天台上的声音——每一个被念到的名字，都值得被逐字记下。"
+      ]
+    },
+    {
+      "id": "auto-efe8f029d7",
+      "title": "太空算力爆火一年：从哪里来，要到哪里去 | 36氪 2026WISE商业之王大会",
+      "category": "industry",
+      "date": "2026-12-01",
+      "time": "18:56",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4093547699208713?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "多模态",
+        "算力"
+      ],
+      "summary": "2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天",
+      "body": [
+        "2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新交还给具体的人和公司。",
+        "今年的WISE不再是传统意义上的行业峰会，而是一次对商业叙事的重新校准：从具身智能产业联盟成立、上中下游第一次坐进同一张桌子，到一人公司站上讲台、10后极客分享黑客松经验——我们希望呈现的不仅是趋势，更是那些在产业一线被反复验证过的答案。",
+        "接下来，36氪将以现场忠实的记录者身份，完整刻录这三天台上的声音——每一个被念到的名字，都值得被逐字记下。"
+      ]
+    },
     {
       "id": "auto-afab9a9b8f",
       "title": "单年下线破百万台，图达通构筑物理AI“感知基座”",
@@ -5169,218 +5389,6 @@ window.AI_DAILY_DATA = {
       "summary": "由人工智能驱动的广告业务推动了两家公司的业绩增长，在外界对数据中心支出担忧、科技股遭受重挫之际，这带来了一抹亮色。",
       "body": [
         "由人工智能驱动的广告业务推动了两家公司的业绩增长，在外界对数据中心支出担忧、科技股遭受重挫之际，这带来了一抹亮色。"
-      ]
-    },
-    {
-      "id": "auto-2f9880fc6e",
-      "title": "6只可避开AI交易的安全股息股",
-      "category": "industry",
-      "date": "2026-11-06",
-      "time": "09:36",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8195530.html",
-      "featured": false,
-      "tags": [
-        "安全"
-      ],
-      "summary": "我们寻找的是那些收益率高、安全性强，并且与当前令市场困扰的人工智能交易关联度很低的标的。",
-      "body": [
-        "我们寻找的是那些收益率高、安全性强，并且与当前令市场困扰的人工智能交易关联度很低的标的。"
-      ]
-    },
-    {
-      "id": "auto-fe42d591d0",
-      "title": "货币资金不足12亿，百亿游戏巨头拟砸42亿买GPU",
-      "category": "industry",
-      "date": "2026-11-06",
-      "time": "09:31",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8195221.html",
-      "featured": false,
-      "tags": [
-        "算力"
-      ],
-      "summary": "这一金额相当于游族网络2025年全年营收14.02亿元的3倍、2026年前三季度营收10.63亿元的4倍。",
-      "body": [
-        "这一金额相当于游族网络2025年全年营收14.02亿元的3倍、2026年前三季度营收10.63亿元的4倍。"
-      ]
-    },
-    {
-      "id": "auto-aa6a15d4bd",
-      "title": "英伟达CPU下场，要推翻Chiplet？",
-      "category": "industry",
-      "date": "2026-11-06",
-      "time": "09:22",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8195036.html",
-      "featured": false,
-      "tags": [
-        "算力"
-      ],
-      "summary": "方寸芯片之间，藏着性能、成本与集成效率的博弈。",
-      "body": [
-        "方寸芯片之间，藏着性能、成本与集成效率的博弈。"
-      ]
-    },
-    {
-      "id": "auto-9c73930228",
-      "title": "Meta收购AI代码初创公司Conductor",
-      "category": "industry",
-      "date": "2026-11-06",
-      "time": "09:13",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4057581194056834?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "智能体"
-      ],
-      "summary": "多名知情人士透露，Meta收购了AI代码初创企业Conductor，这款产品可以让程序员同时管理多个代码智能体。代码已经成为AI落地、抢占企业开支的关键赛道",
-      "body": [
-        "多名知情人士透露，Meta收购了AI代码初创企业Conductor，这款产品可以让程序员同时管理多个代码智能体。代码已经成为AI落地、抢占企业开支的关键赛道，Meta正加入OpenAI等AI巨头的竞争，争夺开发者工具生态。这笔收购体现Meta持续加码AI的野心，将为其自研模型与生态打下基础，争夺开发者群体——开发者是AI最重要的核心用户。（新浪财经）"
-      ]
-    },
-    {
-      "id": "auto-02359ac815",
-      "title": "工信部：加强智能体终端设备进网管理",
-      "category": "model",
-      "date": "2026-11-06",
-      "time": "09:08",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4057584511800452?f=rss",
-      "featured": false,
-      "tags": [
-        "智能体",
-        "安全"
-      ],
-      "summary": "36氪获悉，工信部发布关于加强智能体终端设备进网管理的通知。其中提到，改进智能体终端进网管理。开展风险评估，完善电信设备进网检测机制，细化特别规定事项要求。",
-      "body": [
-        "36氪获悉，工信部发布关于加强智能体终端设备进网管理的通知。其中提到，改进智能体终端进网管理。开展风险评估，完善电信设备进网检测机制，细化特别规定事项要求。预置智能体的手机、平板、可穿戴设备等智能体终端，须在进网检测中依据有关标准开展智能体适配验证；依法开展智能体终端涉诈风险安全评估和反诈能力前置性评测，落实重要通信工作要求。终端上使用的智能体应参考智能体互联系列国家标准配备唯一身份码。终端生产企业应当保证智能体终端获得进网许可证前后的一致性。智能体终端发生重大变化的，终端生产企业应当向工业和信息化部报备，并按要求开展进网检测。"
-      ]
-    },
-    {
-      "id": "auto-aa18dc7561",
-      "title": "芯片股正诸事不顺，5只股票跌到甩卖价",
-      "category": "industry",
-      "date": "2026-11-06",
-      "time": "08:53",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8195357.html",
-      "featured": false,
-      "tags": [
-        "算力"
-      ],
-      "summary": "这波暴跌并不意味着要夺路而逃，但投资者应当明智地挑选半导体板块的个股。",
-      "body": [
-        "这波暴跌并不意味着要夺路而逃，但投资者应当明智地挑选半导体板块的个股。"
-      ]
-    },
-    {
-      "id": "auto-5dc2b604e9",
-      "title": "对冲基金VARA在AI股票的“惨烈”10月暴跌33%",
-      "category": "industry",
-      "date": "2026-11-06",
-      "time": "08:52",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4057557508379783?f=rss",
-      "featured": false,
-      "tags": [
-        "融资"
-      ],
-      "summary": "全仓押注AI概念的对冲基金Value Aligned Research Advisors（VARA）上个月遭遇了重创，随着AI股票面临痛苦的估值重估，该基金单月暴跌33%。",
-      "body": [
-        "全仓押注AI概念的对冲基金Value Aligned Research Advisors（VARA）上个月遭遇了重创，随着AI股票面临痛苦的估值重估，该基金单月暴跌33%。据一位要求匿名以讨论非公开信息的知情人士透露，VARA的投资组合与Leopold Aschenbrenner旗下的Situational Awareness基金类似。该机构告知C类份额投资者，尽管遭遇大跌，其基金今年迄今仍录得13%的正收益。而在7月份，该对冲基金的表现更为惨淡，曾一度重挫44%。（新浪财经）"
-      ]
-    },
-    {
-      "id": "auto-37e828ada5",
-      "title": "Edge AI Daily 早报（11月6日）",
-      "category": "industry",
-      "date": "2026-11-06",
-      "time": "08:51",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8195291.html",
-      "featured": false,
-      "tags": [
-        "算力",
-        "政策",
-        "融资"
-      ],
-      "summary": "2026年美国中期选举后，民主党横扫关键州长席位，全美多地数据中心公投多数被否，AI基建竞争从资本规模转向政治与许可博弈，英伟达单日重挫9%，AI抛售抹去2.3万亿美元市值",
-      "body": [
-        "2026年美国中期选举后，民主党横扫关键州长席位，全美多地数据中心公投多数被否，AI基建竞争从资本规模转向政治与许可博弈，英伟达单日重挫9%，AI抛售抹去2.3万亿美元市值，而亚马逊、微软等超大规模云厂商因监管预期上涨。融资端，30年期美债收益率守在5.25%，微软下调50亿美元资本开支，谷歌为Anthropic约190亿美元租约提供信用兜底，Anthropic递交最高2万亿美元估值S-1，OpenAI预计2027年具备上市条件。谷歌搜索广告增速放缓至12%，AI查询侵蚀核心变现。OpenAI发布GPT-6 Cyber，其自动化链路10天识别948个Linux提权漏洞，网络安全经济学生变。"
-      ]
-    },
-    {
-      "id": "auto-5219989bfa",
-      "title": "OpenAI is stepping back from NDAs for data center projects",
-      "category": "industry",
-      "date": "2026-11-06",
-      "time": "08:37",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1028454/openai-data-center-nda",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Following this week's midterms where voters resoundingly voiced their opposition to data center exp…",
-      "body": [
-        "Following this week's midterms where voters resoundingly voiced their opposition to data center expansion, OpenAI today announced new commitments to communities where it is working on data center projects, including that it won't use non-disclosure agreements (NDAs) with public officials.",
-        "Many data center projects have come under scrutiny for relying on NDAs to hide discussions […]"
-      ]
-    },
-    {
-      "id": "auto-84201cadb8",
-      "title": "Airbnb is working on an AI travel agent",
-      "category": "model",
-      "date": "2026-11-06",
-      "time": "08:06",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1028412/airbnb-ai-travel-agent-q3-2026-earnings",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "Airbnb plans to roll out an AI agent in the first half of 2027 that will help users plan and book t…",
-      "body": [
-        "Airbnb plans to roll out an AI agent in the first half of 2027 that will help users plan and book travel, the company said in its Q3 2026 earnings shareholder letter released today.",
-        "\"Today's AI agents are good at simple, routine tasks, like making a restaurant reservation or scheduling an appointment,\" Airbnb said."
-      ]
-    },
-    {
-      "id": "auto-8cf085d77f",
-      "title": "Apple is reportedly cutting budgets for its internal AI usage",
-      "category": "model",
-      "date": "2026-11-05",
-      "time": "09:26",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/04/apple-is-reportedly-cutting-budgets-for-its-internal-ai-usage/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "The company is said to be significantly dropping the amount it's spending on AI for its engineering…",
-      "body": [
-        "The company is said to be significantly dropping the amount it's spending on AI for its engineering teams."
-      ]
-    },
-    {
-      "id": "auto-a3c3436a81",
-      "title": "腾讯混元Hy4上线，TokenHub调用限时2.5折起",
-      "category": "model",
-      "date": "2026-11-05",
-      "time": "09:02",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4056155946849414?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "多模态",
-        "开源"
-      ],
-      "summary": "11月4日，腾讯混元Hy4正式上线，首次引入视觉理解，可操作电脑完成跨应用任务，综合表现跻身最强开源模型之列。Hy4已上线腾讯云TokenHub，每百万Tokens输入最低0.3元。",
-      "body": [
-        "11月4日，腾讯混元Hy4正式上线，首次引入视觉理解，可操作电脑完成跨应用任务，综合表现跻身最强开源模型之列。Hy4已上线腾讯云TokenHub，每百万Tokens输入最低0.3元。即日起至12月31日，通过TokenHub按量调用享5折；11月18日前通过Token Plan接入享2.5折，全球新老用户同享。"
       ]
     }
   ]
