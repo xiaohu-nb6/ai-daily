@@ -1,8 +1,219 @@
 /* AI 前沿日报 · 数据文件（由 scripts/refresh_news.py 生成，可手工编辑） */
 window.AI_DAILY_DATA = {
-  "updatedAt": "2026-12-02T00:27:35+08:00",
-  "edition": "2026-12-02",
+  "updatedAt": "2026-12-03T05:53:00+08:00",
+  "edition": "2026-12-03",
   "articles": [
+    {
+      "id": "auto-3770bf8d4d",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "category": "model",
+      "date": "2026-12-03",
+      "time": "04:46",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen…",
+      "body": [
+        "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
+      ]
+    },
+    {
+      "id": "auto-357123441e",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "category": "model",
+      "date": "2026-12-03",
+      "time": "03:29",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, sim…",
+      "body": [
+        "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool."
+      ]
+    },
+    {
+      "id": "auto-92e5a697e1",
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "category": "model",
+      "date": "2026-12-03",
+      "time": "03:01",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says c…",
+      "body": [
+        "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation.",
+        "As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]"
+      ]
+    },
+    {
+      "id": "auto-dd9fdb488a",
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "category": "policy",
+      "date": "2026-12-03",
+      "time": "02:55",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "featured": false,
+      "tags": [
+        "融资"
+      ],
+      "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or m…",
+      "body": [
+        "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it.",
+        "High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency."
+      ]
+    },
+    {
+      "id": "auto-9c1b967d27",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "category": "model",
+      "date": "2026-12-03",
+      "time": "01:02",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "featured": false,
+      "tags": [
+        "智能体"
+      ],
+      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the codin…",
+      "body": [
+        "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\""
+      ]
+    },
+    {
+      "id": "auto-1625a53ab1",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "category": "industry",
+      "date": "2026-12-03",
+      "time": "00:55",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China.",
+      "body": [
+        "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China.",
+        "He also testified that JD Vance had pressured Nvidia's board to reinstate him."
+      ]
+    },
+    {
+      "id": "auto-0232c2ff0c",
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "category": "model",
+      "date": "2026-12-03",
+      "time": "00:00",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure…",
+      "body": [
+        "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says."
+      ]
+    },
+    {
+      "id": "auto-d39c523cab",
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "category": "policy",
+      "date": "2026-12-02",
+      "time": "23:55",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their f…",
+      "body": [
+        "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled.",
+        "In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations.",
+        "The new image labeling rule […]"
+      ]
+    },
+    {
+      "id": "auto-72eeec54e5",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "category": "model",
+      "date": "2026-12-02",
+      "time": "22:35",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "featured": false,
+      "tags": [
+        "智能体"
+      ],
+      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
+      "body": [
+        "OpenAI is also updating ChatGPT mobile app's design with a tab for dots."
+      ]
+    },
+    {
+      "id": "auto-4510ebb1a7",
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "category": "model",
+      "date": "2026-12-02",
+      "time": "22:21",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "featured": false,
+      "tags": [
+        "智能体"
+      ],
+      "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the…",
+      "body": [
+        "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced.",
+        "OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users.",
+        "Dots are also coming to the European Economic Area, the […]"
+      ]
+    },
+    {
+      "id": "auto-a5027a6017",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "category": "model",
+      "date": "2026-12-02",
+      "time": "22:00",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Clau…",
+      "body": [
+        "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time."
+      ]
+    },
+    {
+      "id": "auto-ec2d2e905e",
+      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+      "category": "policy",
+      "date": "2026-12-02",
+      "time": "21:01",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's glob…",
+      "body": [
+        "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them."
+      ]
+    },
     {
       "id": "auto-a3779f7b86",
       "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
@@ -5173,222 +5384,6 @@ window.AI_DAILY_DATA = {
       "summary": "Anthropic递交修订版S-1，机构将估值由2万亿美元压至1.5万亿至1.6万亿；OpenAI完成110亿美元首期交割，投前估值1.25万亿，总额由300亿砍至约200亿",
       "body": [
         "Anthropic递交修订版S-1，机构将估值由2万亿美元压至1.5万亿至1.6万亿；OpenAI完成110亿美元首期交割，投前估值1.25万亿，总额由300亿砍至约200亿，AI一级市场进入现金流定价期。中期选举后10州41项数据中心公投多数通过限制，得州、弗吉尼亚监管转向与微软终止甲骨文逾30亿美元租约共振；英伟达单日跌9.26%、纳指周跌5.52%，麦格理套现560亿美元离场转投电力。"
-      ]
-    },
-    {
-      "id": "auto-3dd7e15980",
-      "title": "OpenAI完成110亿美元新融资，估值1.25万亿美元，软银、红杉资本等参投",
-      "category": "industry",
-      "date": "2026-11-07",
-      "time": "08:15",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4058926444729220?f=rss",
-      "featured": false,
-      "tags": [
-        "融资"
-      ],
-      "summary": "据知情人士透露，OpenAI已完成约110亿美元的新融资，这是本轮估值1.25万亿美元融资的首笔部分。 资金已于周五划入公司账户。",
-      "body": [
-        "据知情人士透露，OpenAI已完成约110亿美元的新融资，这是本轮估值1.25万亿美元融资的首笔部分。",
-        "资金已于周五划入公司账户。本轮剩余部分——总额可能增至最高200亿美元——预计将在未来数周内完成。",
-        "在推迟了首次公开募股（IPO）计划后，这家AI开发商已就一轮大额融资洽谈了一个多月。OpenAI最初计划以1.4万亿美元估值融资300亿美元或更多，随后在AI板块遭遇公开市场暴跌的背景下缩减了计划。"
-      ]
-    },
-    {
-      "id": "auto-10203da498",
-      "title": "美股三大指数收盘涨跌不一，芯片股反弹",
-      "category": "industry",
-      "date": "2026-11-07",
-      "time": "07:46",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4058919436883078?f=rss",
-      "featured": false,
-      "tags": [
-        "算力"
-      ],
-      "summary": "36氪获悉，11月6日收盘，美股三大指数收盘涨跌不一，道指跌0.46%，纳指涨1.09%，标普500指数涨0.32%。",
-      "body": [
-        "36氪获悉，11月6日收盘，美股三大指数收盘涨跌不一，道指跌0.46%，纳指涨1.09%，标普500指数涨0.32%。芯片股周五反弹，费城半导体指数涨4.2%，AMD涨超11%，Cerebras涨超9%，英特尔涨超7%，台积电涨超6%，高通、阿斯麦涨超5%。美股“科技七巨头”涨跌不一，特斯拉涨4.18%，英伟达涨2.87%，Meta Platforms涨0.84%，谷歌涨0.75%，亚马逊跌0.33%，苹果跌0.51%，微软跌0.98%。"
-      ]
-    },
-    {
-      "id": "auto-90effe4145",
-      "title": "OpenAI valued at $1.25 trillion, as rival Anthropic nears its IPO",
-      "category": "industry",
-      "date": "2026-11-07",
-      "time": "07:46",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation",
-      "featured": false,
-      "tags": [
-        "融资"
-      ],
-      "summary": "OpenAI is now valued at $1.25 trillion in a new round of funding that has raised another $11 billio…",
-      "body": [
-        "OpenAI is now valued at $1.25 trillion in a new round of funding that has raised another $11 billion, according to Bloomberg.",
-        "That would make it one of the world's most valuable companies, not long after raising $122 billion from investors in March at a valuation of $852 billion.",
-        "Echoing FT and Wall Street Journal […]"
-      ]
-    },
-    {
-      "id": "auto-db16dc0333",
-      "title": "China reportedly recruited AI exec to spy on Jensen Huang",
-      "category": "industry",
-      "date": "2026-11-07",
-      "time": "07:00",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1029338/nvidia-ceo-jensen-huang-china-spy",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "China's intelligence agency recruited Megaspeed executive Alice Huang to spy on Nvidia CEO Jensen H…",
-      "body": [
-        "China's intelligence agency recruited Megaspeed executive Alice Huang to spy on Nvidia CEO Jensen Huang, according to The New York Times.",
-        "The Ministry of State Security (MSS) enlisted her to glean information about American AI chips and \"potentially influence the company to push for its most advanced chips to be made available to China.\" Megaspeed […]"
-      ]
-    },
-    {
-      "id": "auto-4fbd56783b",
-      "title": "OpenAI reportedly raises an additional $11 billion at a $1.25 trillion valuation",
-      "category": "industry",
-      "date": "2026-11-07",
-      "time": "06:53",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "OpenAI has reportedly raised an additional $11 billion as part of a funding round that hasn't close…",
-      "body": [
-        "OpenAI has reportedly raised an additional $11 billion as part of a funding round that hasn't closed yet but is expected to in the coming weeks."
-      ]
-    },
-    {
-      "id": "auto-bf8752ca84",
-      "title": "AI is the new dating dealbreaker",
-      "category": "industry",
-      "date": "2026-11-07",
-      "time": "05:51",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1028609/ai-dating-feelings-doomers-singularity",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "When Irene moved to San Francisco last year, she started using dating apps as a way to meet new peo…",
-      "body": [
-        "When Irene moved to San Francisco last year, she started using dating apps as a way to meet new people, get to know her new city, and connect with others who care about the things she does.",
-        "After the 25-year-old analyst downloaded Hinge and started swiping, she noticed a trend."
-      ]
-    },
-    {
-      "id": "auto-3fcf2e1998",
-      "title": "Why a new report on Anthropic automating AI development is alarming researchers",
-      "category": "model",
-      "date": "2026-11-07",
-      "time": "05:48",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1029126/anthropic-metr-report-accelerating-ai-development",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Anthropic is using AI to build more powerful AI. And it appears to be working remarkably well, with…",
-      "body": [
-        "Anthropic is using AI to build more powerful AI.",
-        "And it appears to be working remarkably well, with the company's models improving roughly twice as quickly as a year ago, with little indication of slowing down.",
-        "That's according to a new report published Thursday by the AI safety research organization METR, following an 11-week investigation […]"
-      ]
-    },
-    {
-      "id": "auto-f0eea35993",
-      "title": "All the latest updates on AI data centers",
-      "category": "industry",
-      "date": "2026-11-07",
-      "time": "04:03",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/902546/data-centers-ai-energy-power-grids-controversy",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Massive new data centers are the physical foundation for tech companies’ hopes and dreams for AI.",
-      "body": [
-        "Massive new data centers are the physical foundation for tech companies’ hopes and dreams for AI.",
-        "But the rush to expand warehouses full of energy-hungry servers has also kicked up fights across the world over their impact on power grids, utility bills, nearby communities, and the environment.",
-        "Data centers were a major bipartisan issue ahead […]"
-      ]
-    },
-    {
-      "id": "auto-cc0489bf63",
-      "title": "Meta’s Muse AI can create custom ‘spaces’ for the version of the app you need right now",
-      "category": "model",
-      "date": "2026-11-07",
-      "time": "04:00",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1028871/meta-muse-ai-spaces",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Meta will now allow you to build customized, app-like experiences within Muse.",
-      "body": [
-        "Meta will now allow you to build customized, app-like experiences within Muse.",
-        "The new feature, called \"spaces,\" allows its AI assistant to build things like a shopping hub, school dashboard, music tracker, trivia game, and more, which you can interact with directly in the Muse app.",
-        "Meta says you can create a new space by […]"
-      ]
-    },
-    {
-      "id": "auto-d69f63c296",
-      "title": "Hundreds of Artex AI hacking tools found publicly exposed to the web",
-      "category": "model",
-      "date": "2026-11-07",
-      "time": "02:44",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/06/hundreds-of-artex-ai-hacking-tools-found-publicly-exposed-to-the-web/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Security researchers found hundreds of servers hosting the penetration testing tool Artex exposed t…",
-      "body": [
-        "Security researchers found hundreds of servers hosting the penetration testing tool Artex exposed to the internet, allowing anyone access to the hacking tool."
-      ]
-    },
-    {
-      "id": "auto-48a66c3a47",
-      "title": "20家大厂签约，AI操作App仍要过三道关",
-      "category": "model",
-      "date": "2026-11-06",
-      "time": "09:40",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8195245.html",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "20家大厂签约推动AI互联，155款App却拒绝豆包操作。开放背后，谁掌握平台控制权？",
-      "body": [
-        "20家大厂签约推动AI互联，155款App却拒绝豆包操作。开放背后，谁掌握平台控制权？"
-      ]
-    },
-    {
-      "id": "auto-105c0ebeb2",
-      "title": "AI不全是坏消息，这两只股票正逆势走强",
-      "category": "industry",
-      "date": "2026-11-06",
-      "time": "09:38",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8195537.html",
-      "featured": false,
-      "tags": [
-        "算力"
-      ],
-      "summary": "由人工智能驱动的广告业务推动了两家公司的业绩增长，在外界对数据中心支出担忧、科技股遭受重挫之际，这带来了一抹亮色。",
-      "body": [
-        "由人工智能驱动的广告业务推动了两家公司的业绩增长，在外界对数据中心支出担忧、科技股遭受重挫之际，这带来了一抹亮色。"
       ]
     }
   ]
