@@ -1,8 +1,224 @@
 /* AI 前沿日报 · 数据文件（由 scripts/refresh_news.py 生成，可手工编辑） */
 window.AI_DAILY_DATA = {
-  "updatedAt": "2026-12-04T09:20:32+08:00",
-  "edition": "2026-12-04",
+  "updatedAt": "2026-12-05T16:13:53+08:00",
+  "edition": "2026-12-05",
   "articles": [
+    {
+      "id": "auto-328b2aa743",
+      "title": "AI热潮催生“登月型富豪”，全球亿万富豪首次突破3000人",
+      "category": "industry",
+      "date": "2026-12-05",
+      "time": "15:37",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4098793423996160?f=rss",
+      "featured": false,
+      "tags": [
+        "机器人",
+        "安全"
+      ],
+      "summary": "瑞士投资银行巨头瑞银集团（UBS）的一份年度报告显示，在人工智能（AI）热潮的推动下，全球亿万富豪（净资产达十亿美元）的数量在一年内激增逾13%，首次突破3000人。",
+      "body": [
+        "瑞士投资银行巨头瑞银集团（UBS）的一份年度报告显示，在人工智能（AI）热潮的推动下，全球亿万富豪（净资产达十亿美元）的数量在一年内激增逾13%，首次突破3000人。《2026年亿万富豪雄心报告》指出，这是五年来的最高年增长率，涵盖47个市场的3302位亿万富豪。相比之下，去年的亿万富豪人数增幅略低于9%。亿万富豪的总财富在一年内增长了近25%，达到创纪录的19.7万亿美元。其中三分之二的财富属于白手起家的富豪，主要涵盖科技、人工智能和金融市场，其中包括英伟达首席执行官黄仁勋和OpenAI首席执行官萨姆·奥尔特曼等人。所谓的“登月型亿万富豪”（Moonshot Billionaires），即投资于AI和机器人等高风险和颠覆性领域的人群财富增长最为迅猛。（澎湃）"
+      ]
+    },
+    {
+      "id": "auto-9db22dc8a3",
+      "title": "AI、量子计算发展速度超预期，渣打将2027至2030年比特币价格预期砍半",
+      "category": "model",
+      "date": "2026-12-05",
+      "time": "13:10",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4098664255734792?f=rss",
+      "featured": false,
+      "tags": [
+        "安全"
+      ],
+      "summary": "渣打银行下调2027至2030年比特币价格预期，称AI与量子计算带来持仓风险 渣打银行将其2027年至2030年的比特币价格预测下调一半，理由是人工智能与量子计算的发展速度超出预期",
+      "body": [
+        "渣打银行下调2027至2030年比特币价格预期，称AI与量子计算带来持仓风险 渣打银行将其2027年至2030年的比特币价格预测下调一半，理由是人工智能与量子计算的发展速度超出预期，会对比特币持仓构成风险。",
+        "该行数字资产研究全球主管杰弗里·肯德里克在周五的一份报告中表示，目前预计比特币今年年底价格为60000美元，此前预期为100000美元。2027、2028、2029、2030年的修正后年终目标价分别为100000美元、150000美元、200000美元、250000美元，均为原先预测值的一半。（新浪财经）"
+      ]
+    },
+    {
+      "id": "auto-6b9c65ea61",
+      "title": "“AI教母”李飞飞再泼冷水：只靠大语言模型，永远造不出真正的机器人",
+      "category": "model",
+      "date": "2026-12-05",
+      "time": "11:06",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8229365.html",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "机器人"
+      ],
+      "summary": "大语言模型只是起点，空间智能才是通往物理世界的钥匙",
+      "body": [
+        "大语言模型只是起点，空间智能才是通往物理世界的钥匙"
+      ]
+    },
+    {
+      "id": "auto-662257124b",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "category": "model",
+      "date": "2026-12-05",
+      "time": "09:29",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the…",
+      "body": [
+        "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\""
+      ]
+    },
+    {
+      "id": "auto-fcd0492a82",
+      "title": "9点1氪丨小林制药毒保健品已致数百人死亡；英伟达向部分员工发放一次性股票奖励；“一代神车”宝来停产停售",
+      "category": "industry",
+      "date": "2026-12-05",
+      "time": "09:09",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4098629352489990?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "智能体",
+        "多模态"
+      ],
+      "summary": "今日热点导览 国内金饰克价涨至1123元 Qwen4-35B开源，平头哥真武芯片提供大规模推理服务 微信读书回应大量账号被封 Anthropic将于12月21日纳入纳斯达克100指数 马斯克：人形机…",
+      "body": [
+        "今日热点导览 国内金饰克价涨至1123元 Qwen4-35B开源，平头哥真武芯片提供大规模推理服务 微信读书回应大量账号被封 Anthropic将于12月21日纳入纳斯达克100指数 马斯克：人形机器人预计2027年Q4实现规模化生 TOP3大新闻 小林制药毒保健品已致数百人死亡 日本小林制药含红曲成分保健品风波后续研究公布：涉事产品因红曲原料被青霉菌污染，产生软毛青霉酸，造成使用者肾小管损伤。初诊一年半之后，七成受害者肾功能难恢复；截至2026年11月29日，小林制药问题保健品致3400余人就医。据悉，这起风波最早在2024年3月曝光。据日本官方公布数据显示，截至2024年9月9日，服用该问题保健品的消费者中，已有391人死亡。此外，据报道，涉事产品未在中国大陆上市销售。通过跨境平台或代购渠道购买的消费者，不在小林制药认定的约520人赔偿对象名单之内。(封面新闻) 英伟达向部分员工发放一次性股票奖励，归属期缩短至两年 12月4日，据报道，英伟达正向部分员工发放一次性限制性股票奖励，员工满足相关条件后可获得公司股票，归属期为两年，明显短于科技行业常见的四年。此举旨在股价大幅下跌后稳定员工队伍，降低人才流失风险。此外，英伟达此前已承诺提前发放另一项员工股权奖励，将原定于2027年3月发放的奖励提前至今年12月。（界面新闻） 一汽-大众宝来车型目前已停产停售，多数经销商门店无库存 12月3日，据报道，知情人士透露，一汽-大众宝来车型目前已停产停售，多数经销商门店无库存。这款国产25年、累计销量超过370万辆，已成为一代明星车型，并一度与速腾并称为“家轿双雄”的车型退出中国市场。截至12月4日发稿，一汽大众相关负责人未回应停产原因及后续规划。（界面新闻） AI最前沿 Qwen4-35B开源，平头哥真武芯片提供大规模推理服务 36氪获悉，12月4日，阿里开源Qwen4系列首款中小尺寸模型Qwen4-35B-A3B，该模型原生支持多模态理解与百万上下文，智能水平和推理速度均显著提升。目前Qwen4-35B-A3B基于平头哥真武芯片算力对外提供稳定、快速的大规模推理服务。据了解，基于真武芯片的超节点已适配Qwen、Kimi、GLM、MiniMax等国产模型，是国内首个成功运行超2万亿参数模型的超节点算力。",
+        "腾讯云Agentic SOC开放体验 36氪获悉，据腾讯安全消息，腾讯云安全推出AI工作台-Agentic SOC（AI原生安全运营中心），由AI Agent接手看告警、查事件，7×24运行并给出失陷、可疑、正常三级结论和可复核报告。",
+        "阿里巴巴向全球科学家开放科研大模型服务 36氪获悉，阿里巴巴12月4日宣布，开放其研发的“百慕大”科研大模型系统，为全球科学家提供服务，推动跨学科知识融合，加速科学发现与创新进程。"
+      ]
+    },
+    {
+      "id": "auto-706429bcb4",
+      "title": "Edge AI Daily 早报（12月5日）",
+      "category": "model",
+      "date": "2026-12-05",
+      "time": "09:07",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8229909.html",
+      "featured": false,
+      "tags": [
+        "智能体",
+        "政策"
+      ],
+      "summary": "谷歌Gemini 4 Neon接入搜索、开放百万Token上下文，Gemini API支持会话中途更新指令与工具；Meta以Muse智能体贯穿挂件与眼镜入口。",
+      "body": [
+        "谷歌Gemini 4 Neon接入搜索、开放百万Token上下文，Gemini API支持会话中途更新指令与工具；Meta以Muse智能体贯穿挂件与眼镜入口。OpenAI年化营收约500亿美元、持平且低于内部目标，AI板块周期性重估；英伟达出口合规受参议院审查。"
+      ]
+    },
+    {
+      "id": "auto-d4489f312b",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "category": "industry",
+      "date": "2026-12-05",
+      "time": "08:14",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its…",
+      "body": [
+        "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
+      ]
+    },
+    {
+      "id": "auto-94d1f0825f",
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "category": "model",
+      "date": "2026-12-05",
+      "time": "06:09",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthe…",
+      "body": [
+        "Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X.",
+        "\"hearing … it's probably over for [Bitcoin],\" read a popular X post.",
+        "More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies."
+      ]
+    },
+    {
+      "id": "auto-2b5d4a9d82",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "category": "model",
+      "date": "2026-12-05",
+      "time": "05:02",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "body": [
+        "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
+      ]
+    },
+    {
+      "id": "auto-6eb4257655",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "category": "industry",
+      "date": "2026-12-05",
+      "time": "02:52",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effec…",
+      "body": [
+        "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
+      ]
+    },
+    {
+      "id": "auto-0a47acb560",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "category": "industry",
+      "date": "2026-12-05",
+      "time": "01:44",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI dat…",
+      "body": [
+        "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges.",
+        "The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to […]"
+      ]
+    },
+    {
+      "id": "auto-9ea733bc30",
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "category": "model",
+      "date": "2026-12-05",
+      "time": "01:11",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users a…",
+      "body": [
+        "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November.",
+        "According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted."
+      ]
+    },
     {
       "id": "auto-07351455f3",
       "title": "AirTrunk将在日本投资约200亿美元用于新数据中心开发",
@@ -5156,221 +5372,6 @@ window.AI_DAILY_DATA = {
       "summary": "36氪获悉，A股三大指数集体高开，沪指高开0.27%，深成指高开0.87%，创业板指高开1.19%；太空算力、物理AI、冰雪旅游概念领涨，通宇通讯、上纬新材涨超4%，大连圣亚涨超2%；",
       "body": [
         "36氪获悉，A股三大指数集体高开，沪指高开0.27%，深成指高开0.87%，创业板指高开1.19%；太空算力、物理AI、冰雪旅游概念领涨，通宇通讯、上纬新材涨超4%，大连圣亚涨超2%；银行、生物育种、油气板块跌幅居前，秋乐种业跌超5%，中国石油跌超2%，中信银行跌超1%"
-      ]
-    },
-    {
-      "id": "auto-81d284faa1",
-      "title": "AI会撞上的下一堵墙可能是水",
-      "category": "industry",
-      "date": "2026-11-09",
-      "time": "09:20",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8197774.html",
-      "featured": false,
-      "tags": [
-        "算力"
-      ],
-      "summary": "世界经济论坛的报告估计，全球约45%的数据中心设施位于高水压力地区",
-      "body": [
-        "世界经济论坛的报告估计，全球约45%的数据中心设施位于高水压力地区"
-      ]
-    },
-    {
-      "id": "auto-9bb4514eb6",
-      "title": "8点1氪丨黄仁勋发布全员信承认婚外情；比亚迪高管回应收购玛莎拉蒂传闻；Anthropic估值被砍至1.2万亿至1.3万亿美元",
-      "category": "industry",
-      "date": "2026-11-09",
-      "time": "08:01",
-      "source": "36氪",
-      "url": "https://36kr.com/p/4061760472585347?f=rss",
-      "featured": false,
-      "tags": [
-        "算力",
-        "政策",
-        "融资"
-      ],
-      "summary": "今日热点导览 Meta首席战略官离职转投AI推理初创公司Fireworks Anthropic拟于本周启动IPO路演 特斯拉将逐步停产Cybertruck，销量仅达预期一成 央行连续24月增持黄金",
-      "body": [
-        "今日热点导览 Meta首席战略官离职转投AI推理初创公司Fireworks Anthropic拟于本周启动IPO路演 特斯拉将逐步停产Cybertruck，销量仅达预期一成 央行连续24月增持黄金，创近两年最大加仓手笔 欧洲多国爆发抗议，要求暂停数据中心建设 iPhone Duo仍有大量热门应用未适配 TOP 3大新闻 黄仁勋发布致英伟达全员信承认婚外情：我深感抱歉 北京时间11月9日，英伟达CEO黄仁勋近日向公司员工发出一封道歉信，承认自己对妻子不忠，并就此向家人、公司员工、董事会及股东公开道歉。据The Verge报道，英伟达董事会已宣布启动独立调查。黄仁勋在信中强调，自己将继续全力投入英伟达的工作，并努力重新赢得员工、董事会及股东的信任。以下为黄仁勋道歉信全文： 致英伟达的各位同事： 我欠我的家人，以及你们所有人一个道歉。",
-        "我对妻子不忠。我的行为伤害了她和我们的孩子。对于我所做的一切，没有任何借口。我深感抱歉。",
-        "一直以来，我的家人给予了我爱与支持。他们本应得到我的诚实与忠诚，但我却辜负了他们，也破坏了我们共同建立的生活。我愿意为自己的所作所为及造成的伤害承担全部责任，并接受因此受到的批评。"
-      ]
-    },
-    {
-      "id": "auto-d2fc503470",
-      "title": "Here’s the full text of Jensen Huang’s memo to Nvidia",
-      "category": "model",
-      "date": "2026-11-09",
-      "time": "06:54",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1029595/full-text-jensen-huang-affair-memo-nvidia",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "On Sunday, Nvidia announced it was launching an investigation into CEO Jensen Huang's relationship…",
-      "body": [
-        "On Sunday, Nvidia announced it was launching an investigation into CEO Jensen Huang's relationship with Alice Huang, an AI executive and agent of the Chinese government.",
-        "In addition to the Board of Directors announcing the investigation, Huang sent a memo to Nvidia employees acknowledging the affair.",
-        "You can read the full text below."
-      ]
-    },
-    {
-      "id": "auto-679cb85c50",
-      "title": "Nvidia will investigate CEO Jensen Huang’s relationship with possible Chinese spy",
-      "category": "model",
-      "date": "2026-11-09",
-      "time": "05:00",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/08/nvidia-says-its-investigating-ceo-jensen-huangs-relationship-with-possible-chinese-spy/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "In a memo to the company, Huang admitted that he had an affair.",
-      "body": [
-        "In a memo to the company, Huang admitted that he had an affair."
-      ]
-    },
-    {
-      "id": "auto-ef972e9c44",
-      "title": "Nvidia is investigating Jensen Huang’s relationship with a Chinese spy",
-      "category": "model",
-      "date": "2026-11-09",
-      "time": "04:55",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1029562/nvidia-investigating-jensen-huang-relationship-chinese-spy",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Nvidia has announced that it is opening an investigation into CEO Jensen Huang and his relationship…",
-      "body": [
-        "Nvidia has announced that it is opening an investigation into CEO Jensen Huang and his relationship with Megaspeed executive Alice Huang, who was reportedly recruited by China's Ministry of State Security to spy on the company.",
-        "A statement posted by the board of directors reads: The NVIDIA Board is initiating an independent investigation in light […]"
-      ]
-    },
-    {
-      "id": "auto-849e2bd9aa",
-      "title": "Apple is racing to make Siri more agentic",
-      "category": "model",
-      "date": "2026-11-09",
-      "time": "03:18",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1029552/apple-siri-ai-agentic",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "Bloomberg's Mark Gurman says CEO John Ternus is pressuring AI czar Craig Federighi to accelerate th…",
-      "body": [
-        "Bloomberg's Mark Gurman says CEO John Ternus is pressuring AI czar Craig Federighi to accelerate the Siri roadmap and deliver a powerful AI agent that can compete with OpenAI's Dots or Meta's Muse.",
-        "While Federighi has delivered a functional version of Siri AI on an incredibly short timeline, the company has no illusions that it's […]"
-      ]
-    },
-    {
-      "id": "auto-19c12b8b37",
-      "title": "华为、OpenAI、字节等科技巨头为何都要插手制药？",
-      "category": "model",
-      "date": "2026-11-08",
-      "time": "20:13",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8197608.html",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "为何科技巨头都要插手制药？以及，AI到底能给制药带来多大改变？",
-      "body": [
-        "为何科技巨头都要插手制药？以及，AI到底能给制药带来多大改变？"
-      ]
-    },
-    {
-      "id": "auto-ce9436b789",
-      "title": "中石油60%控股，与宇树、泛界合设公司，油气机器人“验收权”不能交给外部厂商",
-      "category": "policy",
-      "date": "2026-11-08",
-      "time": "20:09",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8197535.html",
-      "featured": false,
-      "tags": [
-        "机器人"
-      ],
-      "summary": "中石油控股三方合营，锚定油气具身机器人标准定义。",
-      "body": [
-        "中石油控股三方合营，锚定油气具身机器人标准定义。"
-      ]
-    },
-    {
-      "id": "auto-091d0131ac",
-      "title": "从资本密集到人力密集：全球AI的瓶颈，卡在缺乏“电工”",
-      "category": "industry",
-      "date": "2026-11-08",
-      "time": "14:55",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8194549.html",
-      "featured": false,
-      "tags": [
-        "算力"
-      ],
-      "summary": "AI 基建瓶颈几经转移：从 GPU、电力、电气设备，如今落到电工等施工人力。资本可买断设备排期，却无法压缩技工数年培养周期。",
-      "body": [
-        "AI 基建瓶颈几经转移：从 GPU、电力、电气设备，如今落到电工等施工人力。资本可买断设备排期，却无法压缩技工数年培养周期。这场 AI 竞赛，正从资本密集转向人力密集，人力供给约束，或将决定算力扩张长期上限。"
-      ]
-    },
-    {
-      "id": "auto-fc8dc19e3d",
-      "title": "Edge AI Daily 早报（11月8日）",
-      "category": "industry",
-      "date": "2026-11-08",
-      "time": "08:58",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8197405.html",
-      "featured": false,
-      "tags": [
-        "智能体",
-        "算力",
-        "融资"
-      ],
-      "summary": "AI资本重定价：OpenAI首笔融资110亿美元、估值1.25万亿美元但目标缩减，Anthropic IPO估值下修；",
-      "body": [
-        "AI资本重定价：OpenAI首笔融资110亿美元、估值1.25万亿美元但目标缩减，Anthropic IPO估值下修；科技股抛售、微软停租甲骨文旧芯片、欧央行审查数据中心贷款，Meta发债250亿美元。Meta免费下放Muse主动记忆，谷歌PPG高血压筛查登《自然》，特斯拉拟租赁Optimus，OpenAI逆势扩张数据中心，AWS切割H100。Agent与6G开源标准推进；中国侧苹果Siri AI入华开关现身，美制裁中企。"
-      ]
-    },
-    {
-      "id": "auto-5086a4279d",
-      "title": "Megaspeed exec was recruited to spy on Nvidia CEO, according to US intelligence memo",
-      "category": "model",
-      "date": "2026-11-08",
-      "time": "05:17",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/07/chinese-exec-was-recruited-to-spy-on-nvidia-ceo-according-to-us-intelligence-memo/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "A memo circulated earlier this year reportedly claimed that China’s Ministry of State Security recr…",
-      "body": [
-        "A memo circulated earlier this year reportedly claimed that China’s Ministry of State Security recruited a female technology executive to spy on Nvidia's CEO."
-      ]
-    },
-    {
-      "id": "auto-1b9c00e732",
-      "title": "NYT Cooking’s AI assistant saved my weeknight chicken, but almost ruined my cake",
-      "category": "policy",
-      "date": "2026-11-07",
-      "time": "23:47",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1029489/nyt-cooking-ai-assistant-review",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Around 7PM each weeknight, I find myself standing in front of the fridge, trying to decide on somet…",
-      "body": [
-        "Around 7PM each weeknight, I find myself standing in front of the fridge, trying to decide on something for dinner that won't make my husband complain, \"Chicken again?\" Yes, I should meal plan more, but I don't, so this is where I'm at.",
-        "A nightly battle in which the chicken usually wins."
       ]
     }
   ]
