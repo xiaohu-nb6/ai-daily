@@ -1,8 +1,227 @@
 /* AI 前沿日报 · 数据文件（由 scripts/refresh_news.py 生成，可手工编辑） */
 window.AI_DAILY_DATA = {
-  "updatedAt": "2026-12-05T16:13:53+08:00",
-  "edition": "2026-12-05",
+  "updatedAt": "2026-12-06T15:58:30+08:00",
+  "edition": "2026-12-06",
   "articles": [
+    {
+      "id": "auto-4dd315547b",
+      "title": "CoreWeave敲定43亿美元GPU抵押贷款，为AI基础设施扩张提供资金",
+      "category": "industry",
+      "date": "2026-12-06",
+      "time": "15:42",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4100365850133767?f=rss",
+      "featured": false,
+      "tags": [
+        "算力",
+        "融资"
+      ],
+      "summary": "12月6日，AI云计算服务商CoreWeave敲定一笔规模达43亿美元的延迟提款定期贷款，以满足已签约客户的算力需求，并为进一步扩大AI基础设施规模提供资金支持。",
+      "body": [
+        "12月6日，AI云计算服务商CoreWeave敲定一笔规模达43亿美元的延迟提款定期贷款，以满足已签约客户的算力需求，并为进一步扩大AI基础设施规模提供资金支持。该笔贷款以数千块用于云计算基础设施的GPU作为抵押，获得投资级信用评级，贷款利率为有担保隔夜融资利率（SOFR）加300个基点。（新浪财经）"
+      ]
+    },
+    {
+      "id": "auto-b928293f9e",
+      "title": "【数智周报】DeepSeek开源华为昇腾平台生产级推理代码；OceanBase首轮融资超40亿元，估值超240亿元；Anthropic因AI安全推迟下一代模型训练",
+      "category": "model",
+      "date": "2026-12-06",
+      "time": "15:30",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8230067.html",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "算力",
+        "政策"
+      ],
+      "summary": "（11月30日-12月5日）DeepSeek发布AI风险管理政策；鸿蒙生态设备规模已破14.8亿；DeepSeek单款模型达100万亿Token创历史新高；ChatGPT付费用户规模突破1亿；",
+      "body": [
+        "（11月30日-12月5日）DeepSeek发布AI风险管理政策；鸿蒙生态设备规模已破14.8亿；DeepSeek单款模型达100万亿Token创历史新高；ChatGPT付费用户规模突破1亿；谷歌170亿美元加码数据中心；智元完成最新一轮融资，估值超600亿元；Cognition完成超30亿美元融资，估值达780亿美元……"
+      ]
+    },
+    {
+      "id": "auto-fb5dcdd527",
+      "title": "聚焦“人工智能+”脑机接口，国家知识产权局发布专利申请指引",
+      "category": "model",
+      "date": "2026-12-06",
+      "time": "15:21",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4100354067055620?f=rss",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "记者今天（6日）了解到，国家知识产权局组织编制“人工智能+”战略性新兴产业和未来产业专利申请系列指引，现发布“人工智能+”脑机接口相关专利申请指引",
+      "body": [
+        "记者今天（6日）了解到，国家知识产权局组织编制“人工智能+”战略性新兴产业和未来产业专利申请系列指引，现发布“人工智能+”脑机接口相关专利申请指引，指引旨在阐释现行专利法律框架下“人工智能+”脑机接口相关审查标准，引导创新主体提升专利申请质量，助推产业创新发展。（央视新闻）"
+      ]
+    },
+    {
+      "id": "auto-dce04a544a",
+      "title": "MiniMax创始人闫俊杰：H3开源四个月下载量破2亿，近30天约26次/秒",
+      "category": "model",
+      "date": "2026-12-06",
+      "time": "14:21",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4100359782532105?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "开源"
+      ],
+      "summary": "今日举办的MiniMax伙伴日活动上，MiniMax公布了其开源视频模型H3的最新生态成绩单。数据显示，H3开放权重仅4个月，累计下载量已强势突破2.05亿次，成为当前最活跃的开源视频生态。",
+      "body": [
+        "今日举办的MiniMax伙伴日活动上，MiniMax公布了其开源视频模型H3的最新生态成绩单。数据显示，H3开放权重仅4个月，累计下载量已强势突破2.05亿次，成为当前最活跃的开源视频生态。据MiniMax创始人、CEO闫俊杰介绍，H3在过去两个月内下载量呈爆发式增长。近30天内，该模型平均下载速度高达约26次/秒。在生态建设方面，H3已衍生出1893个衍生仓库，并被全球超过100家高校和实验室采纳，作为底层基础进行前沿科研与运营创新。（新浪科技）"
+      ]
+    },
+    {
+      "id": "auto-38e25b86cc",
+      "title": "AI有望辅助肾癌早期筛查",
+      "category": "model",
+      "date": "2026-12-06",
+      "time": "13:50",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4100270616396802?f=rss",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "英国剑桥大学研究人员利用最新开发的人工智能（AI）工具复核了一项肾癌筛查试验中近4000人的计算机断层扫描（CT）影像，成功识别出其中全部已确诊的13例肾癌。这项技术有望用于辅助肾癌早期筛查。",
+      "body": [
+        "英国剑桥大学研究人员利用最新开发的人工智能（AI）工具复核了一项肾癌筛查试验中近4000人的计算机断层扫描（CT）影像，成功识别出其中全部已确诊的13例肾癌。这项技术有望用于辅助肾癌早期筛查。（新华社）"
+      ]
+    },
+    {
+      "id": "auto-97f279ef6b",
+      "title": "“鹿明机器人”完成数亿元A+轮融资",
+      "category": "industry",
+      "date": "2026-12-06",
+      "time": "12:31",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4100224523305984?f=rss",
+      "featured": false,
+      "tags": [
+        "融资",
+        "机器人"
+      ],
+      "summary": "36氪获悉，具身智能公司“鹿明机器人”近日完成数亿元A+轮融资，本轮由中泰资本、锡洲国际、柯力传感、盛堃投资、雄安未来产业基金等投资方联合投资。",
+      "body": [
+        "36氪获悉，具身智能公司“鹿明机器人”近日完成数亿元A+轮融资，本轮由中泰资本、锡洲国际、柯力传感、盛堃投资、雄安未来产业基金等投资方联合投资。资金将主要用于机器人技能生产系统研发、机器人本体量产与新产品开发，以及高价值产业场景的规模化拓展。"
+      ]
+    },
+    {
+      "id": "auto-dddaa61c20",
+      "title": "多地出台智能网联汽车产业新政，加速布局L3、L4级高阶自动驾驶",
+      "category": "model",
+      "date": "2026-12-06",
+      "time": "10:21",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4100124058665987?f=rss",
+      "featured": false,
+      "tags": [
+        "算力",
+        "政策",
+        "机器人"
+      ],
+      "summary": "12月8日，《广东省智能网联汽车发展促进条例（征求意见稿）》听证会将召开，小马智行、文远知行、小鹏汽车、广汽集团等将出席。",
+      "body": [
+        "12月8日，《广东省智能网联汽车发展促进条例（征求意见稿）》听证会将召开，小马智行、文远知行、小鹏汽车、广汽集团等将出席。据悉，广东拟推动车规级芯片、智能传感器、自动驾驶算法、感知通信技术、车路云一体化等关键核心技术突破。除了广东，近期，全国多地发布支持智能网联汽车产业发展的新政。其中，山东发布《山东省智能网联新能源汽车产业高质量发展行动计划（2026-2030年）》，提出提升L2级智能网联整车规模化供给能力，加快L3、L4级高阶自动驾驶技术方案研发布局，积极争取L3、L4级全新车型省内排产。同时，《浙江省新能源汽车产业集群发展三年行动计划（2026—2028年）》近期出台。浙江将推动L3级及以上级别自动驾驶车型产业化进程。杭州也将单独出台相关三年行动方案。另外，重庆在《支持智能网联新能源汽车产业发展政策措施（征求意见稿）》中提出，支持开展智能网联汽车准入和上路通行试点，鼓励整车企业加快自动驾驶技术研发和创新应用。（证券时报）"
+      ]
+    },
+    {
+      "id": "auto-728c04522f",
+      "title": "Edge AI Daily 早报（12月6日）",
+      "category": "industry",
+      "date": "2026-12-06",
+      "time": "09:47",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8230339.html",
+      "featured": false,
+      "tags": [
+        "算力",
+        "安全"
+      ],
+      "summary": "前沿AI竞争从用户入口争夺转向收入质量与安全治理的双重验证。英伟达因出口管制与财务报告内控重大缺陷延期提交10-Q，黄仁勋主导年审50至100家投资与并购标的；",
+      "body": [
+        "前沿AI竞争从用户入口争夺转向收入质量与安全治理的双重验证。英伟达因出口管制与财务报告内控重大缺陷延期提交10-Q，黄仁勋主导年审50至100家投资与并购标的；特朗普一边推动1.5万亿美元防务预算押注AI芯片及国内供应链，一边对英伟达保留调查裁量。"
+      ]
+    },
+    {
+      "id": "auto-a3e447c45d",
+      "title": "美国大模型为何再度领先？从蒸馏到RSI，中美AI模型竞争可能迈入新阶段",
+      "category": "model",
+      "date": "2026-12-06",
+      "time": "09:25",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8230262.html",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "算力"
+      ],
+      "summary": "从最新榜单变化切入，复盘国产大模型此前依靠工程优化、蒸馏快速追赶的历程，剖析算力受限、蒸馏通道收窄等挑战，重点解读 RSI 递归自改进带来的新竞争逻辑，提出中国需搭建自主闭环研发体系的判断。",
+      "body": [
+        "从最新榜单变化切入，复盘国产大模型此前依靠工程优化、蒸馏快速追赶的历程，剖析算力受限、蒸馏通道收窄等挑战，重点解读 RSI 递归自改进带来的新竞争逻辑，提出中国需搭建自主闭环研发体系的判断。"
+      ]
+    },
+    {
+      "id": "auto-d388754af4",
+      "title": "清华系具身智能公司完成数亿元A+轮融资，加速机器人技能走向规模化生产｜硬氪首发",
+      "category": "industry",
+      "date": "2026-12-06",
+      "time": "09:00",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4097714827166729?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "融资",
+        "机器人"
+      ],
+      "summary": "作者｜黄楠 编辑｜袁斯来 硬氪获悉，具身智能公司「鹿明机器人」近日完成数亿元A+轮融资，本轮由中泰资本、锡洲国际、柯力传感、盛堃投资、雄安未来产业基金等投资方联合投资。",
+      "body": [
+        "作者｜黄楠 编辑｜袁斯来 硬氪获悉，具身智能公司「鹿明机器人」近日完成数亿元A+轮融资，本轮由中泰资本、锡洲国际、柯力传感、盛堃投资、雄安未来产业基金等投资方联合投资。资金将主要用于机器人技能生产系统研发、机器人本体量产与新产品开发，以及高价值产业场景的规模化拓展。",
+        "从本轮投资方结构来看，当中涵盖了金融机构、产业资本以及“国家队”基金等不同类型机构。除资金支持外，这些机构在产业资源、资本市场专业能力、供应链和技术协同等方面的积累，有望为鹿明后续的产品落地与场景拓展提供协同空间，以及在未来为公司走向资本市场做提前筹备。",
+        "鹿明机器人成立于2024年，公司瞄准真实产业场景中的作业任务，搭建起覆盖数据、模型、技能、机器人本体的全栈体系，并以自研的Lumos NexCore为核心，推动机器人技能摆脱单点定制开发的模式，走向标准化生产、持续迭代进化与规模化落地。"
+      ]
+    },
+    {
+      "id": "auto-4de2fd8e43",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "category": "model",
+      "date": "2026-12-06",
+      "time": "04:22",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off…",
+      "body": [
+        "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+      ]
+    },
+    {
+      "id": "auto-a0e494d12a",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "category": "model",
+      "date": "2026-12-06",
+      "time": "03:52",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in…",
+      "body": [
+        "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security.",
+        "These flaws are baked into the mathematics of our current cryptographic systems.",
+        "The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]"
+      ]
+    },
     {
       "id": "auto-328b2aa743",
       "title": "AI热潮催生“登月型富豪”，全球亿万富豪首次突破3000人",
@@ -5155,223 +5374,6 @@ window.AI_DAILY_DATA = {
       "summary": "平头哥的IPO，是阿里在经历云与菜鸟分拆受挫后，重启资本棋局的战略性落子。",
       "body": [
         "平头哥的IPO，是阿里在经历云与菜鸟分拆受挫后，重启资本棋局的战略性落子。"
-      ]
-    },
-    {
-      "id": "auto-41b10126ae",
-      "title": "千问新物种，需要旧王李佳琦",
-      "category": "model",
-      "date": "2026-11-10",
-      "time": "09:18",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8198647.html",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "卖AI“小样”，阿里的双11算盘打到哪儿了？",
-      "body": [
-        "卖AI“小样”，阿里的双11算盘打到哪儿了？"
-      ]
-    },
-    {
-      "id": "auto-263bd717a4",
-      "title": "验证码拦不住个人Agent了",
-      "category": "model",
-      "date": "2026-11-10",
-      "time": "09:10",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8198652.html",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "至少代填邮件验证码这一步，现在AI可以代劳了。",
-      "body": [
-        "至少代填邮件验证码这一步，现在AI可以代劳了。"
-      ]
-    },
-    {
-      "id": "auto-903e16a280",
-      "title": "中信建投计算机行业2027年投资策略：建议关注国产算力等四个方向",
-      "category": "industry",
-      "date": "2026-11-10",
-      "time": "09:09",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4063229051458433?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "算力"
-      ],
-      "summary": "36氪获悉，中信建投证券研报称，2026年A股AI产业基于“小龙虾”的火爆、模型快速迭代和全球Capex投入持续加大，计算机板块走出上半年“资本开支增加带动硬件需求预期持续上升”",
-      "body": [
-        "36氪获悉，中信建投证券研报称，2026年A股AI产业基于“小龙虾”的火爆、模型快速迭代和全球Capex投入持续加大，计算机板块走出上半年“资本开支增加带动硬件需求预期持续上升”，下半年“应用预期升温”的行情。当前，国内智算中心建设加速，国产AI芯片在训练、推理侧渗透率持续提升，AI应用从概念验证走向垂直场景落地，模型ARR和token增长呈指数级，算力服务价格水涨船高，AI产业发展高景气度维持。展望2027年，AI行业投资主线将从投入预期转向ROI兑现，产业核心变量是国产化提升速度与应用商业化验证，建议关注国产算力、AI应用与模型、信创与未来产业四个方向。"
-      ]
-    },
-    {
-      "id": "auto-54644da033",
-      "title": "券商密集发布2027年投资策略：AI叙事尚未结束，做好分散配置",
-      "category": "industry",
-      "date": "2026-11-10",
-      "time": "09:01",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4063197970174850?f=rss",
-      "featured": false,
-      "tags": [
-        "融资"
-      ],
-      "summary": "进入11月，卖方机构密集发布2027年投资策略。继中信证券、华泰证券之后，中信建投证券、浙商证券等多家券商本周将举办线下策略会。",
-      "body": [
-        "进入11月，卖方机构密集发布2027年投资策略。继中信证券、华泰证券之后，中信建投证券、浙商证券等多家券商本周将举办线下策略会。整体来看，券商普遍认为，AI（人工智能）产业叙事尚未结束，科技板块内部走势或将分化，非AI板块同样具备结构性修复空间，市场不必过度悲观。在结构性机会大于全市场估值抬升的预期下，多家卖方机构建议，投资者布局2027年市场应立足基本面，做好分散配置。（证券时报）"
-      ]
-    },
-    {
-      "id": "auto-0f6032cfaf",
-      "title": "Edge AI Daily 早报（11月10日）",
-      "category": "industry",
-      "date": "2026-11-10",
-      "time": "08:32",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8198977.html",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "英伟达董事会就CEO黄仁勋被指成为外国情报行动目标启动独立调查，黄仁勋承认个人不忠并配合调查，股价三日累计下跌约13.6%、市值蒸发超7000亿美元",
-      "body": [
-        "英伟达董事会就CEO黄仁勋被指成为外国情报行动目标启动独立调查，黄仁勋承认个人不忠并配合调查，股价三日累计下跌约13.6%、市值蒸发超7000亿美元，亚洲供应链同步重挫——SK海力士跌11.7%、台积电跌8.5%，市场重估关键人依赖与治理折价。"
-      ]
-    },
-    {
-      "id": "auto-1f997ccf9f",
-      "title": "David Ellison says AI could be the ‘biggest creative unlock in modern history’",
-      "category": "model",
-      "date": "2026-11-10",
-      "time": "08:28",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/entertainment/1030510/paramount-skydance-david-ellison-ai",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "During Paramount Skydance's latest earnings call, CEO David Ellison said \"it's hard to imagine\" AI…",
-      "body": [
-        "During Paramount Skydance's latest earnings call, CEO David Ellison said \"it's hard to imagine\" AI won't have a bigger impact on the film industry than CGI.",
-        "In response to a question about the company's outlook for AI, Ellison said: \"I think when you zoom out and look at production, AI really has the potential to […]"
-      ]
-    },
-    {
-      "id": "auto-3ddfe84531",
-      "title": "Here’s what Trump said he knew about Jensen Huang",
-      "category": "model",
-      "date": "2026-11-10",
-      "time": "08:02",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1030446/trump-jensen-huang-press-conference",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "President Trump held a White House press briefing earlier today and responded to several questions…",
-      "body": [
-        "President Trump held a White House press briefing earlier today and responded to several questions about his knowledge of Nvidia CEO Jensen Huang's affair with an alleged Chinese spy.",
-        "Huang said this weekend that he had been \"​​unfaithful\" to his wife, and the company has opened an investigation into Huang.",
-        "Recent articles from The New […]"
-      ]
-    },
-    {
-      "id": "auto-1d75d4434d",
-      "title": "8点1氪丨外媒称黄仁勋或被英伟达免职，尚未指定接班人；突然大规模封号，ChatGPT回应；买烟可优先结账？零食有鸣回应",
-      "category": "model",
-      "date": "2026-11-10",
-      "time": "08:01",
-      "source": "36氪",
-      "url": "https://36kr.com/p/4063180322526336?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "智能体",
-        "算力"
-      ],
-      "summary": "今日热点导览 王健林任万达商管董事长 董宇辉自有品牌回应“首款蛋糕9个月保质期” 玛莎拉蒂将与尊界合作，推动本地化生产 美民主党拟对马斯克等发起调查 SpaceX拟在得州建设240亿美元超级计算设施…",
-      "body": [
-        "今日热点导览 王健林任万达商管董事长 董宇辉自有品牌回应“首款蛋糕9个月保质期” 玛莎拉蒂将与尊界合作，推动本地化生产 美民主党拟对马斯克等发起调查 SpaceX拟在得州建设240亿美元超级计算设施 TOP 3大新闻 外媒：黄仁勋或被英伟达免职，尚未指定接班人 美东时间11月8日，英伟达创始人兼CEO黄仁勋于致员工信中承认婚外情，并向董事会、员工及全球股东致歉。英伟达董事会已宣布由独立董事和外部律师启动调查。彭博社报道称，作为英伟达联合创始人，黄仁勋以亲力亲为、不知疲倦的管理风格著称。这家公司尚未公布明确的接班计划，黄仁勋也没有明显的指定接班人。他多次表示希望在未来数十年继续执掌英伟达，并围绕自己建立了一种非正式的组织架构度。据路透社报道，美国投资机构Yorkville Ives的合伙人兼高级董事总经理丹·艾夫斯表示：“显然，根据董事会的调查结果，黄仁勋可能被免去首席执行官职务。”（中新经纬） 突然大规模封号，ChatGPT回应 11月8日，多家技术社区集中曝出OpenAI突发大规模账号封禁事件，大量用户在Reddit、国内开发者社群反馈ChatGPT账号无预警停用，其中包括每月订阅费用为200美元的Pro用户。部分用户表示，账号被封前没有收到任何通知，长期积累的聊天记录和工作资料也因此无法访问。",
-        "有网友推测这是OpenAI防止用户薅羊毛，开始限制同一台设备的账号上限。业内人士表示，OpenAI这个举止，绝非突然。之前，他们开启了逆向反代，还将ChatGPT和Codex合并为一个Token池。几天前，他们就悄悄锁死了单设备的付费号上限。还上线了一份《理解ChatGPT的支付卡与设备限制》的官方文件，将Go、Plus以及Pro 100、Pro 200、Pro 500档位，全部纳入了硬性配额管控。",
-        "对此，OpenAI Support账号作出回复，表示由于涉及具体账号信息，无法在公开社区论坛处理账号停用申诉。用户应通过封禁通知邮件中的链接提出申诉；如果没有收到邮件，可以通过官方申诉表单或帮助中心联系客服。该回复并未解释用户账号被封的具体原因。（第一财经） 买烟可优先结账？零食有鸣回应 近日，有网友在社交平台发帖称，零食有鸣某门店张贴着“购买香烟者优先结账”的提示，并称“保证真烟，假一赔百”。该消息迅速在网上发酵，引发大量网友吐槽。有消费者在评论区留言，“只听过军人优先、急救优先，第一次看到买烟优先”。还有人表示，“要是大家都排着队，有人直接优先，换谁心里都会不舒服”。大家普遍认为，商家可以设置快速通道，但不能以购买香烟作为享受优先服务的门槛。这种差异化对待，本身就容易传递出不利于控烟的导向。"
-      ]
-    },
-    {
-      "id": "auto-9190d7e75c",
-      "title": "Everything we know so far about the Nvidia spy scandal targeting CEO Jensen Huang",
-      "category": "model",
-      "date": "2026-11-10",
-      "time": "07:46",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "The leather-jacketed CEO of Nvidia, Jensen Huang, has acknowledged an affair with Megaspeed exec Al…",
-      "body": [
-        "The leather-jacketed CEO of Nvidia, Jensen Huang, has acknowledged an affair with Megaspeed exec Alice Huang, spurring an investigation by his company and intense discussions worldwide.",
-        "Recent reporting noted that since last year, US intelligence reports had identified Alice Huang (no relation) as not only the exec for an AI compute company renting access to […]"
-      ]
-    },
-    {
-      "id": "auto-0d809631c7",
-      "title": "【钛晨报】“星云星座计划”发布，中国太空算力网加快部署；对冲基金以史上最快的速度之一抛售全球科技股；谷歌推出两款新TPU芯片，加码与英伟达竞争",
-      "category": "industry",
-      "date": "2026-11-10",
-      "time": "07:20",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8198851.html",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "多模态",
-        "算力"
-      ],
-      "summary": "中国10月CPI同比上涨0.7%，环比持平；李强签署国务院令，公布《中医药传统知识保护条例》；字节跳动发布豆包图像模型Seedream 5.5；英伟达宣布对多家韩国AI初创企业投资计划；",
-      "body": [
-        "中国10月CPI同比上涨0.7%，环比持平；李强签署国务院令，公布《中医药传统知识保护条例》；字节跳动发布豆包图像模型Seedream 5.5；英伟达宣布对多家韩国AI初创企业投资计划；媒体：黄仁勋或被英伟达免职，尚未指定接班人；AMD：第五代EPYC处理器为谷歌TPU 8tx提供主机基础设施"
-      ]
-    },
-    {
-      "id": "auto-9034dc0cd7",
-      "title": "Edge AI Daily 早报（11月9日）",
-      "category": "industry",
-      "date": "2026-11-09",
-      "time": "09:28",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8197806.html",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "智能体",
-        "算力"
-      ],
-      "summary": "中期选举后美国46项数据中心公投否决扩张，AI基建进入许可时代；纳指单日跌5.5%、费半跌12%，亚洲市场熔断。Anthropic斥34亿美元购1.7GW燃气发电机",
-      "body": [
-        "中期选举后美国46项数据中心公投否决扩张，AI基建进入许可时代；纳指单日跌5.5%、费半跌12%，亚洲市场熔断。Anthropic斥34亿美元购1.7GW燃气发电机，伯恩斯坦估OpenAI至2030年算力支出或达6140亿美元。苹果推进Siri自主智能体，世界模型竞赛升温。AI攻击链反转，网络安全进入黑暗时代；Snapchat、NHTSA、NASA与苹果税收监管同步演进。"
-      ]
-    },
-    {
-      "id": "auto-f14eb76c64",
-      "title": "A股三大指数集体高开，太空算力概念走强",
-      "category": "industry",
-      "date": "2026-11-09",
-      "time": "09:27",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4061849704305539?f=rss",
-      "featured": false,
-      "tags": [
-        "算力"
-      ],
-      "summary": "36氪获悉，A股三大指数集体高开，沪指高开0.27%，深成指高开0.87%，创业板指高开1.19%；太空算力、物理AI、冰雪旅游概念领涨，通宇通讯、上纬新材涨超4%，大连圣亚涨超2%；",
-      "body": [
-        "36氪获悉，A股三大指数集体高开，沪指高开0.27%，深成指高开0.87%，创业板指高开1.19%；太空算力、物理AI、冰雪旅游概念领涨，通宇通讯、上纬新材涨超4%，大连圣亚涨超2%；银行、生物育种、油气板块跌幅居前，秋乐种业跌超5%，中国石油跌超2%，中信银行跌超1%"
       ]
     }
   ]
