@@ -1,8 +1,227 @@
 /* AI 前沿日报 · 数据文件（由 scripts/refresh_news.py 生成，可手工编辑） */
 window.AI_DAILY_DATA = {
-  "updatedAt": "2026-12-06T15:58:30+08:00",
-  "edition": "2026-12-06",
+  "updatedAt": "2026-12-07T16:45:38+08:00",
+  "edition": "2026-12-07",
   "articles": [
+    {
+      "id": "auto-fd7d482efd",
+      "title": "合成数据：具身智能的\"预制菜\"，不是\"满汉全席\"",
+      "category": "model",
+      "date": "2026-12-07",
+      "time": "16:17",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8231374.html",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "机器人"
+      ],
+      "summary": "2026年超千亿资本涌入世界模型与合成数据，叙事是\"真机太贵，仿真将取代它\"。本文拆六派玩家、用四十年理论史证明：合成数据能定范围，真机数据定精度。",
+      "body": [
+        "2026年超千亿资本涌入世界模型与合成数据，叙事是\"真机太贵，仿真将取代它\"。本文拆六派玩家、用四十年理论史证明：合成数据能定范围，真机数据定精度。所有热闹都在把\"瞎摸\"变成\"定向摸\"，但定向摸到最后一步，还是得真机自己伸手。"
+      ]
+    },
+    {
+      "id": "auto-b841465dd8",
+      "title": "AI接住大众服务：深夜的猫、晚高峰的充电桩和换不掉的私教",
+      "category": "model",
+      "date": "2026-12-07",
+      "time": "15:58",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4101869747831810?f=rss",
+      "featured": false,
+      "tags": [
+        "智能体"
+      ],
+      "summary": "作者｜王晗玉 编辑｜张帆 凌晨一点，家里的猫突然呕吐，你翻遍搜索引擎越查越慌，但附近的诊所早已下班；晚上八点，你在小区车棚扫码充电，插座没有反应，客服电话占线，而明天一早还要骑车上班；",
+      "body": [
+        "作者｜王晗玉 编辑｜张帆 凌晨一点，家里的猫突然呕吐，你翻遍搜索引擎越查越慌，但附近的诊所早已下班；晚上八点，你在小区车棚扫码充电，插座没有反应，客服电话占线，而明天一早还要骑车上班；花几千块买了六十节私教课，半年里换了四位教练，连一个深蹲都被纠正了四套说法。",
+        "相似的矛盾也体现在产业供给端。在一些新经济领域，专业人才供给跟不上需求增长，服务高峰靠加人算不过账，老师傅的经验随人员流动而流失。",
+        "这些慌乱的、郁闷的、尴尬的瞬间，正被智能体接住。过去两年，大众对AI的印象还停留在聊天；而今年，它真正改变了人们求医、出行、健身的现场。"
+      ]
+    },
+    {
+      "id": "auto-df247fbdea",
+      "title": "Claude多个模型出现错误率上升，Anthropic：正在调查",
+      "category": "model",
+      "date": "2026-12-07",
+      "time": "15:48",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4101860711646472?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型"
+      ],
+      "summary": "12月7日，Anthropic状态页面显示，Claude多个模型出现错误率上升，官方已启动调查。此次事件影响Claude网页端、Claude API、Claude Code及Claude Cowor…",
+      "body": [
+        "12月7日，Anthropic状态页面显示，Claude多个模型出现错误率上升，官方已启动调查。此次事件影响Claude网页端、Claude API、Claude Code及Claude Cowork等服务；Claude Console、Claude for Government及云平台上的Claude服务目前运行正常。（界面）"
+      ]
+    },
+    {
+      "id": "auto-9f392db4bc",
+      "title": "硅谷一线观察：五大问题看清AI周期的泡沫、监管与下一代｜2026 T-EDGE",
+      "category": "policy",
+      "date": "2026-12-07",
+      "time": "15:16",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8231445.html",
+      "featured": false,
+      "tags": [
+        "政策"
+      ],
+      "summary": "兴奋与焦虑之外，一个多面的硅谷正在成形。",
+      "body": [
+        "兴奋与焦虑之外，一个多面的硅谷正在成形。"
+      ]
+    },
+    {
+      "id": "auto-83596ab8bf",
+      "title": "深圳头部机器人关节公司完成数亿元融资，三年营收复合增长率超100%｜硬氪首发",
+      "category": "industry",
+      "date": "2026-12-07",
+      "time": "14:28",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4085007142038147?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "融资",
+        "机器人"
+      ],
+      "summary": "作者｜黄楠 编辑｜袁斯来 硬氪获悉，机器人关节公司「零差云控」近日完成数亿元C++++轮融资，投资方包括鲁信创投、海汇投资、国元创新、唐兴资本。",
+      "body": [
+        "作者｜黄楠 编辑｜袁斯来 硬氪获悉，机器人关节公司「零差云控」近日完成数亿元C++++轮融资，投资方包括鲁信创投、海汇投资、国元创新、唐兴资本。资金将重点投向核心技术研发，产能扩建及自动化升级，同时推进全球市场渠道搭建与海外业务布局。一苇资本和源式资本等共同担任融资财务顾问。",
+        "零差云控成立于2016年，公司长期聚焦高精度、高可靠性一体化谐波关节模组、磁性编码器的研发与规模化制造，面向工业自动化、医疗手术设备、电力作业、人形与具身智能机器人输出标准化动力单元解决方案，服务全球自动化产业。",
+        "依托全栈自研能力，公司完成从编码器、驱动器、控制算法，到模组结构设计、精密制造与全工况检测的完整能力建设。官方数据显示，2025年营收同比实现100%增长，预计2026年营收达数亿元；其中人形机器人相关订单快速放量，成为重要增长引擎。目前，零差云控已服务下游客户超过2000家，覆盖海内外机器人、医疗、自动化、汽车领域头部企业。"
+      ]
+    },
+    {
+      "id": "auto-cc08b83602",
+      "title": "新一代机器人走进了果园",
+      "category": "model",
+      "date": "2026-12-07",
+      "time": "13:16",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8231053.html",
+      "featured": false,
+      "tags": [
+        "机器人"
+      ],
+      "summary": "未来，果园里或许不只会出现一批新机器，还会出现一批专门经营机器人作业的新农机手。",
+      "body": [
+        "未来，果园里或许不只会出现一批新机器，还会出现一批专门经营机器人作业的新农机手。"
+      ]
+    },
+    {
+      "id": "auto-26af01f7a2",
+      "title": "8点1氪丨法拉第未来被纳斯达克通知退市；VOGUE回应“求职大学生被挂”；摩尔线程交付2万卡全功能GPU刷新单体纪录",
+      "category": "industry",
+      "date": "2026-12-07",
+      "time": "07:54",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4101394815992833?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "算力",
+        "政策"
+      ],
+      "summary": "今日热点导览 AI有望辅助肾癌早期筛查 比尔·盖茨炮轰马斯克：你的团队造成“数十万”死亡 国内首款口服GLP-1减肥药开卖",
+      "body": [
+        "今日热点导览 AI有望辅助肾癌早期筛查 比尔·盖茨炮轰马斯克：你的团队造成“数十万”死亡 国内首款口服GLP-1减肥药开卖，666元起 钟睒睒捐赠100亿元股份建钱塘大学 英伟达确认推迟提交季度10-Q文件，称内控存在重大缺陷 TOP 3大新闻 贾跃亭的法拉第未来，被纳斯达克通知退市 当地时间12月4日，法拉第未来宣布，已收到纳斯达克工作人员出具的认定函，告知公司已不再满足纳斯达克上市规则第5550(a)(2)条的持续上市要求；该规则要求上市证券须维持每股最低买盘价不低于1美元。由于公司在过去一年内实施反向拆股，公司无权享有常规的180个自然日合规整改宽限期。据此，纳斯达克向公司出具通知，公司证券面临自纳斯达克资本市场摘牌。法拉第未来表示，公司拟按期向纳斯达克听证委员会提交听证申请，就监管认定提出抗辩，并采取其他主动补救措施，力争维持持续上市地位。在听证程序中，公司计划提交一套方案，争取重新满足纳斯达克持续上市标准。（界面新闻） VOGUE回应“求职大学生被挂”：员工张某某被停职 据《VOGUE服饰与美容》微博消息，康仕广告（上海）有限公司12月5日发布关于员工违规行为的声明：公司发现，员工张某某存在一系列严重违规行为，已违反公司的员工行为准则。公司高度重视，已第一时间对其作出停职处理，并将依据公司制度对其进行处分。公司感谢广大公众的监督和关注。（界面新闻） 摩尔线程：面向大模型训练的20000卡全功能GPU产品交付 36氪获悉，摩尔线程公告，公司全功能GPU产品MTT S5000首次在单体智算集群层面实现20000卡交付。近期，公司收到终端客户反馈，由上述产品搭建的GPU智算集群已全部成功上架、点亮，系公司相关产品在大规模训练智算集群场景下取得的重要应用进展。公告提到，本次产品交付是公司智算GPU产品截至目前实现的单体智算集群层面最大规模批量交付。",
+        "AI最前沿 MiniMax创始人闫俊杰：H3开源四个月下载量破2亿，近30天约26次/秒 12月6日举办的MiniMax伙伴日活动上，MiniMax公布了其开源视频模型H3的最新生态成绩单。数据显示，H3开放权重仅4个月，累计下载量已强势突破2.05亿次，成为当前最活跃的开源视频生态。据MiniMax创始人、CEO闫俊杰介绍，H3在过去两个月内下载量呈爆发式增长。近30天内，该模型平均下载速度高达约26次/秒。在生态建设方面，H3已衍生出1893个衍生仓库，并被全球超过100家高校和实验室采纳，作为底层基础进行前沿科研与运营创新。（新浪科技） YouTube停发纯AI音乐订阅分成，以保护真人音乐人 谷歌旗下视频平台YouTube将停止为完全由AI生成的音乐发放订阅分成，以此保护音乐人收益，抵御海量粗制滥造内容的冲击。YouTube唱片音乐业务全球负责人瓦利德・迪亚布在接受采访时表示：“我们发现平台涌入了大量粗制滥造的音乐作品，这类内容正在瓜分市场份额，挤占真人音乐人的收入。”此举标志着音乐行业为管控AI带来的冲击，迈出力度显著升级的一步。（新浪财经） Anthropic和OpenAI将把后量子密码技术迁移提前至2027年上半年 Anthropic和OpenAI在一份联合声明中表示，两家公司分别发现了用于保护互联网的一些加密技术存在弱点。两家公司迅速向美国政府报告了这些弱点，此后一直与政府密切合作，包括就披露哪些信息以及何时披露进行密切磋商，同时强调必须以负责任的方式迅速采取行动。两家公司重申，坚决支持美国政府关于加快向后量子密码技术迁移的呼吁。Anthropic和OpenAI正积极将自身系统的迁移时间表从数年后大幅提前至2027年上半年，关键系统将更早完成迁移。（新浪财经） 大公司/大事件 美国证券交易所新增隔夜交易时段，每日交易时间延至23小时 当地时间12月6日，美国纳斯达克股票交易所和纽交所旗下电子交易所Arca正式转向“23/5”交易模式，即每周5天、每天23小时交易。此次转向“23/5”交易模式大幅扩展了交易窗口，新增了美东时间21时至次日凌晨4时的“隔夜交易”时段。为进行系统维护，美东时间20时至21时将暂停交易。",
+        "按冬令时换算，纳斯达克首个隔夜交易时段从北京时间12月7日上午10点持续到下午4点55分，与A股上午10点至11点半、下午1点至3点的交易时间重合，合计三个半小时。过去，A股投资者通常要在开盘时集中消化前一晚的美股行情，新增时段开启后，A股交易期间出现的消息，可以同时反映在两地报价中。（央视新闻） AI热潮催生“登月型富豪”，全球亿万富豪首次突破3000人 瑞士投资银行巨头瑞银集团（UBS）的一份年度报告显示，在人工智能（AI）热潮的推动下，全球亿万富豪（净资产达十亿美元）的数量在一年内激增逾13%，首次突破3000人。《2026年亿万富豪雄心报告》指出，这是五年来的最高年增长率，涵盖47个市场的3302位亿万富豪。其中三分之二的财富属于白手起家的富豪，主要涵盖科技、人工智能和金融市场，其中包括英伟达首席执行官黄仁勋和OpenAI首席执行官萨姆·奥尔特曼等人。所谓的“登月型亿万富豪”（Moonshot Billionaires），即投资于AI和机器人等高风险和颠覆性领域的人群财富增长最为迅猛。（澎湃新闻） 红果清理“重生”“穿越”等分类标签 12月5日，红果短剧App显示，平台搜索导航中已不再显示“重生”“穿越”等此前长期存在的题材标签。在搜索框输入相关关键词，虽仍能返回部分剧集结果，但以题材为单位的分类入口已被撤下。这一变化发生在国家广播电视总局12月1日召开微短剧专项治理推进会之后，被业内视为平台对监管要求的直接响应。（北京日报） 凯迪拉克：已对“虚假召回”诈骗行为取证，将追责 36氪获悉，凯迪拉克发布声明称，近日有不法分子冒用\"上汽通用\"\"凯迪拉克\"等看似官方的名义，向凯迪拉克车主发送虚假短信，谎称车辆涉及召回，\"以逾期召回将取消质保服务\"等理由相要挟，将不明链接谎称为上汽通用或凯迪拉克官网地址，诱导车主提供个人信息、办理所谓召回手续。上述虚假短信中提及的产品召回纯属虚构。凯迪拉克官方已对该侵权行为取证，将追究相关主体法律责任，并提醒广大车主提高警惕，切勿点击可疑链接、回复相关信息或向不明来源提供个人及车辆信息，谨防上当受骗。"
+      ]
+    },
+    {
+      "id": "auto-5134f7379b",
+      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "category": "industry",
+      "date": "2026-12-07",
+      "time": "05:42",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "body": [
+        "Anything is recommending that its app-building customers migrate to rival Replit."
+      ]
+    },
+    {
+      "id": "auto-1a9cecc753",
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "category": "model",
+      "date": "2026-12-07",
+      "time": "04:29",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "body": [
+        "attorney general appeared on multiple Sunday news shows to defend Nvidia."
+      ]
+    },
+    {
+      "id": "auto-e01a741854",
+      "title": "Apple could build an App Store for AI agents",
+      "category": "model",
+      "date": "2026-12-07",
+      "time": "03:11",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "featured": false,
+      "tags": [
+        "智能体"
+      ],
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it…",
+      "body": [
+        "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services.",
+        "There had been speculation that those third-party extensions could get their own section of the App Store.",
+        "But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]"
+      ]
+    },
+    {
+      "id": "auto-68a93b8ad9",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "category": "model",
+      "date": "2026-12-07",
+      "time": "00:32",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “…",
+      "body": [
+        "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
+      ]
+    },
+    {
+      "id": "auto-ee99a0760e",
+      "title": "YouTube is demonetizing AI music",
+      "category": "model",
+      "date": "2026-12-07",
+      "time": "00:21",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "YouTube is demonetizing AI-generated music across its platforms.",
+      "body": [
+        "YouTube is demonetizing AI-generated music across its platforms.",
+        "The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools.",
+        "It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices."
+      ]
+    },
     {
       "id": "auto-4dd315547b",
       "title": "CoreWeave敲定43亿美元GPU抵押贷款，为AI基础设施扩张提供资金",
@@ -5159,221 +5378,6 @@ window.AI_DAILY_DATA = {
       "summary": "据业内人士透露，韩国SK集团将于本周晚些时候为其高管举办一场研讨会，旨在探讨明年的商业战略。消息人士称，这场为期三天的首席执行官（CEO）研讨会将由集团会长崔泰源主持，于周四至周六举行",
       "body": [
         "据业内人士透露，韩国SK集团将于本周晚些时候为其高管举办一场研讨会，旨在探讨明年的商业战略。消息人士称，这场为期三天的首席执行官（CEO）研讨会将由集团会长崔泰源主持，于周四至周六举行，届时集团旗下主要子公司的多位高管将齐聚一堂。此次年度会议包括内部演示、讨论和外部讲座，为SK集团的高管们提供了一个回顾集团范围内关键问题并讨论来年业务战略的论坛。消息人士称，人工智能（AI）预计将成为一个关键主题，重点关注业务战略和集团附属公司之间的潜在协同效应。（新浪财经）"
-      ]
-    },
-    {
-      "id": "auto-b68981e0c1",
-      "title": "Anthropic在澳大利亚提交招股文件，当地个人投资者可参与IPO认购",
-      "category": "industry",
-      "date": "2026-11-11",
-      "time": "08:46",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4064633870488708?f=rss",
-      "featured": false,
-      "tags": [
-        "政策",
-        "融资"
-      ],
-      "summary": "Anthropic当地时间11月11日向澳大利亚证券监管机构提交文件称，当地个人投资者从当日起可通过参与此次发行的券商认购Anthropic股票。",
-      "body": [
-        "Anthropic当地时间11月11日向澳大利亚证券监管机构提交文件称，当地个人投资者从当日起可通过参与此次发行的券商认购Anthropic股票。认购预计于11月17日结束，Anthropic股票料于11月20日在纳斯达克上市交易。Anthropic计划通过IPO和私募配售筹资不超过904亿美元，发行价区间为每股70至78美元。除美国外，澳大利亚是投资者能够直接认购Anthropic股票的少数国家之一，其他地区还包括日本、加拿大以及欧洲部分国家。（界面）"
-      ]
-    },
-    {
-      "id": "auto-22d05b5eff",
-      "title": "Anthropic进军人工智能办公软件，IPO前与微软谷歌竞争升温",
-      "category": "industry",
-      "date": "2026-11-11",
-      "time": "08:40",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4064625635185794?f=rss",
-      "featured": false,
-      "tags": [
-        "融资"
-      ],
-      "summary": "Anthropic推出一系列工具，进一步将人工智能（AI）融入日常办公，与微软和谷歌展开更直接的竞争。这些功能将于周二Anthropic的一场活动上发布，包括视频通话助手、数据仪表板工具",
-      "body": [
-        "Anthropic推出一系列工具，进一步将人工智能（AI）融入日常办公，与微软和谷歌展开更直接的竞争。这些功能将于周二Anthropic的一场活动上发布，包括视频通话助手、数据仪表板工具，以及名为Claude Sheets的电子表格服务。Claude Sheets与微软Excel和谷歌Sheets非常相似，但内置Anthropic的AI功能。许多新工具将以测试版形式向付费用户开放。（新浪财经）"
-      ]
-    },
-    {
-      "id": "auto-0ff7768f8f",
-      "title": "Edge AI Daily 早报（11月11日）",
-      "category": "industry",
-      "date": "2026-11-11",
-      "time": "08:34",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8200609.html",
-      "featured": false,
-      "tags": [
-        "智能体",
-        "算力",
-        "政策"
-      ],
-      "summary": "Anthropic以发行8.25亿股、70—78美元定价冲刺纳斯达克（代码ANT），含七家芯片与云巨头260亿美元私募配售，募资上限约900亿美元",
-      "body": [
-        "Anthropic以发行8.25亿股、70—78美元定价冲刺纳斯达克（代码ANT），含七家芯片与云巨头260亿美元私募配售，募资上限约900亿美元，估值自2万亿美元退守至1.2万亿—1.3万亿美元区间；招股书显示前九月营收332亿美元、净亏损1040亿美元，8954亿美元算力承诺与Q3算力成本占营收58%构成核心矛盾。同期发布Fable 5.2与Mythos 5.2，千级智能体8天从零构建可启动操作系统、30小时完成费马大定理形式化，API降价20%。谷歌一年四发TPU并以Gemini Intelligence扩分发，Meta用Muse Ember把竞争推向单位任务成本，OpenAI收购旅行代理Odessia构建服务闭环。纽约、澳大利亚同步推进强制性AI监管。"
-      ]
-    },
-    {
-      "id": "auto-020418820d",
-      "title": "8点1氪丨英伟达及黄仁勋遭股东集体诉讼，市值两天蒸发2.85万亿；Anthropic正式启动IPO路演；阿里拟分拆平头哥独立上市",
-      "category": "industry",
-      "date": "2026-11-11",
-      "time": "08:15",
-      "source": "36氪",
-      "url": "https://36kr.com/p/4064610635781257?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "算力",
-        "政策"
-      ],
-      "summary": "今日热点导览 外交部：中美双方就两国元首年内互动安排保持着沟通 全球芯片LOF于11月10日下午开市起停牌至收市 董明珠回应格力电器业绩下滑 宝马选定LG新能源、三星SDI供应下一代动力电池 百事公…",
-      "body": [
-        "今日热点导览 外交部：中美双方就两国元首年内互动安排保持着沟通 全球芯片LOF于11月10日下午开市起停牌至收市 董明珠回应格力电器业绩下滑 宝马选定LG新能源、三星SDI供应下一代动力电池 百事公司北美业务陷入困境，裁员1000人 TOP3大新闻 黄仁勋及英伟达，被指控涉嫌欺诈股东 当地时间9日，美股收盘五分钟后，英伟达及黄仁勋便遭到股东集体诉讼，指控其涉嫌欺诈股东。分析师认为，一旦黄仁勋离任，英伟达将面临巨大的接班难题。现年63岁的黄仁勋是英伟达的核心支柱，金融数据服务商FactSet的数据显示，黄仁勋是英伟达第五大股东，持股约3.58%。分析师认为，公司目前没有成熟的接班计划，倘若黄仁勋离职，这将是一次大规模的领导层更替，而公司并未为此做好准备。",
-        "受到黄仁勋出轨事件持续发酵影响，算力芯片巨头周二继续下跌超5%，单日市值蒸发超2090亿美元，约合人民币1.39万亿元。本周前两天，公司市值累计蒸发超4200亿美元，相当于2.85万亿元。（第一财经、财联社） Anthropic正式启动IPO路演，发布相关路演视频 Anthropic于11月10日正式启动首次公开募股（IPO）路演，并在官网发布相关路演视频。公司计划发行8.25亿股A类普通股，发行价区间为每股70至78美元，按发行价上限计算，基础发行规模最高约643.5亿美元。其中，Anthropic自身发行约8.014亿股，部分现有股东出售约2365万股。公司拟以代码“ANT”在纳斯达克全球精选市场上市。承销商另拥有30天额外购买最多1.2375亿股的选择权。",
-        "11月10日，一份文件显示，谷歌、英伟达、AMD、博通、美光、微软及台积电合作伙伴公司已同意通过同步私募方式，合计认购260亿美元的Anthropic无投票权普通股，认购价格与IPO发行价相同。（新浪财经、界面新闻、财联社） 阿里巴巴：已正式申请平头哥独立上市 36氪获悉，11月10日晚，阿里巴巴集团发布公告称，已向香港联交所交表，申请旗下子公司平头哥独立上市。上市完成后，平头哥仍将是阿里巴巴子公司。公告显示，2026年9月11日，平头哥已向香港联交所递交上市申请，拟通过H股在香港联交所主板独立上市。据悉，IPO具体规模尚未最终确定。截至2026年4月，平头哥真武系列AI芯片累计出货量达56万片。"
-      ]
-    },
-    {
-      "id": "auto-fe630b3ea0",
-      "title": "【钛晨报】李强签署国务院令，公布修订后的《基金会管理条例》；阿里拟分拆平头哥独立赴港上市；Anthropic IPO定价区间确定，目标市值约1万亿美元低于预期",
-      "category": "industry",
-      "date": "2026-11-11",
-      "time": "07:20",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8200471.html",
-      "featured": false,
-      "tags": [
-        "融资"
-      ],
-      "summary": "i茅台将从“抢购”模式逐步转为日常售卖；台积电批准409亿美元资本预算，用于长期产能扩张；华为新型存储系统即将启动试商用；贾国龙质押西贝股权，股权数额超2660万；英伟达、黄仁勋遭股东集体诉讼；",
-      "body": [
-        "i茅台将从“抢购”模式逐步转为日常售卖；台积电批准409亿美元资本预算，用于长期产能扩张；华为新型存储系统即将启动试商用；贾国龙质押西贝股权，股权数额超2660万；英伟达、黄仁勋遭股东集体诉讼；国家发改委：多渠道增加普通高中和高等教育学位供给；减少个人信息泄露，首批700专用码号服务业务试点获批。"
-      ]
-    },
-    {
-      "id": "auto-2c1987e2d3",
-      "title": "OpenAI acquires Odessia, travel startup created by Sonder founder",
-      "category": "industry",
-      "date": "2026-11-11",
-      "time": "05:08",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/10/openai-acquires-odessia-travel-startup-created-by-sonder-founder/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "OpenAI has not yet said what its plans are for the future of travel.",
-      "body": [
-        "OpenAI has not yet said what its plans are for the future of travel.",
-        "But Sonder founder Francis Davidson is a well-known figure in the travel industry."
-      ]
-    },
-    {
-      "id": "auto-9020f526c6",
-      "title": "OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect",
-      "category": "model",
-      "date": "2026-11-11",
-      "time": "04:52",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/10/openai-anthropic-face-new-oversight-as-new-yorks-ai-safety-law-takes-effect/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "New York is preparing to enforce its sweeping AI safety law, requiring major developers like OpenAI…",
-      "body": [
-        "New York is preparing to enforce its sweeping AI safety law, requiring major developers like OpenAI and Anthropic to register, disclose safety practices, and report critical incidents or face fines."
-      ]
-    },
-    {
-      "id": "auto-a530cb73c0",
-      "title": "All 7 Anthropic founders will each cash out about $250M in IPO",
-      "category": "industry",
-      "date": "2026-11-11",
-      "time": "03:57",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/10/all-7-anthropic-founders-will-each-cash-out-about-250m-in-ipo/",
-      "featured": false,
-      "tags": [
-        "融资"
-      ],
-      "summary": "Each of the seven co-founders plans to sell exactly the same number of shares in the IPO, which wou…",
-      "body": [
-        "Each of the seven co-founders plans to sell exactly the same number of shares in the IPO, which would bring each of them about $250 million in cash at the midpoint of the price range while leaving the group in control of the company."
-      ]
-    },
-    {
-      "id": "auto-3a56552a15",
-      "title": "The US is winning the AI race. Jensen Huang could have blown it",
-      "category": "model",
-      "date": "2026-11-11",
-      "time": "03:31",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1031063/jensen-huang-ai-race-us-china-spy",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "As espionage targets go, Jensen Huang is perhaps one of the least surprising on Earth.",
-      "body": [
-        "As espionage targets go, Jensen Huang is perhaps one of the least surprising on Earth.",
-        "The Nvidia CEO runs one of the world's most valuable companies, controls the in-demand technology fueling the AI boom, and is cozy with presidents, CEOs, and all manner of important people.",
-        "He also wears a cool leather jacket."
-      ]
-    },
-    {
-      "id": "auto-656c0403ac",
-      "title": "Oura to acquire AI-native primary care startup Counsel Health for $625M",
-      "category": "industry",
-      "date": "2026-11-11",
-      "time": "03:23",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/10/oura-to-acquire-ai-native-primary-care-startup-counsel-health-for-625m/",
-      "featured": false,
-      "tags": [
-        "融资"
-      ],
-      "summary": "The deal comes a few weeks after Oura postponed its up to $2.2 billion IPO indefinitely, citing “un…",
-      "body": [
-        "The deal comes a few weeks after Oura postponed its up to $2.2 billion IPO indefinitely, citing “uncertainty in the IPO market.”"
-      ]
-    },
-    {
-      "id": "auto-b8c3cfe45c",
-      "title": "Anthropic reportedly plans to move forward with IPO plans",
-      "category": "industry",
-      "date": "2026-11-10",
-      "time": "09:27",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/09/anthropic-reportedly-plans-to-move-forward-with-ipo-plans/",
-      "featured": false,
-      "tags": [
-        "融资"
-      ],
-      "summary": "The AI company is expected to set its valuation range this week, the Wall Street Journal reported.",
-      "body": [
-        "The AI company is expected to set its valuation range this week, the Wall Street Journal reported."
-      ]
-    },
-    {
-      "id": "auto-89af62e561",
-      "title": "阿里芯片平头哥拟赴港IPO，募资20亿至30亿美元",
-      "category": "industry",
-      "date": "2026-11-10",
-      "time": "09:22",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8198786.html",
-      "featured": false,
-      "tags": [
-        "算力",
-        "融资"
-      ],
-      "summary": "平头哥的IPO，是阿里在经历云与菜鸟分拆受挫后，重启资本棋局的战略性落子。",
-      "body": [
-        "平头哥的IPO，是阿里在经历云与菜鸟分拆受挫后，重启资本棋局的战略性落子。"
       ]
     }
   ]
