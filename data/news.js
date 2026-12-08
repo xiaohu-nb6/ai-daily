@@ -1,8 +1,234 @@
 /* AI 前沿日报 · 数据文件（由 scripts/refresh_news.py 生成，可手工编辑） */
 window.AI_DAILY_DATA = {
-  "updatedAt": "2026-12-07T16:45:38+08:00",
-  "edition": "2026-12-07",
+  "updatedAt": "2026-12-08T19:07:54+08:00",
+  "edition": "2026-12-08",
   "articles": [
+    {
+      "id": "auto-40e5f1c3bb",
+      "title": "摩根大通正与多家人工智能企业洽谈，接入个人智能代理，实现信用卡支付",
+      "category": "model",
+      "date": "2026-12-08",
+      "time": "18:58",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4103437985859078?f=rss",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "据知情人士透露，摩根大通正在和多家AI公司洽谈直连对接方案，让智能代理可以代客户使用大通银行卡完成购物支付。这套模式，和当前绝大多数AI购物代理调用大通信用卡的方式不一样。",
+      "body": [
+        "据知情人士透露，摩根大通正在和多家AI公司洽谈直连对接方案，让智能代理可以代客户使用大通银行卡完成购物支付。这套模式，和当前绝大多数AI购物代理调用大通信用卡的方式不一样。摩根大通尚未与Instinct、Meta的Muse这类热门个人AI应用打通直连。目前消费者要么把大通卡绑定到Stripe Link这类数字钱包，要么直接把卡号提供给智能代理。该行近期落地了首笔同类对接：上个月，OpenAI宣布为其Dot智能助手推出自研数字钱包，该钱包由OpenAI联合大通等机构共同开发。用户在大通自有App完成身份核验后，即可直接绑定银行卡。（新浪财经）"
+      ]
+    },
+    {
+      "id": "auto-01c628e754",
+      "title": "相关方辟谣Seedance 3.0“首发权”：不存在“二选一” 即梦等多平台均接入阿里模型",
+      "category": "model",
+      "date": "2026-12-08",
+      "time": "18:44",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4103433280570883?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "智能体"
+      ],
+      "summary": "一位负责Seedance的销售经理回应称，Seedance系列模型面向客户的API服务都是统一时间上线开放，并不存在面向特定客户的“首发权”，所以也不可能有基于首发权的独家合作要求。",
+      "body": [
+        "一位负责Seedance的销售经理回应称，Seedance系列模型面向客户的API服务都是统一时间上线开放，并不存在面向特定客户的“首发权”，所以也不可能有基于首发权的独家合作要求。“Seedance 3.0确实关注度很高，很多客户来咨询，但目前确实没有这方面的独家合作。”该销售经理表示。查阅多个主流视频Agent平台发现，多个平台已上线HappyWan，并未受到“二选一”传闻影响。甚至字节旗下的即梦AI，也第一时间宣布接入HappyWan。所谓“狙击HappyWan”并不成立。（21财经）"
+      ]
+    },
+    {
+      "id": "auto-ac929f2523",
+      "title": "AI正在终结廉价消费电子时代",
+      "category": "industry",
+      "date": "2026-12-08",
+      "time": "17:42",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8232963.html",
+      "featured": false,
+      "tags": [
+        "算力"
+      ],
+      "summary": "AI数据中心需求推高存储芯片成本，低价手机、电脑及影像设备随之涨价，消费电子的规模采购优势减弱。入门设备变贵，可能抬高互联网与AI使用门槛；行业要重新寻找低成本生产、维修升级和二手流通的价值。",
+      "body": [
+        "AI数据中心需求推高存储芯片成本，低价手机、电脑及影像设备随之涨价，消费电子的规模采购优势减弱。入门设备变贵，可能抬高互联网与AI使用门槛；行业要重新寻找低成本生产、维修升级和二手流通的价值。"
+      ]
+    },
+    {
+      "id": "auto-7de9b4585a",
+      "title": "一张聊天截图爆料背后：中国视频模型进入战国期",
+      "category": "model",
+      "date": "2026-12-08",
+      "time": "17:34",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8232819.html",
+      "featured": false,
+      "tags": [
+        "大模型"
+      ],
+      "summary": "定价权天平开始倾斜，竞争应在法律红线之上。",
+      "body": [
+        "定价权天平开始倾斜，竞争应在法律红线之上。"
+      ]
+    },
+    {
+      "id": "auto-8a63ba0689",
+      "title": "谁在为AI选秀投票？",
+      "category": "model",
+      "date": "2026-12-08",
+      "time": "17:34",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8232952.html",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "谁在为AI选秀投票，他们又以为自己买到了什么？",
+      "body": [
+        "谁在为AI选秀投票，他们又以为自己买到了什么？"
+      ]
+    },
+    {
+      "id": "auto-bd008c5b6c",
+      "title": "Personal Agent：AI2C 的下一场豪赌",
+      "category": "model",
+      "date": "2026-12-08",
+      "time": "15:45",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4102959453767424?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "智能体",
+        "算力"
+      ],
+      "summary": "1994 年，MIT 媒体实验室的研究者 Pattie Maes 就设想过一种软件，它能够学习用户的习惯，主动筛选信息、管理邮件、安排会议，甚至替用户完成日常操作。",
+      "body": [
+        "1994 年，MIT 媒体实验室的研究者 Pattie Maes 就设想过一种软件，它能够学习用户的习惯，主动筛选信息、管理邮件、安排会议，甚至替用户完成日常操作。",
+        "2026 年初，OpenClaw 在开发者社区爆火，很多人第一次直观感受到AI 不只能回答问题，还可以连接各种工具，操作电脑，持续替自己处理事务。",
+        "至此，Personal Agent（个人智能体，以下简称 PA）正式从极客群体走向大众视野。"
+      ]
+    },
+    {
+      "id": "auto-95a359c3e6",
+      "title": "沐曦股份领投数千万元，前华为云副总裁想把语音模型装进几十元的芯片",
+      "category": "model",
+      "date": "2026-12-08",
+      "time": "12:29",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4103077275158280?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "智能体",
+        "多模态"
+      ],
+      "summary": "媲美科技 文｜赵芮 编辑｜张雨忻 如今，AI语音模型正在变得越来越擅长与人交流。从模仿真人的声音、感知人的语气和情绪，到适时接话、回应，语音模型正在追求从“说得像真人”走向“能像人一样交流”。",
+      "body": [
+        "媲美科技 文｜赵芮 编辑｜张雨忻 如今，AI语音模型正在变得越来越擅长与人交流。从模仿真人的声音、感知人的语气和情绪，到适时接话、回应，语音模型正在追求从“说得像真人”走向“能像人一样交流”。",
+        "不过，目前不少具备自然语音交互能力的模型依赖云端算力运行，用户聊得越多，云端调用费用就越高，因持续的模型调用费用，一些端侧硬件难以拥有这类丰富的语音表现。",
+        "如果想让一款手机应用或一台售价百元的AI玩具、家电，以可控成本得到这类语音交互体验，需要如何实现？"
+      ]
+    },
+    {
+      "id": "auto-948c8b3788",
+      "title": "给超市店长戴上头环，一个哈佛「企二代」的AI实验",
+      "category": "model",
+      "date": "2026-12-08",
+      "time": "11:31",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4102969636898567?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "智能体",
+        "机器人"
+      ],
+      "summary": "作者 | 谢芸子 编辑 | 张帆 北京西城区的一家“物美X超值”门店，店长石晓凯多了一顶特殊的“头环”。他每天理货、补货的常规工作，都会以第一人称视角被拍成视频，实时录入系统。",
+      "body": [
+        "作者 | 谢芸子 编辑 | 张帆 北京西城区的一家“物美X超值”门店，店长石晓凯多了一顶特殊的“头环”。他每天理货、补货的常规工作，都会以第一人称视角被拍成视频，实时录入系统。",
+        "这种“头环”的全称是“EGO第一人称多目数采头环”，本质上是具身智能行业的数据采集工具——镜头固定在头部、手腕或眼位，能完整记录执行者视野内的遮挡、距离与操作关系。",
+        "张康融是“中国超市之父”、物美集团创始人张文中之女，本科就读于哈佛大学应用数学专业，之后在清华大学苏世民书院获得硕士学位。在公开报道中，这位“二代”曾在字节跳动就职。"
+      ]
+    },
+    {
+      "id": "auto-425b935e38",
+      "title": "圆桌对话：长效运营——具身智能如何激活新消费赛道？ | 36氪 2026WISE商业之王大会",
+      "category": "industry",
+      "date": "2026-12-08",
+      "time": "11:28",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4101676329616640?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "机器人",
+        "安全"
+      ],
+      "summary": "机器人跨过演示、走向场景的这一年，落地的问题换了一副面孔：过去问「能不能做到」，现在问「敢不敢用、值不值、怎么合作」。",
+      "body": [
+        "机器人跨过演示、走向场景的这一年，落地的问题换了一副面孔：过去问「能不能做到」，现在问「敢不敢用、值不值、怎么合作」。11月26日，WISE2026商业之王大会「具身智能&文商旅」分会场在北京亦庄举行——商场、乐园、酒店的运营方与具身智能企业、投资机构、律所和银行代表坐进同一个会场，把技术趋势放进最具体的消费场景里讨论。",
+        "这场分会场的与众不同之处，在于它聊的不是技术有多强，而是生意怎么成：机器人进商场，是替人还是加岗；成本能不能扛住，出了问题谁负责；当规则与资金的服务体系先于机器人到位，落地才有了前提。",
+        "接下来，36氪将以现场忠实的记录者身份，完整刻录这一天的呼唤与回应——每一个参与产业的角色，都值得被逐字记下。"
+      ]
+    },
+    {
+      "id": "auto-604776084c",
+      "title": "独立游戏不相信AI，也没有拒绝AI | 游戏风向标",
+      "category": "model",
+      "date": "2026-12-08",
+      "time": "11:24",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4102969761367816?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "智能体",
+        "多模态"
+      ],
+      "summary": "文丨二几 比起ChinaJoy这样的综合行业大展，我在WePlay这样的独立游戏展上总是更自在一点。 这里的展位普遍不大，可能只有一两台电脑用于试玩，任何人都能直接走到开发者面前聊几句想法。",
+      "body": [
+        "文丨二几 比起ChinaJoy这样的综合行业大展，我在WePlay这样的独立游戏展上总是更自在一点。",
+        "这里的展位普遍不大，可能只有一两台电脑用于试玩，任何人都能直接走到开发者面前聊几句想法。从业者之间的交流也可以在遛弯过程中完成，或许上一秒还在和朋友聊天，下一秒就会发现，某个全球知名的开发者正站在旁边。",
+        "女王盐偶遇吉田修平 虽然这次展会换了新的场馆，从展商到观众，都难免被场馆里弯弯绕绕的动线折磨。但我还是很喜欢这种松弛感。在场的研发、发行、媒体多多少少都带着工作任务，但大家也都是奔着对游戏热爱而来，没那么重的班味儿。"
+      ]
+    },
+    {
+      "id": "auto-65a0be7c74",
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "category": "model",
+      "date": "2026-12-08",
+      "time": "07:21",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "featured": false,
+      "tags": [
+        "智能体"
+      ],
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to br…",
+      "body": [
+        "Want AI to order a burrito for you?",
+        "A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery."
+      ]
+    },
+    {
+      "id": "auto-c512dafb7f",
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "category": "industry",
+      "date": "2026-12-08",
+      "time": "05:23",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "featured": false,
+      "tags": [
+        "大模型"
+      ],
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government…",
+      "body": [
+        "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
+      ]
+    },
     {
       "id": "auto-fd7d482efd",
       "title": "合成数据：具身智能的\"预制菜\"，不是\"满汉全席\"",
@@ -5163,221 +5389,6 @@ window.AI_DAILY_DATA = {
       "summary": "千问办公升级了，干活还没WorkBuddy省心。",
       "body": [
         "千问办公升级了，干活还没WorkBuddy省心。"
-      ]
-    },
-    {
-      "id": "auto-85aaf148c3",
-      "title": "Nvidia is reportedly preparing to fire Jensen Huang",
-      "category": "model",
-      "date": "2026-11-12",
-      "time": "08:55",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1031652/jensen-huang-rumor",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Nvidia's board is preparing to dismiss CEO Jensen Huang following a report from the New York Times…",
-      "body": [
-        "Nvidia's board is preparing to dismiss CEO Jensen Huang following a report from the New York Times about a second alleged extramarital affair, just days after he admitted to a separate affair with a woman alleged to be a Chinese spy, The Wall Street Journal reports.",
-        "The second alleged affair was with an executive who […]"
-      ]
-    },
-    {
-      "id": "auto-09bc62a27d",
-      "title": "百亿私募逆势加仓，称AI长期发展趋势未改",
-      "category": "industry",
-      "date": "2026-11-12",
-      "time": "08:52",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4066024373932937?f=rss",
-      "featured": false,
-      "tags": [
-        "算力"
-      ],
-      "summary": "市场震荡之际，百亿私募仍在逆势加仓。截至10月底，百亿私募仓位指数升至83.10%，连续两周上升。值得关注的是，近期海外人工智能（AI）板块明显调整",
-      "body": [
-        "市场震荡之际，百亿私募仍在逆势加仓。截至10月底，百亿私募仓位指数升至83.10%，连续两周上升。值得关注的是，近期海外人工智能（AI）板块明显调整，市场对科技巨头资本开支、算力需求及未来盈利能力的担忧持续升温。但多家百亿私募认为，AI长期发展趋势并未改变，短期市场仍将以结构性机会为主。（证券时报）"
-      ]
-    },
-    {
-      "id": "auto-1e52dfd833",
-      "title": "Edge AI Daily 早报（11月12日）",
-      "category": "model",
-      "date": "2026-11-12",
-      "time": "08:50",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8201799.html",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "算力",
-        "政策"
-      ],
-      "summary": "Anthropic启动643.5亿美元IPO路演，估值上限1.405万亿美元，11月19日登陆纳斯达克，并推Claude Sheets切入办公。",
-      "body": [
-        "Anthropic启动643.5亿美元IPO路演，估值上限1.405万亿美元，11月19日登陆纳斯达克，并推Claude Sheets切入办公。英伟达因黄仁勋国安调查被董事会审查，两日跌约9.5%，Baird下调评级，电力与出口合规成AI瓶颈。OpenAI季度营收首破100亿美元并上线ChatGPT商家；谷歌发布Gemini 4 Carbon与机器人模型2.5。CoreWeave营收增168%、订单1325亿但净亏7.09亿。微软承担AI电网成本，亚马逊日本算法限价违法。英伟达捐OpenShell入CNCF；港珠澳跨境电商出口破千亿；SpaceX订100GW HJT布局太空算力。"
-      ]
-    },
-    {
-      "id": "auto-14ac565d9d",
-      "title": "AI数据中心初创公司Torus完成5亿美元融资，推出集成储能系统的模块化数据中心",
-      "category": "industry",
-      "date": "2026-11-12",
-      "time": "08:49",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4066023469929351?f=rss",
-      "featured": false,
-      "tags": [
-        "算力",
-        "融资"
-      ],
-      "summary": "11月11日，美国能源存储初创公司Torus宣布完成5亿美元C轮融资，由Magnetar领投，Iconiq Capital、Origin Ventures和Trinity Capital等机构参与。",
-      "body": [
-        "11月11日，美国能源存储初创公司Torus宣布完成5亿美元C轮融资，由Magnetar领投，Iconiq Capital、Origin Ventures和Trinity Capital等机构参与。本轮融资将用于生产名为Foundry的新型模块化AI数据中心产品，该产品将电池储能系统与AI计算设备集成在集装箱大小的模块中，AI基础设施公司Hydra Host是其客户之一。（新浪财经）"
-      ]
-    },
-    {
-      "id": "auto-4a43c16838",
-      "title": "8点1氪丨黄仁勋已回英伟达上班，就最近的风波向员工致歉；贾国龙质押西贝全部股份；Anthropic IPO获数倍超额认购",
-      "category": "industry",
-      "date": "2026-11-12",
-      "time": "08:12",
-      "source": "36氪",
-      "url": "https://36kr.com/p/4066019497464960?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "智能体",
-        "多模态"
-      ],
-      "summary": "今日热点导览 阿里平头哥今年已增资399倍 刘强东也要入局短剧？京东内测独立短剧产品 国内金饰报价集体下调 苹果宣布官方社区将于11月20日永久关闭 SpaceX据悉尝试机架层“去英伟达化”：只买芯…",
-      "body": [
-        "今日热点导览 阿里平头哥今年已增资399倍 刘强东也要入局短剧？京东内测独立短剧产品 国内金饰报价集体下调 苹果宣布官方社区将于11月20日永久关闭 SpaceX据悉尝试机架层“去英伟达化”：只买芯片，研发Kessel机柜绕过L6计算板 TOP3大新闻 美媒：黄仁勋已回英伟达上班 据CNBC报道，知情人士透露，英伟达CEO黄仁勋（Jensen Huang）周一走进了公司位于加州圣克拉拉的总部，照常主持了与高层管理人员的晨会。知情人士称，黄仁勋在这场闭门会议开始时首先就最近的风波向员工表达了歉意。他没有接受任何提问，而是很快将话题转向业务和当天的主要议程。周二，黄仁勋也来到办公室开会。还有一周时间，英伟达就将发布新一季财报。",
-        "另据华尔街日报报道，有知情人士透露，英伟达(NVDA.O)董事会正准备罢免公司创始人兼首席执行官黄仁勋。据悉，英伟达董事会最早可能于今日（当地时间11日）召开会议，以决定黄仁勋的去留。(凤凰网财经、金十数据) 贾国龙质押西贝全部股份，数额超2660万元 11月10日，据财联社报道，西贝餐饮集团创始人贾国龙已将其直接持有的内蒙古西贝餐饮集团有限公司股权全部质押，出质股权数额2660.4027万元，质权人为上海浦东发展银行股份有限公司北京分行，该笔股权出质目前状态为有效。",
-        "需要指出的是，今年9月2日，贾国龙的妻子张丽平已先行办理股权出质登记，将直接持有的西贝集团股权全部质押给中国工商银行股份有限公司呼和浩特如意开发区支行，出质股权数额540.0005万元，目前同样有效。两笔相加，夫妻二人出质股权对应的认缴出资额合计3200.4032万元，约占西贝集团注册资本的30.79%。（财联社、界面新闻） Anthropic IPO认购需求超额数倍，拟通过IPO及私募融资最高904亿美元 11月11日，据报道，Anthropic首次公开募股（IPO）认购需求已达到可供发行股份数量的数倍，主要受到大型基石投资者认购意向推动。公司及其联合创始人计划通过IPO和私募合计融资最高904亿美元，若完成，将超过SpaceX IPO，成为史上规模最大的上市交易。Anthropic目标完全稀释估值约为1.4万亿美元，低于部分投资者此前预期。（界面新闻） AI最前沿 Anthropic世纪IPO恐成AI行情高点，科技老将称禁售期满或现连锁回调 创投公司Copper Sky负责人Jack Selby表示，Anthropic众所瞩目的首次公开募股，可能面临成为AI行情高点的风险，且在首批股票禁售期届满后，还可能引|发连锁式回调。（财联社） 谷歌推出Gemini Decisions API，每百万输入token收费0.10美元 谷歌推出了GeminiDecisionsAPI，这是一个由其Gemini Decision1模型驱动的新端点，可帮助AI智能体做出快速的预设决策，而无需生成冗长的文本回复。该接口允许开发人员针对包含文本、图像、音频、视频和PDF的共享多模态输入，评估多达1000个独立问题。Gemini Decision1不会逐token生成回复，而是在单次前向传递中对预设选项进行评分，返回概率和信度分数，端到端延迟为150–250毫秒。谷歌表示，开发人员可以在一次API调用中提交“是或否”检查、最多包含255个选项的多选题，或基于预设评分标准的打分请求。（新浪财经） 腾讯全新搜索产品元宝搜索正式上线 36氪获悉，腾讯全新搜索产品元宝搜索正式上线。"
-      ]
-    },
-    {
-      "id": "auto-9652297a4a",
-      "title": "Nvidia’s stock drops as board reportedly preps to oust CEO Jensen Huang",
-      "category": "industry",
-      "date": "2026-11-12",
-      "time": "07:28",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/11/nvidias-stock-drops-as-board-reportedly-preps-to-oust-ceo-jensen-huang/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "As soon as Wednesday evening, Nvidia's board could decide to remove its founder and CEO of 33 years.",
-      "body": [
-        "As soon as Wednesday evening, Nvidia's board could decide to remove its founder and CEO of 33 years."
-      ]
-    },
-    {
-      "id": "auto-23072f3ac4",
-      "title": "Jensen Huang accused of having another affair — with an Nvidia exec",
-      "category": "model",
-      "date": "2026-11-12",
-      "time": "07:17",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/11/jensen-huang-accused-of-having-another-affair-with-a-nvidia-exec/",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "Jensen Huang, who has come under fire for admitting to an affair with a woman accused of being a Ch…",
-      "body": [
-        "Jensen Huang, who has come under fire for admitting to an affair with a woman accused of being a Chinese intelligence agent, has been accused of having a separate affair with an Nvidia subordinate."
-      ]
-    },
-    {
-      "id": "auto-7d8a886d85",
-      "title": "United won’t let your AI agent book your flight",
-      "category": "model",
-      "date": "2026-11-12",
-      "time": "05:54",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1031623/united-unauthorized-ai-agents",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "United says it won't let personal AI assistants book tickets on the airline, citing both privacy an…",
-      "body": [
-        "United says it won't let personal AI assistants book tickets on the airline, citing both privacy and regulatory concerns.",
-        "The company says it hasn't yet seen many people try to use AI agents to book their flights, The Wall Street Journal reports, in line with observations from other businesses like Doordash."
-      ]
-    },
-    {
-      "id": "auto-8921f55be4",
-      "title": "CoreWeave turns to customer prepayments, shorter contracts to fund AI growth",
-      "category": "industry",
-      "date": "2026-11-12",
-      "time": "03:54",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/11/coreweave-turns-to-customer-prepayments-shorter-contracts-to-fund-ai-growth/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "CoreWeave is increasingly asking customers to pay up front, borrowing against specific contracts, a…",
-      "body": [
-        "CoreWeave is increasingly asking customers to pay up front, borrowing against specific contracts, and even looking to short-term deals that could lead to higher prices, according to the company’s third-quarter earnings."
-      ]
-    },
-    {
-      "id": "auto-69cde51467",
-      "title": "With $720M round, Britain’s Fractile gets a leg up in the race for AI chips",
-      "category": "industry",
-      "date": "2026-11-12",
-      "time": "03:34",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/11/with-720m-round-britains-fractile-gets-a-leg-up-in-the-race-for-ai-chips/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Fractile has now become one of the top-funded players in the race for purpose-built AI chips.",
-      "body": [
-        "Fractile has now become one of the top-funded players in the race for purpose-built AI chips."
-      ]
-    },
-    {
-      "id": "auto-237a1805b4",
-      "title": "券商策略会把脉2027年行业机遇：算力投资看兑现",
-      "category": "industry",
-      "date": "2026-11-11",
-      "time": "08:50",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4064634366547074?f=rss",
-      "featured": false,
-      "tags": [
-        "算力",
-        "开源"
-      ],
-      "summary": "继中信证券11月3日在武汉举行2027年资本市场策略会后，申万宏源证券、中信建投证券、开源证券也于11月10日召开策略会。 展望明年，多家券商仍看好AI产业链，但对投资机会的判断更看重实际回报。",
-      "body": [
-        "继中信证券11月3日在武汉举行2027年资本市场策略会后，申万宏源证券、中信建投证券、开源证券也于11月10日召开策略会。",
-        "展望明年，多家券商仍看好AI产业链，但对投资机会的判断更看重实际回报。随着云厂商加大投入，哪些应用能带来持续收入，哪些硬件企业能把订单转化为利润，成为行业分析师关注的焦点。分析人士认为，国产算力芯片能否稳定交付、高速光模块需求能否延续、电力供应能否跟上机柜上架节奏，将影响算力产业链各环节的业绩表现。除AI外，部分医疗器械企业三季度业绩超预期，纺织服装产业链库存处于低位、资本开支放缓，也为观察行业景气变化提供了线索。（中证报）"
-      ]
-    },
-    {
-      "id": "auto-41fcfed19d",
-      "title": "SK集团高管据悉本周开会讨论明年商业战略，人工智能将是关键议题",
-      "category": "model",
-      "date": "2026-11-11",
-      "time": "08:49",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4064633511416966?f=rss",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "据业内人士透露，韩国SK集团将于本周晚些时候为其高管举办一场研讨会，旨在探讨明年的商业战略。消息人士称，这场为期三天的首席执行官（CEO）研讨会将由集团会长崔泰源主持，于周四至周六举行",
-      "body": [
-        "据业内人士透露，韩国SK集团将于本周晚些时候为其高管举办一场研讨会，旨在探讨明年的商业战略。消息人士称，这场为期三天的首席执行官（CEO）研讨会将由集团会长崔泰源主持，于周四至周六举行，届时集团旗下主要子公司的多位高管将齐聚一堂。此次年度会议包括内部演示、讨论和外部讲座，为SK集团的高管们提供了一个回顾集团范围内关键问题并讨论来年业务战略的论坛。消息人士称，人工智能（AI）预计将成为一个关键主题，重点关注业务战略和集团附属公司之间的潜在协同效应。（新浪财经）"
       ]
     }
   ]
