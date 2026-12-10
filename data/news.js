@@ -1,8 +1,218 @@
 /* AI 前沿日报 · 数据文件（由 scripts/refresh_news.py 生成，可手工编辑） */
 window.AI_DAILY_DATA = {
-  "updatedAt": "2026-12-09T19:50:44+08:00",
-  "edition": "2026-12-09",
+  "updatedAt": "2026-12-10T22:44:10+08:00",
+  "edition": "2026-12-10",
   "articles": [
+    {
+      "id": "auto-e2034f30b3",
+      "title": "I wore Google’s trendy new AI glasses for a week",
+      "category": "model",
+      "date": "2026-12-10",
+      "time": "21:03",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis…",
+      "body": [
+        "Earlier this week, I stood outside of the New York Public Library, yelling over the blare of taxis to chat with Gemini.",
+        "The AI assistant, listening in through a pair of Android XR glasses on my head, recommended a few nearby coffee shops that served light bites and would look cool in photos."
+      ]
+    },
+    {
+      "id": "auto-82773f7eb0",
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "category": "industry",
+      "date": "2026-12-10",
+      "time": "21:00",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driv…",
+      "body": [
+        "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises."
+      ]
+    },
+    {
+      "id": "auto-7da1d1a23c",
+      "title": "特锐德：签订5.5亿至5.8亿元算力中心电力模块采购合同",
+      "category": "industry",
+      "date": "2026-12-10",
+      "time": "20:34",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4106388756465153?f=rss",
+      "featured": false,
+      "tags": [
+        "算力"
+      ],
+      "summary": "36氪获悉，特锐德公告，公司全资公司川开电气与互联网企业B签署算力中心电力模块设备集中采购合同，合同总金额预估为5.5亿元至5.8亿元。",
+      "body": [
+        "36氪获悉，特锐德公告，公司全资公司川开电气与互联网企业B签署算力中心电力模块设备集中采购合同，合同总金额预估为5.5亿元至5.8亿元。合同标的涵盖电力模块、低压开关柜等核心变配电设备，覆盖中低压配电、变压器、UPS不间断供电及智能监控等算力中心供电全链路环节。公司表示，本次协议签署体现了头部算力中心客户对公司技术解决方案的认可，有助于深化合作关系，提升品牌影响力。2026年1-9月，公司在算力中心领域累计中标金额超过15亿元，同比增长超300%。"
+      ]
+    },
+    {
+      "id": "auto-cfe792edba",
+      "title": "小米AI眼镜Pro正式发布",
+      "category": "model",
+      "date": "2026-12-10",
+      "time": "20:25",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4106379679172104?f=rss",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "36氪获悉，12月10日，小米举办新品发布会，正式发布小米AI眼镜Pro，售价2799元。据了解，该产品为第一人称Vlog相机，支持4K全场景创作。",
+      "body": [
+        "36氪获悉，12月10日，小米举办新品发布会，正式发布小米AI眼镜Pro，售价2799元。据了解，该产品为第一人称Vlog相机，支持4K全场景创作。"
+      ]
+    },
+    {
+      "id": "auto-366f9857f8",
+      "title": "欧洲央行加码AI风险审查，银行信贷敞口成重点",
+      "category": "industry",
+      "date": "2026-12-10",
+      "time": "20:16",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4106357734426372?f=rss",
+      "featured": false,
+      "tags": [
+        "算力",
+        "政策",
+        "融资"
+      ],
+      "summary": "欧洲央行正在加强对银行人工智能行业风险敞口的评估。随着市场日益担忧现有数据无法全面反映这一快速增长行业带来的各类风险，欧洲央行希望进一步了解银行如何管理相关风险。",
+      "body": [
+        "欧洲央行正在加强对银行人工智能行业风险敞口的评估。随着市场日益担忧现有数据无法全面反映这一快速增长行业带来的各类风险，欧洲央行希望进一步了解银行如何管理相关风险。知情人士透露，欧元区最高银行监管机构希望更深入了解金融机构如何管理人工智能相关业务中的金融及运营风险，包括数据中心贷款等信贷敞口，以及应对黑客攻击的准备情况。知情人士表示，欧洲央行计划开展新一轮审查，要求银行披露半导体支持贷款、企业循环信贷额度、贸易融资以及其他与人工智能相关交易的情况。欧洲央行数据显示，截至第二季度末，狭义定义的人工智能相关贷款规模为620亿欧元（约合674亿美元），占银行企业信贷总敞口的1.2%。（新浪财经）"
+      ]
+    },
+    {
+      "id": "auto-cfc21871bd",
+      "title": "苹果、英伟达、谷歌等66家明确抵制，SEC股票代币化豁免机制遇冷",
+      "category": "industry",
+      "date": "2026-12-10",
+      "time": "20:10",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4106341327111684?f=rss",
+      "featured": false,
+      "tags": [
+        "融资"
+      ],
+      "summary": "包括苹果、英伟达和Alphabet等在内，至少已有66家证券发行人明确反对其股票在依据美国证券交易委员会（SEC）“创新豁免”机制运营的区块链平台上交易。",
+      "body": [
+        "包括苹果、英伟达和Alphabet等在内，至少已有66家证券发行人明确反对其股票在依据美国证券交易委员会（SEC）“创新豁免”机制运营的区块链平台上交易。今年9月，SEC推出为期五年的“创新豁免”，允许符合条件的代币化证券交易场所（TSV）在不注册为全国性证券交易所、不充当经纪交易商的前提下，提供已上市NMS股票的链上交易。规则设计上，第三方平台可将发行人股票代币化，除非发行人在规定期限内提出异议。（财联社）"
+      ]
+    },
+    {
+      "id": "auto-013ecedf33",
+      "title": "淡马锡计划到2031年将AI投资占比提高至最高15%，拟借美股回调增持",
+      "category": "industry",
+      "date": "2026-12-10",
+      "time": "20:05",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4106345010169350?f=rss",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "12月10日消息，新加坡主权财富基金淡马锡计划利用近期美国AI股票回调机会增加相关投资。淡马锡新加坡总裁方静仪表示，当前市场调整为增持AI资产提供了机会，目前AI投资约占其整体投资组合的8%",
+      "body": [
+        "12月10日消息，新加坡主权财富基金淡马锡计划利用近期美国AI股票回调机会增加相关投资。淡马锡新加坡总裁方静仪表示，当前市场调整为增持AI资产提供了机会，目前AI投资约占其整体投资组合的8%，公司计划到2031年将这一比例提高一倍以上，最高达到15%，美国将是投资布局的核心市场。（界面）"
+      ]
+    },
+    {
+      "id": "auto-0bf3dff055",
+      "title": "芯片元器件迎来新一轮涨价",
+      "category": "industry",
+      "date": "2026-12-10",
+      "time": "20:00",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4106355244123910?f=rss",
+      "featured": false,
+      "tags": [
+        "算力"
+      ],
+      "summary": "近日，Power Integrations（帕沃英蒂格盛，PI）、Semtech（升特公司）、Altera（阿尔特拉）等多家半导体公司对客户发出新一轮的涨价函件。",
+      "body": [
+        "近日，Power Integrations（帕沃英蒂格盛，PI）、Semtech（升特公司）、Altera（阿尔特拉）等多家半导体公司对客户发出新一轮的涨价函件。",
+        "PI通知客户，将从2027年一季度对部分产品线提价，范围涵盖元器件及板级产品业务。FPGA 厂商Altera将从2027年1月17日起对部分产品进行价格调整，新价格适用于该日期及之后的未完成订单、报价和发货。Semtech则已经于2026年12月1日起率先落地涨价。",
+        "对于涨价原因，三家公司均提及供应链成本持续走高：本轮涨价受市场环境变化等多种因素影响，包括能源价格、原材料及元器件成本的上升等。Semtech还提到，所有产品线的供应仍然受限；PI表示涨价也受到关税波动和出口规定等影响。（上证报）"
+      ]
+    },
+    {
+      "id": "auto-6143134aa0",
+      "title": "硅光元年，国产芯片产业链机会来了？",
+      "category": "industry",
+      "date": "2026-12-10",
+      "time": "19:27",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8236056.html",
+      "featured": false,
+      "tags": [
+        "算力"
+      ],
+      "summary": "国产硅光产业链正走入“繁华与暗礁”并存的突围场。",
+      "body": [
+        "国产硅光产业链正走入“繁华与暗礁”并存的突围场。"
+      ]
+    },
+    {
+      "id": "auto-ad9f556e7b",
+      "title": "给AI「喂料」的公司，被百度腾讯抄了后路",
+      "category": "model",
+      "date": "2026-12-10",
+      "time": "19:27",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8234398.html",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "围绕着“被AI推荐”的监测、内容建设与效果验证，一门被焦虑点燃的生意在过去一年野蛮生长。",
+      "body": [
+        "围绕着“被AI推荐”的监测、内容建设与效果验证，一门被焦虑点燃的生意在过去一年野蛮生长。"
+      ]
+    },
+    {
+      "id": "auto-5ce14874d2",
+      "title": "此刻的超级工业浪潮，散热开始与芯片、HBM平起平坐",
+      "category": "industry",
+      "date": "2026-12-10",
+      "time": "19:16",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8235706.html",
+      "featured": false,
+      "tags": [
+        "算力"
+      ],
+      "summary": "三星砸145亿美金，看谁还说AI基建退潮。",
+      "body": [
+        "三星砸145亿美金，看谁还说AI基建退潮。"
+      ]
+    },
+    {
+      "id": "auto-c2b831045e",
+      "title": "钛媒体「最佳具身智能企业」揭榜 | 2026 EDGE AWARDS",
+      "category": "model",
+      "date": "2026-12-10",
+      "time": "17:35",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8235984.html",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "机器人"
+      ],
+      "summary": "评选聚焦人形机器人、具身大模型与灵巧操作等最受关注的方向。",
+      "body": [
+        "评选聚焦人形机器人、具身大模型与灵巧操作等最受关注的方向。"
+      ]
+    },
     {
       "id": "auto-7d898060ea",
       "title": "陈宇森“四合一”，阿里把办公AI拧成一股绳",
@@ -5171,220 +5381,6 @@ window.AI_DAILY_DATA = {
       "summary": "New research shows the most advanced AI models from China were trained on banned Nvidia chips.",
       "body": [
         "New research shows the most advanced AI models from China were trained on banned Nvidia chips."
-      ]
-    },
-    {
-      "id": "auto-e0ea587f7c",
-      "title": "ChatGPT’s new Wallet lets AI agents shop and check out for you",
-      "category": "model",
-      "date": "2026-11-14",
-      "time": "00:00",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "ChatGPT Wallet lets AI agents shop and check out on users' behalf, starting with a limited rollout…",
-      "body": [
-        "ChatGPT Wallet lets AI agents shop and check out on users' behalf, starting with a limited rollout to U.S."
-      ]
-    },
-    {
-      "id": "auto-81c8e049f8",
-      "title": "美股大型科技股盘前涨跌不一，英伟达涨超1%",
-      "category": "model",
-      "date": "2026-11-13",
-      "time": "20:54",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4068187392496512?f=rss",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "36氪获悉，美股大型科技股盘前涨跌不一，截至发稿，亚马逊、英伟达涨超1%，特斯拉涨0.62%，谷歌涨0.97%，苹果涨0.41%，闪迪、微软跌超1%，Meta跌0.03%。",
-      "body": [
-        "36氪获悉，美股大型科技股盘前涨跌不一，截至发稿，亚马逊、英伟达涨超1%，特斯拉涨0.62%，谷歌涨0.97%，苹果涨0.41%，闪迪、微软跌超1%，Meta跌0.03%。"
-      ]
-    },
-    {
-      "id": "auto-45f485b642",
-      "title": "Israel’s VCs see opportunity for challengers in Nvidia’s turmoil",
-      "category": "model",
-      "date": "2026-11-13",
-      "time": "20:52",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/13/israels-vcs-see-opportunity-for-challengers-in-nvidias-turmoil/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Given Nvidia’s stronghold on AI and its importance in Israel, many in the country's startup ecosyst…",
-      "body": [
-        "Given Nvidia’s stronghold on AI and its importance in Israel, many in the country's startup ecosystem are worried about the impact of his departure."
-      ]
-    },
-    {
-      "id": "auto-333c9322a2",
-      "title": "协创数据回应网传“拿卡渠道受阻”：不属实，当前采购渠道畅通算力业务有序推进",
-      "category": "industry",
-      "date": "2026-11-13",
-      "time": "20:27",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4068159271015558?f=rss",
-      "featured": false,
-      "tags": [
-        "算力"
-      ],
-      "summary": "36氪获悉，有投资者问，传闻公司部分拿卡渠道受阻，请问是否属实？协创数据在互动平台表示，相关传闻不属实。公司根据业务开展和订单需求统筹安排采购，当前采购渠道畅通，算力业务有序推进。",
-      "body": [
-        "36氪获悉，有投资者问，传闻公司部分拿卡渠道受阻，请问是否属实？协创数据在互动平台表示，相关传闻不属实。公司根据业务开展和订单需求统筹安排采购，当前采购渠道畅通，算力业务有序推进。"
-      ]
-    },
-    {
-      "id": "auto-cce22bf147",
-      "title": "长盈精密：新能源业务稳健增长，具身智能板块爆发式增长，短期利润承压",
-      "category": "industry",
-      "date": "2026-11-13",
-      "time": "20:16",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4068128662508679?f=rss",
-      "featured": false,
-      "tags": [
-        "机器人"
-      ],
-      "summary": "36氪获悉，长盈精密公告，公司前三季度营收164.53亿元，同比增长21.78%。当前，司正配合客户推进AIPC、可穿戴等消费电子新品开发，并推动储能、具身智能及AI硬件等业务加速量产上量。",
-      "body": [
-        "36氪获悉，长盈精密公告，公司前三季度营收164.53亿元，同比增长21.78%。当前，司正配合客户推进AIPC、可穿戴等消费电子新品开发，并推动储能、具身智能及AI硬件等业务加速量产上量。后续随新业务订单持续兑现及规模效应显现，盈利能力有望逐步修复。"
-      ]
-    },
-    {
-      "id": "auto-b718f09068",
-      "title": "炸了！英伟达最大的雷，是没接班人",
-      "category": "industry",
-      "date": "2026-11-13",
-      "time": "11:29",
-      "source": "36氪",
-      "url": "https://36kr.com/p/4067628486267780?f=rss",
-      "featured": false,
-      "tags": [
-        "算力",
-        "政策",
-        "融资"
-      ],
-      "summary": "CFO 接任临时 CEO。 文 | 刘思洁 封面来源 | 网络 当地时间2026年11月12日，英伟达官方宣布，联合创始人黄仁勋辞去公司总裁、首席执行官及董事会成员职务，即刻生效。",
-      "body": [
-        "文 | 刘思洁 封面来源 | 网络 当地时间2026年11月12日，英伟达官方宣布，联合创始人黄仁勋辞去公司总裁、首席执行官及董事会成员职务，即刻生效。",
-        "英伟达同时宣布，现任执行副总裁兼首席财务官科Colette Kress，出任临时CEO，并继续担任CFO，直至正式继任者确定。董事会将启动新任CEO遴选程序，同时考虑内部和外部候选人。此外，英伟达董事会还任命Harvey C.",
-        "公告没有说明辞任原因。但过去一周，围绕黄仁勋私人关系的报道持续发酵，11月8日，英伟达董事会已宣布启动独立调查。"
-      ]
-    },
-    {
-      "id": "auto-b072771480",
-      "title": "36氪首发丨北航博士做AI4S，获亿元融资，要造自驱动实验室",
-      "category": "industry",
-      "date": "2026-11-13",
-      "time": "10:04",
-      "source": "36氪",
-      "url": "https://36kr.com/p/4067548192576389?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "智能体",
-        "多模态"
-      ],
-      "summary": "图源/企业 本文约 3000 字，建议阅读 8 分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，面向科学研发的Physical AI公司——青葵智造近日宣布完成亿元A轮融资",
-      "body": [
-        "图源/企业 本文约 3000 字，建议阅读 8 分钟 作者丨欧雪 编辑丨袁斯来 硬氪获悉，面向科学研发的Physical AI公司——青葵智造近日宣布完成亿元A轮融资，由创东方投资、飞荣达股份及金辉大数据共同参与。资金将重点用于核心技术研发、重点行业拓展以及云实验室建设，加速自驱动实验室的产业化落地。",
-        "青葵智造成立于2021年，核心业务是面向生物医药、化学工业、先进材料、新能源等领域，提供“AI设计—自动化执行—多模态数据回流—模型自适应迭代”的干湿实验闭环解决方案。公司创始人、董事长陈南江为北航博士，曾任职于北机械学院，在机器人及智能制造领域有十余年连续创业经验。",
-        "近年来，AI4S（AI for Science）正从计算驱动的科学发现，向AI自主实验执行演进。不过，行业内仍面临着“Execution Gap”（执行鸿沟）与“Data Gap”（数据鸿沟）这样的核心痛点，即数字世界中的智能决策，与真实世界中的实验执行尚未充分打通。"
-      ]
-    },
-    {
-      "id": "auto-2b34aafa3a",
-      "title": "上一个让CFO接班的芯片巨头，是英特尔",
-      "category": "industry",
-      "date": "2026-11-13",
-      "time": "09:17",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8203641.html",
-      "featured": false,
-      "tags": [
-        "算力"
-      ],
-      "summary": "财务训练给人的本能是比较回报率。回购的回报当期可见，基带业务的亏损当期可见，把制造外包能省多少资本开支也算得出来。",
-      "body": [
-        "财务训练给人的本能是比较回报率。回购的回报当期可见，基带业务的亏损当期可见，把制造外包能省多少资本开支也算得出来。"
-      ]
-    },
-    {
-      "id": "auto-78d2f98141",
-      "title": "黄仁勋时代落幕，英伟达宣布其卸任，CFO克雷斯出任临时CEO",
-      "category": "model",
-      "date": "2026-11-13",
-      "time": "09:17",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8203591.html",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "黄仁勋卸任英伟达CEO，巨头开启权力交接过渡期",
-      "body": [
-        "黄仁勋卸任英伟达CEO，巨头开启权力交接过渡期"
-      ]
-    },
-    {
-      "id": "auto-1bcbb31f82",
-      "title": "海联金汇：联动优势业务团队有做过AI漫剧方面的业务尝试，对公司经营业绩基本没有影响",
-      "category": "model",
-      "date": "2026-11-13",
-      "time": "09:09",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4067494870897537?f=rss",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "36氪获悉，海联金汇在互动平台表示，联动优势业务团队有做过AI漫剧方面的业务尝试，试点制作少量漫剧并投放媒体，但目前投入的资源及相应的产出均很少，对公司经营业绩基本没有影响",
-      "body": [
-        "36氪获悉，海联金汇在互动平台表示，联动优势业务团队有做过AI漫剧方面的业务尝试，试点制作少量漫剧并投放媒体，但目前投入的资源及相应的产出均很少，对公司经营业绩基本没有影响，亦不构成公司未来的重点业务方向。公司将在做大做强主业的基础上，积极关注并审慎推进创新业务发展机会。"
-      ]
-    },
-    {
-      "id": "auto-b702dcba97",
-      "title": "即便身处危机，英伟达股票仍具买入价值",
-      "category": "industry",
-      "date": "2026-11-13",
-      "time": "09:01",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8203778.html",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "英伟达的股价已经有一段时间表现不佳了，而且那还是在黄仁勋担任首席执行官期间。他的突然辞职，给了投资者一个重新评估的机会。",
-      "body": [
-        "英伟达的股价已经有一段时间表现不佳了，而且那还是在黄仁勋担任首席执行官期间。他的突然辞职，给了投资者一个重新评估的机会。"
-      ]
-    },
-    {
-      "id": "auto-f5f88d4a11",
-      "title": "Edge AI Daily 早报（11月13日）",
-      "category": "model",
-      "date": "2026-11-13",
-      "time": "08:58",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8203715.html",
-      "featured": false,
-      "tags": [
-        "智能体",
-        "融资",
-        "开源"
-      ],
-      "summary": "英伟达黄仁勋辞任触发创始人风险重定价，盘前跌超13%，董事会启动独立调查与永久CEO搜寻；出口管制延伸至交付后审计，百亿美元注资Anthropic。",
-      "body": [
-        "英伟达黄仁勋辞任触发创始人风险重定价，盘前跌超13%，董事会启动独立调查与永久CEO搜寻；出口管制延伸至交付后审计，百亿美元注资Anthropic。Anthropic IPO认购数倍而估值预期收紧，Claude连接器切入办公。谷歌AI Mode强化搜索分发权，Gemini接入CarPlay；AWS推进Agent生产化与开源资产复用。"
       ]
     }
   ]
