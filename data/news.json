@@ -1,7 +1,228 @@
 {
-  "updatedAt": "2026-12-10T22:44:10+08:00",
-  "edition": "2026-12-10",
+  "updatedAt": "2026-12-11T23:34:35+08:00",
+  "edition": "2026-12-11",
   "articles": [
+    {
+      "id": "auto-e133da762f",
+      "title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "category": "model",
+      "date": "2026-12-11",
+      "time": "22:24",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Comm…",
+      "body": [
+        "Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison.",
+        "\"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech at […]"
+      ]
+    },
+    {
+      "id": "auto-d6ed677ed3",
+      "title": "海康威视：终止分拆海康机器人至创业板上市",
+      "category": "industry",
+      "date": "2026-12-11",
+      "time": "20:42",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4107811763488513?f=rss",
+      "featured": false,
+      "tags": [
+        "融资",
+        "机器人"
+      ],
+      "summary": "36氪获悉，海康威视公告，拟终止分拆所属子公司杭州海康机器人股份有限公司至深圳证券交易所创业板上市。",
+      "body": [
+        "36氪获悉，海康威视公告，拟终止分拆所属子公司杭州海康机器人股份有限公司至深圳证券交易所创业板上市。"
+      ]
+    },
+    {
+      "id": "auto-73001de46d",
+      "title": "OpenAI和Anthropic已回复欧盟人工智能办公室信息请求",
+      "category": "policy",
+      "date": "2026-12-11",
+      "time": "20:10",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4107780323673605?f=rss",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "12月11日，欧盟委员会发言人托马斯·雷尼耶表示，美国人工智能企业OpenAI和Anthropic已就欧盟人工智能办公室提出的信息请求提交回复。欧盟人工智能办公室已收到相关回复，目前正在进行评估。",
+      "body": [
+        "12月11日，欧盟委员会发言人托马斯·雷尼耶表示，美国人工智能企业OpenAI和Anthropic已就欧盟人工智能办公室提出的信息请求提交回复。欧盟人工智能办公室已收到相关回复，目前正在进行评估。（界面）"
+      ]
+    },
+    {
+      "id": "auto-43e258bd66",
+      "title": "AI陪伴硬件出海：如何跨越“三天新鲜感”？｜ 2026 T-EDGE",
+      "category": "model",
+      "date": "2026-12-11",
+      "time": "18:17",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8237373.html",
+      "featured": false,
+      "tags": [
+        "多模态",
+        "机器人"
+      ],
+      "summary": "从弱化语音、强调主动多模态交互的情绪陪伴机器人bibo，到以塔罗、解梦等场景切入的OraOrb，两支团队选择了不同的产品入口，也面临着共同的考验：如何把用户最初的新鲜感，转化为长期的陪伴关系。",
+      "body": [
+        "从弱化语音、强调主动多模态交互的情绪陪伴机器人bibo，到以塔罗、解梦等场景切入的OraOrb，两支团队选择了不同的产品入口，也面临着共同的考验：如何把用户最初的新鲜感，转化为长期的陪伴关系。"
+      ]
+    },
+    {
+      "id": "auto-c08fa0b2f6",
+      "title": "机器人赛道，突然挤满了大模型公司",
+      "category": "model",
+      "date": "2026-12-11",
+      "time": "18:03",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8237183.html",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "机器人"
+      ],
+      "summary": "DeepSeek、Kimi、阶跃星辰、MiniMax争相入局。",
+      "body": [
+        "DeepSeek、Kimi、阶跃星辰、MiniMax争相入局。"
+      ]
+    },
+    {
+      "id": "auto-0ec658dcb9",
+      "title": "After outcry, Chamberlain decides it doesn’t own your data",
+      "category": "model",
+      "date": "2026-12-11",
+      "time": "17:07",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a foreve…",
+      "body": [
+        "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras.",
+        "But it appears the company has thought better of that."
+      ]
+    },
+    {
+      "id": "auto-44592ed9fd",
+      "title": "大模型公司，开始重金雇人省钱",
+      "category": "model",
+      "date": "2026-12-11",
+      "time": "16:37",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4107566854227463?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "算力"
+      ],
+      "summary": "智能涌现 文｜赵芮 编辑｜张雨忻 求中得上 今年秋招，一直在Infra方向实习的李亦鑫（化名）几乎没为找工作发愁。",
+      "body": [
+        "智能涌现 文｜赵芮 编辑｜张雨忻 求中得上 今年秋招，一直在Infra方向实习的李亦鑫（化名）几乎没为找工作发愁。",
+        "李亦鑫是国内Top2院校的研究生，一直在算力资源管理、集群调度等方向实习，也就是“如何提高算力的利用效率”。7月底开始面试，8月就拿到了满意的Offer。这期间，他投了十几家公司，Infra独角兽、大模型公司、大厂等几乎都在顺利推进。",
+        "最终，一家大模型公司率先先开出百万年薪的总包。由于这家公司能让他接触到更多算力资源，他果断取消了其他公司的后续面试。"
+      ]
+    },
+    {
+      "id": "auto-947f9c98ef",
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "category": "model",
+      "date": "2026-12-11",
+      "time": "15:41",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "featured": false,
+      "tags": [
+        "智能体"
+      ],
+      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "body": [
+        "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
+      ]
+    },
+    {
+      "id": "auto-501fd5f436",
+      "title": "在 36氪AI测评圈子，找一群真正在用 AI 的同路人",
+      "category": "model",
+      "date": "2026-12-11",
+      "time": "15:18",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4107482915849735?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "智能体"
+      ],
+      "summary": "这两年用 AI，最真实的感受大概就一个字： 快。 周一刚摸清一个工具的脾气，这周刷手机，首页又冒出三个“号称彻底颠覆工作流”的新产品；昨天刚把一套提示词调明白，今早一睁眼，模型又更新了一代。",
+      "body": [
+        "周一刚摸清一个工具的脾气，这周刷手机，首页又冒出三个“号称彻底颠覆工作流”的新产品；昨天刚把一套提示词调明白，今早一睁眼，模型又更新了一代。",
+        "工具越出越多，收藏夹也越塞越满。微信和小红书里躺着几十篇“保姆级教程”“10 分钟搞定周报 / PPT / 剪辑”，每次刷到的时候都热血沸腾，心想“明天上班就用上”。",
+        "结果真到了DDL，老板在群里催稿，你兴冲冲翻出工具、照着配好流程，埋头折腾了四十分钟——出来的东西根本没法交差。最后只能叹口气，关掉 AI，老老实实地打开 Word 和 Excel 自己手敲。"
+      ]
+    },
+    {
+      "id": "auto-b94d687133",
+      "title": "36氪首发丨复旦团队做二维存储芯片完成近亿元天使轮融资，顶级财投及多家产业方下注",
+      "category": "industry",
+      "date": "2026-12-11",
+      "time": "09:43",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4107161380701699?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "算力",
+        "融资"
+      ],
+      "summary": "作者 | 乔钰杰 编辑 | 袁斯来 本文约4100字，建议阅读10分钟 硬氪获悉，二维存储平台企业「长缨超存」近日完成近亿元天使轮融资，由某顶级机构领投，石溪资本、联想创投、复容投资跟投。",
+      "body": [
+        "作者 | 乔钰杰 编辑 | 袁斯来 本文约4100字，建议阅读10分钟 硬氪获悉，二维存储平台企业「长缨超存」近日完成近亿元天使轮融资，由某顶级机构领投，石溪资本、联想创投、复容投资跟投。融资资金将主要用于技术研发及量产迭代。",
+        "长缨超存成立于2026年7月，专注基于二维半导体材料的新型存储芯片研发，试图通过底层材料与器件结构创新，解决传统存储技术在速度、功耗和容量之间难以兼顾的问题。",
+        "长缨超存创始人、董事长兼CEO刘春森为复旦大学研究员，国家优秀青年科学基金获得者、科技部重大专项首席科学家，曾入选MIT Technology Review中国区35岁以下科技创新35人榜单，是公司多项核心存储技术的发明人。"
+      ]
+    },
+    {
+      "id": "auto-b8ee46d471",
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "category": "industry",
+      "date": "2026-12-11",
+      "time": "08:55",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has…",
+      "body": [
+        "Jensen Huang received a hero's welcome on Nov.",
+        "Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it."
+      ]
+    },
+    {
+      "id": "auto-9909d78590",
+      "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
+      "category": "model",
+      "date": "2026-12-11",
+      "time": "05:59",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude th…",
+      "body": [
+        "Apple now lets HomeView users talk with third-party AI chatbots like ChatGPT, Gemini, and Claude thanks to HomeView Software Version 27.3, which launched today as the first major software update for the recently-released smart display, as reported by 9to5Mac.",
+        "As part of the update, \"Supported third-party voice-based conversation apps automatically appear on HomeView when connected […]"
+      ]
+    },
     {
       "id": "auto-e2034f30b3",
       "title": "I wore Google’s trendy new AI glasses for a week",
@@ -5165,221 +5386,6 @@
       "summary": "Nvidia’s security chief quietly left in August, and now that CEO Jensen Huang has stepped down over…",
       "body": [
         "Nvidia’s security chief quietly left in August, and now that CEO Jensen Huang has stepped down over his relationships, including one with an executive at a company suspected of funneling chips to China, a former intelligence officer says it’s the kind of leak that runs everyday conversations, which most corporate security teams are poorly equipped to catch."
-      ]
-    },
-    {
-      "id": "auto-6bfc65111a",
-      "title": "Elon Musk, other tech execs sign petition calling on Nvidia to reinstate Jensen Huang",
-      "category": "model",
-      "date": "2026-11-15",
-      "time": "05:41",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "The petition had attracted more than 115,000 signatures as of Saturday afternoon.",
-      "body": [
-        "The petition had attracted more than 115,000 signatures as of Saturday afternoon."
-      ]
-    },
-    {
-      "id": "auto-713f468172",
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "category": "model",
-      "date": "2026-11-15",
-      "time": "01:30",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the…",
-      "body": [
-        "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
-      ]
-    },
-    {
-      "id": "auto-cd360eafc1",
-      "title": "Asian governments react to Nvidia CEO Jensen Huang’s exit",
-      "category": "industry",
-      "date": "2026-11-15",
-      "time": "00:34",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/14/asian-governments-react-to-nvidia-ceo-jensen-huangs-exit/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Some governments moved to confirm chip supply commitments, while others are monitoring the impact o…",
-      "body": [
-        "Some governments moved to confirm chip supply commitments, while others are monitoring the impact on local projects or addressing ongoing investigations."
-      ]
-    },
-    {
-      "id": "auto-0f65c4cc49",
-      "title": "AI时代，公司越来越扁平，也越来越官僚",
-      "category": "model",
-      "date": "2026-11-14",
-      "time": "15:21",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8205239.html",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "未来最有活力的公司，也许不是每件事都管得最细的公司，而是有人敢说：这条规则，该改了。",
-      "body": [
-        "未来最有活力的公司，也许不是每件事都管得最细的公司，而是有人敢说：这条规则，该改了。"
-      ]
-    },
-    {
-      "id": "auto-5a5e9db8b9",
-      "title": "9点1氪丨马斯克在X平台公开表态，将参与要求黄仁勋重返英伟达的请愿活动",
-      "category": "industry",
-      "date": "2026-11-14",
-      "time": "09:15",
-      "source": "36氪",
-      "url": "https://36kr.com/p/4068905666859912?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "智能体",
-        "算力"
-      ],
-      "summary": "今日热点导览 微软：初步迹象显示系统已趋于稳定，复原工作仍在进行中 Anthropic与OpenAI被控抄袭神经网络专利 金价再迎暴跌专家劝别抄底",
-      "body": [
-        "今日热点导览 微软：初步迹象显示系统已趋于稳定，复原工作仍在进行中 Anthropic与OpenAI被控抄袭神经网络专利 金价再迎暴跌专家劝别抄底，国际金价失守3900美元 段永平：目前不会卖出英伟达，当天卖出不少看跌期权 华硕前三季度营收7424亿元新台币，归母净利润505亿元新台币 TOP3大新闻 英伟达市值重返美股第二，马斯克宣布将签名支持黄仁勋职 据《连线》查阅的内部通信，一位英伟达资深工程师在黄仁勋辞职前通过公司内网「建议箱」发帖，要求董事会先听取员工意见。报道发布时，帖子已有逾1600条评论，多数支持黄仁勋复职。还有员工向全公司发邮件，要求董事会解释他的离职经过。《连线》就员工的呼吁向英伟达和琼斯求证，报道刊发时尚未收到回应。与此同时，马斯克在X平台公开表态，将参与要求黄仁勋重返英伟达的请愿活动。他在回复一则讨论英伟达员工如何争取黄仁勋复职的帖子时写道：“目前正在进行要求黄仁勋复职的请愿活动，我也会签名。” 美东时间11月13日，英伟达收报每股162.85美元，下跌2.01%，盘中一度跌至158.39美元。公司市值约为3.92万亿美元，收盘时重新超越微软，位居美股第二，仅次于苹果的约5.18万亿美元。英伟达本周累计下跌12.7%，市值蒸发超过5730亿美元，连续第六周下跌，创下2012年以来最长连跌纪录。（爱范儿） 大疆：11月18日起调整部分产品的建议零售价 36氪获悉，大疆官网今日发布关于DJI大疆部分产品建议零售价调整的说明，受全球半导体及存储等多项关键零部件成本持续大幅上涨的影响，经审慎评估，大疆将于2026年11月18日00:00起，对部分产品的建议零售价进行调整。",
-        "Claude最严封号措施正式生效 11月12日，AI公司Anthropic被称为“Claude史上最严封号机制”正式生效，明确地区准入的穿透式审查标准，目的是封堵壳公司、代理中转等绕开地区限制的方式。当地时间10月8日，Anthropic发布2026版Claude使用政策更新公告，对可接受使用条款（AUP）与支持地区规则作出细化澄清。本次新规覆盖全部Claude相关产品与服务：包括Claude.ai、Claude Code、Cowork等官方应用，API与开发者平台，以及经由云服务商、授权经销商渠道提供的Claude模型服务，所有渠道统一适用这套地区准入与使用约束规则。新规划定三类使用主体准入限制：使用者物理位置落在非支持地区，即便供职于合规区域企业，也无法接入；经营主体注册地或总部设在受限区域，员工身处合规地区也不具备使用资格；企业若受到受限地区主体直接、间接持股或实质控制，无论注册地点、使用者所在地，均被限制访问。（界面新闻） AI最前沿 腾讯混元：发布全新实时语音模型Hy Realtime 36氪获悉，腾讯混元发文称，发布全新实时语音模型Hy Realtime。模型新增Agentic工具调用与唱歌能力。Hy Realtime已在元宝语音通话、腾讯客服等产品上线，近期也将上线腾讯云，对外提供API服务。除了基础对话功能，Hy Realtime还具备工具调用能力，它能根据对话上下文、用户意图准确判断是否执行联网搜索，统一搜索决策、调用工具与生成回答。",
-        "Anthropic与OpenAI被控抄袭神经网络专利 周四，一家由计算机科学家创立的人工智能公司提起诉讼，指控Anthropic PBC和OpenAI OpCo涉嫌侵犯专利权。Flinn人工智能技术有限责任公司（Flinn AI）向美国特拉华州地区法院提交了两份诉状，指控Anthropic和OpenAI均侵犯了由联合发明人史蒂文·弗林和娜奥米·曼尼佩尼获得的五项专利。诉状称，这些发明可追溯至2015年末和2016年初，当时弗林与联合发明人曼尼佩尼提交了专利申请，其“旨在保护这一代全新的基于注意力机制的神经网络技术，而该技术如今构成了现代生成式人工智能系统的重要功能基础”。（新浪财经） 机构：随着生成式AI快速发展，2026年AI软件收入将突破2000亿美元 36氪获悉，据Omdia最新的《AI软件市场预测》报告，2026年全球AI软件收入将超过2000亿美元，达到2024年水平的两倍。Omdia的最新预测显示，生成式AI（Generative AI）和代理式AI（Agentic AI）的需求均呈加速增长态势。"
-      ]
-    },
-    {
-      "id": "auto-61c1d8b470",
-      "title": "Edge AI Daily 早报（11月14日）",
-      "category": "industry",
-      "date": "2026-11-14",
-      "time": "08:51",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8204969.html",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "算力",
-        "融资"
-      ],
-      "summary": "英伟达黄仁勋辞任触发治理与出口审查重估，股价盘中跌破4万亿美元后修复；微软365全球中断暴露云集中化单点风险。Anthropic IPO获六倍认购并签SpaceX月12.5亿美元算力合同",
-      "body": [
-        "英伟达黄仁勋辞任触发治理与出口审查重估，股价盘中跌破4万亿美元后修复；微软365全球中断暴露云集中化单点风险。Anthropic IPO获六倍认购并签SpaceX月12.5亿美元算力合同，OpenAI融资150亿美元但亏损扩大；谷歌Gemini 4 Hydrogen与Claude默认模型推进AI执行层，SpaceX拟投740亿美元建算力设施，AI巨头因末日预言被诉。中国开放权重模型硬件指纹、230亿元项目依赖受限英伟达芯片、欧盟涉华铜管反倾销及A股产业链抗波动，显示出口管制与贸易壁垒重塑算力与制造供应链；Rust 1.100强化供应链治理。"
-      ]
-    },
-    {
-      "id": "auto-98ade1c996",
-      "title": "The OpenAI board member who fired Sam Altman says we still can’t trust AI CEOs",
-      "category": "policy",
-      "date": "2026-11-14",
-      "time": "08:06",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/podcast/1032907/helen-toner-openai-cset-ai-safety-policy-interview",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Today, I’m talking with Helen Toner, the executive director of the Center for Security and Emerging…",
-      "body": [
-        "Today, I’m talking with Helen Toner, the executive director of the Center for Security and Emerging Technology at Georgetown University.",
-        "This episode is part two of our series on AI in real life.",
-        "Helen is a well-known figure in the AI safety and policy community, though she is perhaps best known for having served on […]"
-      ]
-    },
-    {
-      "id": "auto-1ce4c39115",
-      "title": "Jensen Huang’s departure blasts big hole in AI startup funding, VCs and founders say",
-      "category": "industry",
-      "date": "2026-11-14",
-      "time": "06:43",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Nvidia poured tens of billions into AI startups under Huang.",
-      "body": [
-        "Nvidia poured tens of billions into AI startups under Huang.",
-        "Without him at the helm, founders and VCs are bracing for smaller checks and lower valuations."
-      ]
-    },
-    {
-      "id": "auto-ad1f2d7c71",
-      "title": "ChatGPT Wallet lets OpenAI’s Dots agents make purchases for you",
-      "category": "model",
-      "date": "2026-11-14",
-      "time": "04:45",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1033425/openai-chatgpt-wallet",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "After launching its Dots AI agents platform earlier this year, OpenAI is launching a wallet for the…",
-      "body": [
-        "After launching its Dots AI agents platform earlier this year, OpenAI is launching a wallet for the agents.",
-        "ChatGPT Wallet is rolling out starting today for ChatGPT Pro subscribers in the US aged 18 and older using a US billing address and \"eligible US-issued American Express, Chase, Mastercard and Visa cards.\" After adding a card […]"
-      ]
-    },
-    {
-      "id": "auto-f65f9383f2",
-      "title": "AI agent startup LangChain hits $3B valuation",
-      "category": "model",
-      "date": "2026-11-14",
-      "time": "03:37",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "LangChain now claims 7,000 customers of its model and platform agnostic agent management tool LangS…",
-      "body": [
-        "LangChain now claims 7,000 customers of its model and platform agnostic agent management tool LangSmith."
-      ]
-    },
-    {
-      "id": "auto-dbebd7ee62",
-      "title": "Let’s talk about Jensen Huang’s many affairs!",
-      "category": "model",
-      "date": "2026-11-14",
-      "time": "03:07",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1032339/lets-talk-about-the-nvidia-shitshow",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Usually, we'd be offering to answer your questions about a news event, but honestly we don't really…",
-      "body": [
-        "Usually, we'd be offering to answer your questions about a news event, but honestly we don't really have any answers about what the hell is going on over at Nvidia.",
-        "I can't speak for Nilay but at the rate Jensen Huang's new mistresses are dropping, I am concerned we are approaching an affair Singularity."
-      ]
-    },
-    {
-      "id": "auto-0453e8b129",
-      "title": "Export-banned Nvidia chips are behind China’s most powerful AI models — uh-oh, Jensen!",
-      "category": "model",
-      "date": "2026-11-14",
-      "time": "02:40",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "New research shows the most advanced AI models from China were trained on banned Nvidia chips.",
-      "body": [
-        "New research shows the most advanced AI models from China were trained on banned Nvidia chips."
       ]
     }
   ]
