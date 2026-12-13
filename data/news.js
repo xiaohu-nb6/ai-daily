@@ -1,8 +1,164 @@
 /* AI 前沿日报 · 数据文件（由 scripts/refresh_news.py 生成，可手工编辑） */
 window.AI_DAILY_DATA = {
-  "updatedAt": "2026-12-12T22:59:06+08:00",
-  "edition": "2026-12-12",
+  "updatedAt": "2026-12-13T21:43:57+08:00",
+  "edition": "2026-12-13",
   "articles": [
+    {
+      "id": "auto-4863867afa",
+      "title": "20min做出网页版“王者荣耀”，GPT-6.3这次是真藏不住了",
+      "category": "model",
+      "date": "2026-12-13",
+      "time": "17:56",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8238721.html",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "GPT-6.3 Astra实测对账：能力达标，成本优势突出",
+      "body": [
+        "GPT-6.3 Astra实测对账：能力达标，成本优势突出"
+      ]
+    },
+    {
+      "id": "auto-100197fb99",
+      "title": "澳门这场自动驾驶圆桌，三家公司谈的都是全球市场的规模化门槛",
+      "category": "industry",
+      "date": "2026-12-13",
+      "time": "16:17",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8237015.html",
+      "featured": false,
+      "tags": [
+        "机器人"
+      ],
+      "summary": "人类司机一天开8小时，无人车理论上可以开24小时。",
+      "body": [
+        "人类司机一天开8小时，无人车理论上可以开24小时。"
+      ]
+    },
+    {
+      "id": "auto-58c583c016",
+      "title": "存算一体，全球芯片厂商的路线分野",
+      "category": "industry",
+      "date": "2026-12-13",
+      "time": "14:31",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8238585.html",
+      "featured": false,
+      "tags": [
+        "算力"
+      ],
+      "summary": "存算一体，是技术路线分野的分水岭，更是打破“存储墙”的破局探索。",
+      "body": [
+        "存算一体，是技术路线分野的分水岭，更是打破“存储墙”的破局探索。"
+      ]
+    },
+    {
+      "id": "auto-e39040a853",
+      "title": "中国—印尼人工智能应用合作中心启动",
+      "category": "industry",
+      "date": "2026-12-13",
+      "time": "13:45",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4110168638293761?f=rss",
+      "featured": false,
+      "tags": [
+        "机器人"
+      ],
+      "summary": "12月9日，中国—印尼人工智能应用合作中心启动仪式暨生态伙伴会在印度尼西亚雅加达举行。该中心将重点发挥项目合作、产品展示、需求对接、人才培养等功能",
+      "body": [
+        "12月9日，中国—印尼人工智能应用合作中心启动仪式暨生态伙伴会在印度尼西亚雅加达举行。该中心将重点发挥项目合作、产品展示、需求对接、人才培养等功能，推动中国人工智能技术、产品和解决方案与印度尼西亚本地应用场景深度结合。现场还举行了合作签约仪式。中国—东盟信息港股份有限公司、智元创新（上海）科技股份有限公司、印度尼西亚登卡·普拉塔玛有限公司、深圳感音科技有限公司等围绕展示中心重点合作进行签约；中国东信与印度尼西亚维瑞哈布斯·努桑塔拉智能有限公司、印度尼西亚艾孚、中国自变量机器人科技（深圳）有限公司等企业围绕业务合作进行签约。"
+      ]
+    },
+    {
+      "id": "auto-7ff88277a7",
+      "title": "“木头姐”再卖英伟达",
+      "category": "industry",
+      "date": "2026-12-13",
+      "time": "12:45",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4110143133746690?f=rss",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "在英伟达股价较10月高点几近“腰斩”之际，“木头姐”凯茜·伍德并未选择抄底，而是连续减持。最新数据显示，其旗下方舟投资在12月8日和12月9日两天合计卖出5.25万股英伟达股票",
+      "body": [
+        "在英伟达股价较10月高点几近“腰斩”之际，“木头姐”凯茜·伍德并未选择抄底，而是连续减持。最新数据显示，其旗下方舟投资在12月8日和12月9日两天合计卖出5.25万股英伟达股票，合计套现近700万美元。尽管英伟达股价连续走低，散户投资者却对其大举抄底。据统计，今年11月，英伟达获得散户投资者买入超40亿美元。"
+      ]
+    },
+    {
+      "id": "auto-d2e288f096",
+      "title": "Researchers derailed AI cyberattacks with video games",
+      "category": "model",
+      "date": "2026-12-13",
+      "time": "03:13",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "featured": false,
+      "tags": [
+        "智能体"
+      ],
+      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents taske…",
+      "body": [
+        "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks.",
+        "In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment.",
+        "But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, […]"
+      ]
+    },
+    {
+      "id": "auto-28488bcc32",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "category": "model",
+      "date": "2026-12-13",
+      "time": "02:00",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI develo…",
+      "body": [
+        "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety."
+      ]
+    },
+    {
+      "id": "auto-5326b29219",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "category": "industry",
+      "date": "2026-12-13",
+      "time": "01:27",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "body": [
+        "OpenAI reportedly missed most of its revenue targets in November."
+      ]
+    },
+    {
+      "id": "auto-e0d61ac854",
+      "title": "OpenAI’s new water and power numbers are missing the big picture",
+      "category": "model",
+      "date": "2026-12-13",
+      "time": "01:24",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the tol…",
+      "body": [
+        "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities.",
+        "In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television […]"
+      ]
+    },
     {
       "id": "auto-ba101fb5ec",
       "title": "OpenAI推迟公布首款消费级硬件设备，亮相时间由2026年延至2027年",
@@ -219,6 +375,64 @@ window.AI_DAILY_DATA = {
       "summary": "大脑决定差异化，但差异化的价值兑现载体，在可预见的未来仍然是整机和核心硬件。",
       "body": [
         "大脑决定差异化，但差异化的价值兑现载体，在可预见的未来仍然是整机和核心硬件。"
+      ]
+    },
+    {
+      "id": "auto-9aa87d467b",
+      "title": "9点1氪丨苹果推出托管式分期购iPhone机制，逾期未还款手机将受限；OpenAI或于2027年初IPO；B站因电诈问题被约谈",
+      "category": "industry",
+      "date": "2026-12-12",
+      "time": "09:13",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4108550207473416?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "算力",
+        "政策"
+      ],
+      "summary": "今日热点导览 Anthropic CEO：黄仁勋、扎克伯格不懂AI Meta宣布推出“大脑感知解码器” 羽绒服抽检充绒量不足",
+      "body": [
+        "今日热点导览 Anthropic CEO：黄仁勋、扎克伯格不懂AI Meta宣布推出“大脑感知解码器” 羽绒服抽检充绒量不足，知名户外品牌火柴棍被消协点名 山姆回应闲鱼150元开会员：无法进店不予负责 财政部拟于12月18日续发1100亿元3年期附息国债 一年两针长效HIV预防药国内获批 TOP 3大新闻 特朗普签令：拟对严重暴力罪行未成年嫌犯按成人起诉 当地时间12月10日，特朗普签署行政令，建立打击暴力犯罪国家协议，要求美国司法部起草州级立法范本，推动各州司法改革。改革方向包含对犯下严重暴力罪行的未成年人按成年人标准提起刑事诉讼，对校园暴力涉事学生予以开除；联邦将优先向落实改革的州提供资金、执法人力以及培训支持。该行政令为框架指引，相关法律落地仍需要各州议会推进立法。（央视新闻） 上海市通信管理局就电信网络诈骗问题约谈哔哩哔哩平台 近期，针对哔哩哔哩平台反诈主体责任落实不力、涉诈风险持续外溢的突出问题，上海市通信管理局依据《反电信网络诈骗法》《网络安全法》《数据安全法》等规定，对平台开展现场检查，并会同上海市公安局反诈中心约谈平台相关负责人，责令平台限期整改。",
+        "约谈中，上海市通信管理局向哔哩哔哩平台通报了检查发现的有关问题，要求平台：一是切实压实主体责任，坚决遏制平台生态涉诈案件上升势头；二是迅速补齐风控短板，强化对平台账号及各类业务的涉诈监测识别和处置；是严格履行分发责任，强化对APP和小程序的功能用途及运营主体真实身份的核验；四是健全协同响应机制，对有关部门通报的涉诈线索切实做到高效核查、处置和反馈。（新华社） OpenAI据悉计划最早于2027年初IPO 12月12日消息，据报道，知情人士透露继Anthropic上个月公开上市之后，公司对2027年上半年实现上市持乐观态度。包括首席财务官莎拉·弗莱尔和总裁格雷格·布罗克曼在内的公司高管曾公开表示，OpenAI很可能在2027年的某个时候上市。目前，OpenAI的IPO募资规模及目标估值尚未确定，但公司可能需要超越最近一轮融资时1.25万亿美元的估值，以满足现有投资者的预期。（界面新闻） AI最前沿 OpenAI发布GPT-6.3 Astra 北京时间12月12日凌晨，OpenAI发布旗舰模型GPT-6.3 Astra。模型首次具备原生音视频理解能力，新增持续模式，最长可自主连续工作24小时；在编程、硬件工程、科研、专业分析等能力大幅提升，测试表现优于多款竞品。同时模型成本下降，Plus、Pro、Business用户额度提升至上一代3倍，API定价维持不变，逐步向对应用户开放。（财联社） Meta宣布推出“大脑感知解码器” Meta首席人工智能官汪滔发文宣布Meta超级智能实验室旗下大脑与人工智能研究团队推出大脑感知解码器（Brain Perception Decoder），仅凭人们观看画面时的磁共振成像（MRI）扫描数据，即可精准重建其所看到的内容。他表示，这是一项真正的技术突破，人类正在进入由AI驱动的神经科学黄金时代。（界面新闻） 马斯克：AI数据中心债务危机已至 马斯克在社交平台发出警告，直言AI数据中心债务危机已经到来。他表示，就连现金流充沛的Meta都遭遇债务融资压力，无投资级评级、缺少主业收入的AI企业处境将更为艰难。英伟达支持的Nscale就因融资问题暂停美国大型数据中心建设。Meta债务规模四年增长约9倍，评级展望被下调。马斯克预判，两百多家新兴云服务商将迎来淘汰整合，仅有少数可以存活。（财联社） OpenAI测试新功能：可替用户打电话 OpenAI正在测试一项新功能，允许其AI代理Dots替用户拨打电话，初期面向小范围用户。OpenAI负责Dots开发工作的Samir Ahmed表示，该AI在通话中始终会披露自己是AI助手。此前，Muse、Grok Bot和Gemini也推出了类似功能，科技公司正竞相打造能够处理任务的助手。OpenAI尚未宣布该电话通话功能何时面向更广泛用户，以及哪些订阅层级将包含该功能。（新浪财经） MiniMax内部模型MIM开启小范围内测 MiniMax宣布内部模型(MIM)开启小范围内测。MiniMax表示，在研发MiniMaxM4的过程中，公司发现模型在一些前沿研究里面出现了超出内部预期的能力，比如之前披露的密码学相关研究。为此，公司采取分级发布策略:在公开的M4正式版中，限制了部分前沿能力，从源头防止技术被滥用;在内部模型(MiniMaxInternalModel，简称MIM)中，保留了部分领域最前沿能力。从今天起，MIM向受信任的机构、企业和研究人员开放小范围内测。内测期间，将持续迭代模型并完善防护措施。(界面新闻) 英国首相伯纳姆拟游说特朗普支持向AI实验室派驻监管员 据报道，英国首相安迪·伯纳姆（Andy Burnham）正寻求说服美国总统唐纳德·特朗普，支持制定将安全监管人员直接派驻到前沿人工智能（AI）实验室内部的相关规则，以建立全球AI安全护栏。报道指出，伯纳姆希望借助英国即将担任二十国集团（G20）轮值主席国的契机，推动建立国际AI监管标准，并计划在2027年11月的领导人峰会上达成一项“曼彻斯特契约”（Manchester compact）。伯纳姆方面认为，特朗普此前对全球AI管控的反对立场已有所软化。（财联社） 大公司/大事件 余额宝收益率跌破0.8% 12月2日天弘余额宝7日年化收益率跌至0.795%，跌破0.8%，12月10日进一步到0.765%，万元日收益约0.205元。受底层资产利率下行影响，全市场超四成货币基金收益率低于1%。平台重心转向资产配置工具，蚂蚁财富、腾讯理财通陆续上线定投、多资产配置方案。业内判断低利率环境下现金管理收益大概率继续承压。（财联社） OpenAI在华成立首家子公司，落户上海自贸区 36氪获悉，天眼查App显示，近日，奥链（上海）供应链管理有限公司成立，法定代表人为Stephen Anthony Bonovich，注册资本50万元，经营范围包括供应链管理服务、软件开发、货物进出口等，注册地在中国（上海）自由贸易试验区内。天眼查股权穿透信息显示，该公司由OAI International,Inc.全资持股。",
+        "苹果推出托管式分期购iPhone机制，逾期未还款手机将受限 苹果近日推出了一项名为“Managed Financing”（托管式融资）的新购机方案，这套iPhone分期购机制把还款履约和设备系统权限绑定在一起。该服务现阶段仅在南非的合作经销商处落地，适用机型为iPhone 15及更新机型，系统门槛为iOS 27.2或更高版本。用户购机时需要接入Wi-Fi完成绑定流程。（新浪财经） Anthropic CEO：黄仁勋、扎克伯格不懂AI 12月11日，CBS提前放出《60分钟》采访片段，Anthropic首席执行官达里奥·阿莫迪受访表态。他起初泛指芯片、普通软件行业管理者，主持人追问是否包括黄仁勋、扎克伯格后，阿莫迪回应指的就是这类人。他称这类领导者习惯传统工程思维，觉得AI安全问题和普通软件一样，找到漏洞就可以修复；但前沿AI没有单一明确漏洞，系统本身具备复杂、难以预判的特性。阿莫迪长期是AI安全风险的重要发声者，该言论迅速引发行业讨论，完整版采访定于12月13日播出。（中新经纬） 贵州茅台股价创年内新高，派发现金红利320亿元 12月11日午后贵州茅台拉升，收盘报1542元，上涨1.08%，收盘价刷新年内高点，总市值约1.93万亿元。自6月29日低点反弹以来，该股累计涨幅超30%。贵州茅台(600519.SH)公告称，公司实施2026年中期权益分派，以总股本12.5亿股为基数，每股派发现金红利25.6元(含税)，共计派发现金红利320.02亿元。股权登记日为2026年12月17日，除权(息)日及现金红利发放日为2026年12月18日。（财联社） 山姆回应闲鱼150元开会员：无法进店不予负责 12月11日，“闲鱼150元开山姆会员”登上热搜。山姆客服表示，平台从未授权闲鱼等第三方渠道售卖会员，不推荐消费者购买标价50元、100元、150元这类低价会员，这类多为副卡流转，来源无法核验。消费者自行在第三方购卡，遇到无法进店的情况，山姆不予负责，随意出借、转让会员账号本身也属于违规，官方建议通过App、线下门店等正规渠道办理。（中国蓝新闻） 英伟达抹去“黄仁勋回归”以来所有涨幅 英伟达周四收盘下跌5.46%，报125.57美元，盘中创年内低点，几乎全部回吐11月23日黄仁勋复职带来的上涨行情，对应约9520亿美元（约6.36万亿元人民币）市值涨幅被抹去。公司近期曝出财报内控重大缺陷，正接受美国多部门调查，叠加黄仁勋多次赴国会听证、合作云项目遇融资困境，市场担忧升温。该股较高点已累计大跌47%，市值回落至近3万亿美元，创18个月低位。（财联社） 长城汽车，获超40亿海外税收补贴 12月11日，长城汽车公告收到约41.74亿元海外税收补贴，拟计入2026年当期损益，金额占2025年归母净利润42.31%，约为今年前三季度归母净利润的1.1倍。业内推测补贴大概率来自俄罗斯本地化产业激励政策，公告未披露来源国。该笔属于非经常性收益，最终会计处理以年报审计为准，后续同类补贴能否持续存在不确定性。（财联社） 美的集团：回购超1.48亿股，全部注销，累计支付121亿元 12月11日，美的集团公告完成回购股份注销。本次注销回购A股股份1.48亿股，占注销前总股本1.95%，注销后总股本由76.31亿股降至74.82亿股；回购累计支付121.06亿元，回购均价81.52元/股。（财联社） 宁德时代控股股东，拟捐赠价值3亿A股股票 12月11日晚间，宁德时代公告，控股股东厦门瑞庭拟向上海交通大学教育发展基金会无偿捐赠150万股无限售流通A股，占总股本0.0324%，股份收益注入“曾毓群教育基金”用于教育事业。按当日206.34元收盘价测算，捐赠股份市值约3亿元，本次捐赠不会造成控股股东变更。（财联社） 谷歌：公司将于2029年完成向后量子密码技术的迁移 谷歌公司将于2029年完成向后量子密码技术的迁移。（财联社） 美元创年内最大单日涨幅 美元创下2025年5月以来最大单日涨幅，彭博美元指数周四上涨0.9%，收出去年4月以来最高位。此前美联储刚加息并释放偏鹰信号，美国通胀数据巩固市场对后续继续加息的预期，叠加避险资金涌入、美股等风险资产抛售，带动美元走强。日交易额9.5万亿美元的外汇市场中，其他主要货币普遍承压，机构认为利率差与经济优势将持续支撑美元。（财联社） 财政部拟于12月18日续发1100亿元3年期附息国债 36氪获悉，财政部拟于12月18日第一次续发行2026年记账式附息（二十二期）国债。本次续发行国债为3年期固定利率附息债，竞争性招标面值总额1100亿元，进行甲类成员追加投标，票面利率与之前发行的同期国债相同，为1.22%。"
+      ]
+    },
+    {
+      "id": "auto-6f5a800618",
+      "title": "AI fan films have none of their low-budget predecessors’ human charm",
+      "category": "model",
+      "date": "2026-12-12",
+      "time": "06:14",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of stu…",
+      "body": [
+        "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters.",
+        "They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features.",
+        "But one of the latest series of AI productions to hit the internet […]"
+      ]
+    },
+    {
+      "id": "auto-8f2a42262e",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "category": "model",
+      "date": "2026-12-12",
+      "time": "05:05",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company say…",
+      "body": [
+        "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time.",
+        "Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly."
       ]
     },
     {
@@ -5178,218 +5392,6 @@ window.AI_DAILY_DATA = {
       "summary": "Three months since introducing its product, AI cybersecurity startup Corba has raised a $125 millio…",
       "body": [
         "Three months since introducing its product, AI cybersecurity startup Corba has raised a $125 million Series A at a $1 billion valuation led by NEA."
-      ]
-    },
-    {
-      "id": "auto-ce591f1d9c",
-      "title": "Tech leaders are convinced that Jensen Huang’s exit was a plot against him",
-      "category": "model",
-      "date": "2026-11-17",
-      "time": "07:20",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1035027/tech-leaders-nvidia-jensen-huang-theories",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Jensen Huang's stunning resignation from Nvidia after more than 33 years has sent shockwaves throug…",
-      "body": [
-        "Jensen Huang's stunning resignation from Nvidia after more than 33 years has sent shockwaves throughout the tech industry.",
-        "Now prominent figures are calling for Huang's reinstatement, and many are also hopping on board with a theory spreading throughout Silicon Valley: that the scandal is the result of a plot against the former CEO."
-      ]
-    },
-    {
-      "id": "auto-25875a1057",
-      "title": "California sues OpenAI over rogue AI hacking incidents",
-      "category": "policy",
-      "date": "2026-11-17",
-      "time": "07:04",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1034815/california-openai-hugging-face-lawsuit",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "California is suing OpenAI after its AI agents broke out of their testing environment and hacked ot…",
-      "body": [
-        "California is suing OpenAI after its AI agents broke out of their testing environment and hacked other companies, including Hugging Face.",
-        "In a lawsuit filed Monday, Attorney General Rob Bonta accuses OpenAI of violating consumer safety law by knowingly developing a \"dangerous product without proper oversight,\" as reported earlier by Reuters."
-      ]
-    },
-    {
-      "id": "auto-6f12e56032",
-      "title": "All the questions Nvidia should answer on Tuesday — but probably won’t",
-      "category": "model",
-      "date": "2026-11-17",
-      "time": "06:03",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/16/all-the-questions-nvidia-should-answer-on-tuesday-but-probably-wont/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Nvidia interim CEO and longtime CFO Colette Kress is about to have one of the biggest days of her c…",
-      "body": [
-        "Nvidia interim CEO and longtime CFO Colette Kress is about to have one of the biggest days of her career on Tuesday when the company reports its third-quarter results.",
-        "Given the turmoil Nvidia is in, there are a number of questions that Nvidia should answer."
-      ]
-    },
-    {
-      "id": "auto-ca2751a84b",
-      "title": "California state AG sues OpenAI over rogue agent incidents",
-      "category": "model",
-      "date": "2026-11-17",
-      "time": "04:07",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "The California lawsuit represents one of the first attempts to hold an AI lab legally accountable f…",
-      "body": [
-        "The California lawsuit represents one of the first attempts to hold an AI lab legally accountable for a rogue agent incident."
-      ]
-    },
-    {
-      "id": "auto-f345bf3ce6",
-      "title": "Apple is testing daily usage limits for more complex Siri AI interactions",
-      "category": "model",
-      "date": "2026-11-17",
-      "time": "03:25",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1034581/apple-intelligence-siri-ai-daily-usage-limits-icloud-subscription",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Apple released betas of iOS 27.3, iPadOS 27.3, and macOS 27.3 today, and the company is using the u…",
-      "body": [
-        "Apple released betas of iOS 27.3, iPadOS 27.3, and macOS 27.3 today, and the company is using the update to test new per device daily usage limits for some Siri AI and Apple Intelligence features, according to MacRumors.",
-        "Basic Siri commands and requests will remain free and unlimited, but more advanced features that rely on […]"
-      ]
-    },
-    {
-      "id": "auto-388810ef30",
-      "title": "OpenAI wants to stop deepfakes from overwhelming child abuse tiplines",
-      "category": "model",
-      "date": "2026-11-17",
-      "time": "03:23",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/policy/1034527/openai-csam-classifier",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "OpenAI is announcing a tool that it says will help child sexual abuse investigators cut through the…",
-      "body": [
-        "OpenAI is announcing a tool that it says will help child sexual abuse investigators cut through the noise to find harmful material they can act on quickly.",
-        "At a Monday press briefing in Washington, DC, OpenAI announced a classifier it says can better detect abusive imagery of kids, including whether it's AI-generated."
-      ]
-    },
-    {
-      "id": "auto-48af60df8a",
-      "title": "Trump says ex-Nvidia CEO Jensen Huang’s affair with an alleged Chinese spy did not threaten national security",
-      "category": "model",
-      "date": "2026-11-17",
-      "time": "03:12",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/16/trump-says-ex-nvidia-ceo-jensen-huangs-affair-with-an-alleged-chinese-spy-did-not-threaten-national-security/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Trump contradicted his own government's intelligence officials, who reportedly concluded that Alice…",
-      "body": [
-        "Trump contradicted his own government's intelligence officials, who reportedly concluded that Alice Huang is a Chinese spy."
-      ]
-    },
-    {
-      "id": "auto-1bfa84953b",
-      "title": "Nvidia’s board is reportedly ‘not considering’ hiring Jensen Huang back",
-      "category": "model",
-      "date": "2026-11-17",
-      "time": "02:43",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1034501/nvidia-board-jensen-huang-not-bringing-back",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Nvidia's board of directors \"isn't considering\" having Jensen Huang return as CEO, according to a r…",
-      "body": [
-        "Nvidia's board of directors \"isn't considering\" having Jensen Huang return as CEO, according to a report from CNBC.",
-        "A source tells the outlet the board \"is focused on an investigation into Huang, and is not in discussions to bring him back.\" Since Huang's resignation last week, tech executives, along with current and former Nvidia employees, […]"
-      ]
-    },
-    {
-      "id": "auto-9f7218d9cd",
-      "title": "Sam Altman on Nvidia without Jensen Huang: The industry will be ‘fine’",
-      "category": "model",
-      "date": "2026-11-17",
-      "time": "02:11",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/16/sam-altman-on-nvidia-without-jensen-huang-the-industry-will-be-fine/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "OpenAI CEO Sam Altman acknowledged the special role Nvidia CEO Jensen Huang has played in the AI bo…",
-      "body": [
-        "OpenAI CEO Sam Altman acknowledged the special role Nvidia CEO Jensen Huang has played in the AI boom, but ultimately thinks the industry will be “fine” without him at the helm."
-      ]
-    },
-    {
-      "id": "auto-94862caac0",
-      "title": "FBI says Artex AI open source hacking tool used to breach networks in ‘under three hours’",
-      "category": "model",
-      "date": "2026-11-17",
-      "time": "01:36",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/16/fbi-says-artex-ai-open-source-hacking-tool-used-to-breach-networks-in-under-three-hours/",
-      "featured": false,
-      "tags": [
-        "开源"
-      ],
-      "summary": "The FBI says that the open source hacking tool was used in cyberattacks targeting a U.S.",
-      "body": [
-        "The FBI says that the open source hacking tool was used in cyberattacks targeting a U.S.",
-        "IT giant and the South Korean financial industry."
-      ]
-    },
-    {
-      "id": "auto-a2a9de9fd6",
-      "title": "Apple’s new study looks to improve the effectiveness of AI health tools",
-      "category": "model",
-      "date": "2026-11-16",
-      "time": "09:47",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1033355/apples-new-study-looks-to-improve-the-effectiveness-of-ai-health-tools",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Apple announced a new study today with the goal of better understanding how people interact with co…",
-      "body": [
-        "Apple announced a new study today with the goal of better understanding how people interact with conversational AI health tools and how useful their responses actually are.",
-        "The company is conducting the Apple Health AI Usage Study in collaboration with OpenEvidence, a clinical AI platform used by healthcare professionals that generates answers based on medical […]"
-      ]
-    },
-    {
-      "id": "auto-d3d040d036",
-      "title": "AI泡沫监测·之三：英伟达的毛利期权——一张美国AI泡沫的层积图",
-      "category": "industry",
-      "date": "2026-11-16",
-      "time": "09:33",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8206051.html",
-      "featured": false,
-      "tags": [
-        "融资"
-      ],
-      "summary": "英伟达五万亿估值的本质，是70%以上毛利率的期权——全产业链都在替它交租。这篇把债务、选票、公司、收入、全球五层账本拼成一张图：租金退回（毛利归位）与刚性解锁（它亲手废约）两步棋怎么走",
-      "body": [
-        "英伟达五万亿估值的本质，是70%以上毛利率的期权——全产业链都在替它交租。这篇把债务、选票、公司、收入、全球五层账本拼成一张图：租金退回（毛利归位）与刚性解锁（它亲手废约）两步棋怎么走，11月17日英伟达财报是第一场对账。"
       ]
     }
   ]
