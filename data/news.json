@@ -1,7 +1,223 @@
 {
-  "updatedAt": "2026-12-13T21:43:57+08:00",
-  "edition": "2026-12-13",
+  "updatedAt": "2026-12-14T22:42:46+08:00",
+  "edition": "2026-12-14",
   "articles": [
+    {
+      "id": "auto-218eb6598e",
+      "title": "AI编程赛道，正在向头部集中",
+      "category": "model",
+      "date": "2026-12-14",
+      "time": "21:37",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8240108.html",
+      "featured": false,
+      "tags": [
+        "大模型"
+      ],
+      "summary": "模型厂商每往前走一步，留给中间层创业者的空间就少一分。",
+      "body": [
+        "模型厂商每往前走一步，留给中间层创业者的空间就少一分。"
+      ]
+    },
+    {
+      "id": "auto-5ec1d26d82",
+      "title": "字节发布3D生成大模型Seed3D3.0",
+      "category": "model",
+      "date": "2026-12-14",
+      "time": "20:58",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4112074762897157?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型"
+      ],
+      "summary": "字节今晚发布新一代3D生成大模型Seed3D 3.0，相比上一代模型，其在几何与纹理材质上的表现更加精细，支持最高4K的几何分辨率和8K的纹理分辨率",
+      "body": [
+        "字节今晚发布新一代3D生成大模型Seed3D 3.0，相比上一代模型，其在几何与纹理材质上的表现更加精细，支持最高4K的几何分辨率和8K的纹理分辨率，同时Seed3D 3.0针对实际工作流大幅增强了生成可控性，新增多视图参考生成和部件级精修能力，更加契合真实生产需求。"
+      ]
+    },
+    {
+      "id": "auto-51a6d3788a",
+      "title": "美股大型科技股盘前涨跌不一，Anthropic跌超3%",
+      "category": "model",
+      "date": "2026-12-14",
+      "time": "20:50",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4112066351417092?f=rss",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "36氪获悉，美股大型科技股盘前涨跌不一，截至发稿，特斯拉涨超1%，奈飞涨0.45%，谷歌涨0.42%，亚马逊涨0.38%，苹果涨0.25%；",
+      "body": [
+        "36氪获悉，美股大型科技股盘前涨跌不一，截至发稿，特斯拉涨超1%，奈飞涨0.45%，谷歌涨0.42%，亚马逊涨0.38%，苹果涨0.25%；Anthropic跌超3%，英伟达跌0.24%，微软跌0.23%，英特尔跌0.22%，Meta跌0.14%。"
+      ]
+    },
+    {
+      "id": "auto-75a5f1685d",
+      "title": "飞渡科技何文武：AI必须学会在真实世界里做决策｜赵何娟Talk",
+      "category": "model",
+      "date": "2026-12-14",
+      "time": "18:46",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8237394.html",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "画面只需打动眼睛，但世界必须经得起物理规律的检验。",
+      "body": [
+        "画面只需打动眼睛，但世界必须经得起物理规律的检验。"
+      ]
+    },
+    {
+      "id": "auto-b5dc0ffd7e",
+      "title": "Anthropic开始用“纯洁度”给公司、人以及AI打分",
+      "category": "model",
+      "date": "2026-12-14",
+      "time": "17:57",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8239840.html",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "你遵从Anthropic的使命，那你就是高“纯洁度”群体",
+      "body": [
+        "你遵从Anthropic的使命，那你就是高“纯洁度”群体"
+      ]
+    },
+    {
+      "id": "auto-000ea51e15",
+      "title": "视频模型频频上新，形成了三组博弈关系",
+      "category": "model",
+      "date": "2026-12-14",
+      "time": "17:10",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8239688.html",
+      "featured": false,
+      "tags": [
+        "大模型"
+      ],
+      "summary": "通用视频模型之间，从比拼生成画面的质量，到比拼创作参与度。",
+      "body": [
+        "通用视频模型之间，从比拼生成画面的质量，到比拼创作参与度。"
+      ]
+    },
+    {
+      "id": "auto-81fae09c6f",
+      "title": "AI如此强大，但大众并没有真正拥有它",
+      "category": "model",
+      "date": "2026-12-14",
+      "time": "16:46",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8239426.html",
+      "featured": false,
+      "tags": [
+        "大模型"
+      ],
+      "summary": "陈大年认为，云端大模型实现不了AI普惠，本地模型才是AI真正普惠人类的唯一出路。",
+      "body": [
+        "陈大年认为，云端大模型实现不了AI普惠，本地模型才是AI真正普惠人类的唯一出路。"
+      ]
+    },
+    {
+      "id": "auto-adc6c73b81",
+      "title": "36氪首发丨AI+细胞外囊泡技术平台「亿航生物」完成B轮融资首关，亳州生命健康产业基金、天图美业领航基金等机构投资",
+      "category": "industry",
+      "date": "2026-12-14",
+      "time": "15:47",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4111748525409799?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "政策",
+        "融资"
+      ],
+      "summary": "36氪获悉，AI+细胞外囊泡技术平台「亿航生物」（Carrier Biomed）近日完成B轮融资首关，由亳州生命健康产业基金、天图美业基金、江阴澄源、辽宁培育、安徽国元等产业资本和知名机构共同投资",
+      "body": [
+        "36氪获悉，AI+细胞外囊泡技术平台「亿航生物」（Carrier Biomed）近日完成B轮融资首关，由亳州生命健康产业基金、天图美业基金、江阴澄源、辽宁培育、安徽国元等产业资本和知名机构共同投资，宸睿资本（Firmawise Capital）担任独家财务顾问。",
+        "融资资金将主要用于AI+细胞外囊泡核心技术平台研发、产能建设、临床管线推进，并扩大在植物细胞外囊泡领域的优势，推动中药现代化和大健康产业应用。",
+        "最早一批入局者：“严肃医疗+中药现代化”双轮驱动 细胞外囊泡（Extracellular Vesicles，EVs，俗称“外泌体”）是细胞分泌的纳米级囊泡，承担细胞间物质运输与信号通讯功能，其相关运输机制曾获2013年诺贝尔生理学或医学奖。36氪了解到，亿航生物成立于2019年，总部位于苏州工业园区，是全球最早一批从事细胞外囊泡产业转化的企业之一，也是 中国生物医药产业链创新转化联合体外泌体分会主委单位 、苏州工业园区重大科技领军企业。"
+      ]
+    },
+    {
+      "id": "auto-02096a7896",
+      "title": "36氪首发丨清华团队做实时理解生理与情绪的基座模型，获蚂蚁和英诺领投超亿元融资",
+      "category": "model",
+      "date": "2026-12-14",
+      "time": "10:36",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4111461511071235?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "多模态",
+        "算力"
+      ],
+      "summary": "作者 | 乔钰杰 编辑 | 袁斯来 本文约5200字，建议阅读13分钟 硬氪获悉，北京微面科技有限公司（以下简称“微面科技”）近日完成超亿元天使轮融资，由蚂蚁集团、英诺天使基金领投",
+      "body": [
+        "作者 | 乔钰杰 编辑 | 袁斯来 本文约5200字，建议阅读13分钟 硬氪获悉，北京微面科技有限公司（以下简称“微面科技”）近日完成超亿元天使轮融资，由蚂蚁集团、英诺天使基金领投，老股东顺为资本超额跟投，领汇创投、盛宇投资、首形科技参与投资。",
+        "微面科技聚焦人类感知与理解基座模型的研发，让AI不仅能理解人说了什么，还能通过面部视频、身体动作等非接触式信号，实时感知人的生理状态、情绪乃至意图，实现主动式交互。",
+        "简单来说，微面科技做的是“扫脸读心术”：用户面对手机或电脑上的普通摄像头，最快3至5秒即可得到首次心率结果，随后持续输出呼吸率、心率变异性等生理指标，并可进一步判断情绪和注意力状态，全程无需佩戴任何设备。"
+      ]
+    },
+    {
+      "id": "auto-b597219ab7",
+      "title": "8点1氪丨OpenAI据悉计划最早于2027年初IPO；奥迪A6L跌至26万；苹果首款产品Apple-1电脑将被拍卖，由乔布斯亲笔编号",
+      "category": "industry",
+      "date": "2026-12-14",
+      "time": "08:06",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4111312497690112?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "智能体",
+        "算力"
+      ],
+      "summary": "今日热点导览 MiniMax订阅上线DeepSeek Flash模型 宗馥莉拟布局新品牌“哈兜兜”“呦yo快线” 追觅回应旗下多家公司股权冻结 深证成指、创业板指、深证100、创业板50等指数将于1…",
+      "body": [
+        "今日热点导览 MiniMax订阅上线DeepSeek Flash模型 宗馥莉拟布局新品牌“哈兜兜”“呦yo快线” 追觅回应旗下多家公司股权冻结 深证成指、创业板指、深证100、创业板50等指数将于12月14日调样 OpenAI据悉计划最早于2027年初IPO 大新闻 奥迪A6L跌至26万，换代后月销不到5000辆 曾经动辄四五十万元的豪华行政级轿车奥迪A6L，如今正经历量价双跌。目前经销商端A6L最低26万元起。奥迪经销商销售人员表示，上述26万元起的车型为第八代（C8）A6L豪华动感型，此前终端优惠后售价一度低至26万元，目前该车型已售罄停产，第八代A6L中，45 TFSI臻选动感型仍在售，裸车价27万元，落地价不到30万元。懂车帝数据显示，今年11月，奥迪A6L销量为4800辆，在同期全部乘用车车型销量排名中列第107位。而在2025年12月，A6L曾达到19138辆的阶段高点。对比之下，A6L的同级竞争对手，宝马5系11月销量6793辆，奔驰E级销量8552辆，二者环比均有小幅上升。（蓝鲸新闻） 苹果首款产品Apple-1电脑将被拍卖，由乔布斯亲笔编号 为纪念苹果公司成立50周年，一台由公司联合创始人之一史蒂夫·乔布斯亲笔写下编号的Apple-1电脑将于明年1月16日拍卖，预计拍价将达到100万美元。",
+        "Apple-1电脑是苹果公司1976年7月推出的初代电脑，也是苹果公司的第一款产品，当时零售价为666.66美元。该型电脑总共只生产了大约200台，如今存世不足75台，其中确认由乔布斯亲笔写上编号的只有3台。另外两台在2022年都发生过交易，售价分别为46.875万美元和44.2118万美元。即将拍卖的这台电脑，其主板上乔布斯亲笔写下的编号为50，表示这是200台Apple-1电脑中的第50台，这个数字也正好适配苹果公司成立50周年。（现代快报） AI最前沿 MiniMax订阅上线DeepSeek Flash模型 12月13日，MiniMax宣布，鉴于DeepSeek Flash是目前国产最好的Flash模型，即日起，M Plan订阅套餐除了自有模型，也正式支持自部署的DeepSeek Flash模型，用户可在MiniMax Code及任何Agent工具中直接使用。API价格与DeepSeek官方刊例价保持完全一致，100%对齐峰谷分时定价。在此基础上，M Plan额外提供数倍用量倍率。（界面新闻） OpenAI时隔24天发布GPT-6.3，奥特曼为上一代模型致歉 当地时间12月11日，OpenAI发布GPT-6.3 Astra。OpenAI CEO山姆·奥特曼（Sam Altman）在社交平台X上表示：“请原谅我们上一款模型的表现。我们真的回来了。”距离OpenAI上一次发布GPT-6.2 Astra和Sol，仅过去24天。对于此次两代模型发布时间间隔较短，OpenAI否认是因为GPT-6.2市场反响平淡而赶着推出新模型。（澎湃新闻） Kimi与华为昇腾完成K3.1Pro超节点训推适配 《科创板日报》记者从2026昇腾开源软件大会上获悉，目前Kimi已经与华为昇腾合作，完成K3.1Pro大模型的超节点训推适配与协同优化，包括0 Day推理适配以及128卡昇腾Atlas 950 SuperPOD LORA的训练微调验证，基于昇腾打通了训练、推理与系统优化的完整链路。(科创板日报） OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜想等 当地时间12月12日，人工智能巨头OpenAI一口气在代码托管平台GitHub上公开了12篇数学研究手稿，涉及扩展黎曼猜想、abc猜想、Schanuel猜想等多项数学难题。OpenAI称，这些手稿及配套的证明材料均出自一款尚未公开的内部模型。OpenAI CEO山姆·奥特曼（Sam Altman）在社交平台X上转发相关帖子并配文称“enjoy!”（请欣赏！）。（界面新闻） 大公司/大事件 宗馥莉拟布局新品牌“哈兜兜”“呦yo快线”，明年销售目标300多亿元 12月10日至12日，宏胜饮料集团有限公司在浙江杭州湘湖会议中心召开2026年度总结大会，参会人员包括各中心总监、各部门部长、各区域经理及省级经理等。知情人士透露，宏胜在会上提出2027年销售目标为300多亿元，并同步了38个现代渠道新品的推进进度，宏胜计划使用“哈兜兜”“呦yo快线”等商标，但相关产品目前尚未进入市场，仍处于前期规划阶段。（第一财经） 斯凯奇中国就童鞋抽检不合格事件致歉 12月12日，斯凯奇中国就童鞋抽检不合格事件回应，承认涉事童鞋不合格项目为鞋上“附件装饰小车”，对婴幼儿存在误吞安全隐患，并向消费者致歉。公司同时表示，即日起对涉事型号规格产品紧急下架，已购消费者可全额退款。",
+        "此前，第三方平台数据显示，斯凯奇（太仓）商贸物流有限公司因销售的一款婴幼儿童鞋小附件要求项目不合格，被太仓市市场监督管理局责令停止销售，并处罚款3.1万元、没收违法所得约1.43万元，罚没合计4.5万余元，处罚决定日期为2026年12月4日。涉案产品型号为402150L/RDCC、规格170（美码11码、欧码27.5码）。（财联社） 安心支付被央行注销支付牌照 12月11日，央行官网信息显示，北京安心支付有限公司（简称安心支付）支付牌照已于日前被正式注销，成为年内第13家被注销牌照的支付机构。天眼查显示，安心支付实际控制人为民生置业有限公司，后者由中国民生银行股份有限公司工会委员会100%持股。（中国基金报） 追觅回应旗下多家公司股权冻结：正常司法程序，不直接影响日常经营 12月12日，据信息披露，近日追觅旗下多家公司股权被冻结。其中包括追觅锋行科技（苏州）有限公司、星空计划（上海）汽车零部件制造有限责任公司等，合计冻结股权超过1300万元。对此，追觅方面对界面新闻表示，相关股权冻结系诉讼过程对方申请的财产保全措施，属于正常司法程序，并不等同于资产处置，也不直接影响相关企业的日常经营。目前，公司正积极应对相关诉讼，并依法推进股权冻结的解除工作，后续进展将适时披露。（界面新闻） 年内A股回购金额同比增长近三成 今年以来，A股公司回购持续升温。同时，在政策引导和龙头公司示范带动下，越来越多上市公司通过注销回购股份缩减股本、强化股东回报。万得数据显示，截至12月13日，年内已有1478家A股公司实施回购，累计回购金额超1825亿元，同比增长29.62%。另外，梳理发现，截至目前，年内已有超230家A股公司披露回购股份用于注销的相关公告。（证券日报） 香港考虑延长银行结算时间 据《香港经济日报》援引知情人士消息，香港金融管理局（HKMA）正与银行商讨，延长该市股票及债券银行间支付结算系统的运作时间。近几个月来，金管局已与银行业界举行会议，讨论将港元、美元及欧元的实时全额支付结算系统（RTGS）的运作时间延长半小时。若落实这项潜在调整，每日总运作时间将由10小时增至10.5小时，每日关闭时间将从下午6时30分推迟至晚上7时。该变动最早或于明年7月生效，但目前仍在商讨阶段。报道引述发言人表示，金管局就各类议题与持份者进行沟通，但不会对具体讨论内容作出评论。（新浪财经） 《医疗保障法》将于2027年1月1日起施行 记者从12月12日召开的2026年全国医疗保障工作会议上获悉，《医疗保障法》将于2027年1月1日起施行。《医疗保障法》是医疗保障领域第一部基础性、系统性、专门性法律。国家医保局强调，要完善配套制度规范。对照条文要求，统筹推进相关政策规定的立改废释工作，结合实际完善相关法律条款的实施办法。加快制定和修改完善灵活就业人员参保、长期护理保险等有关配套规定。在法律框架内推进扩大生育保险覆盖范围等，拓展医保法治实践成果。（第一财经） 深证成指、创业板指、深证100、创业板50等指数将于12月14日调样 根据指数编制规则，深交所和深证信息决定于2026年12月14日对深证成指、创业板指、深证100、创业板50等指数实施样本股定期调整。其中，深证成指更换30只样本，调入冰轮环境、东方钽业、金安国纪、大普微等；创业板指更换7只样本，调入太辰光、宏景科技、德福科技、南网数字等；深证100指数更换10只样本，调入德明利、大族激光、光迅科技、宏桥控股、长川科技等；创业板50指数更换5只样本，调入国瓷材料、太辰光、江丰电子、铜冠铜箔、国际复材。（界面新闻） 纳斯达克：Anthropic、通用汽车、希尔顿、金佰利、Medline获纳入纳斯达克100指数 36氪获悉，纳斯达克：Anthropic、通用汽车、希尔顿、金佰利、Medline获纳入纳斯达克100指数，Alnylam、CoreWeave、Dexcom、Microchip、Old Dominion被移出。"
+      ]
+    },
+    {
+      "id": "auto-408b8bca2b",
+      "title": "Claude users’ biggest request is AI safety",
+      "category": "model",
+      "date": "2026-12-14",
+      "time": "03:33",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what…",
+      "body": [
+        "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+      ]
+    },
+    {
+      "id": "auto-e0acc1fdda",
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "category": "model",
+      "date": "2026-12-14",
+      "time": "00:00",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "body": [
+        "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+      ]
+    },
     {
       "id": "auto-4863867afa",
       "title": "20min做出网页版“王者荣耀”，GPT-6.3这次是真藏不住了",
@@ -5174,223 +5390,6 @@
       "summary": "三星电子旗下的电子元件子公司三星电机周三表示，已同意扩大与英伟达的合作，以支持这家美国芯片制造商提升其加速计算平台的产量，从而满足全球对人工智能（AI）基础设施日益增长的需求。",
       "body": [
         "三星电子旗下的电子元件子公司三星电机周三表示，已同意扩大与英伟达的合作，以支持这家美国芯片制造商提升其加速计算平台的产量，从而满足全球对人工智能（AI）基础设施日益增长的需求。三星电机指出，此次合作扩展是在双方上个月建立的半导体封装基板供应战略合作伙伴关系基础上进行的，重点在于增加用于英伟达下一代图形处理器（GPU）的先进封装基板的供应量。作为协议的一部分，英伟达将提供额外资金，支持三星电机在韩国的两处制造设施进行扩建。（新浪财经）"
-      ]
-    },
-    {
-      "id": "auto-d801598cd3",
-      "title": "英伟达季度营收破千亿美金，但昨日的世界已经远去",
-      "category": "industry",
-      "date": "2026-11-18",
-      "time": "09:01",
-      "source": "36氪",
-      "url": "https://36kr.com/p/4074562529645445?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "算力",
-        "政策"
-      ],
-      "summary": "作者 | 邱晓芬 编辑 | 袁斯来 在黄仁勋离职卷起的风暴眼中，英伟达交出了近年来可能最受瞩目的财报。 北京时间11月18日凌晨，英伟达发布2027财年第三季度财报。",
-      "body": [
-        "作者 | 邱晓芬 编辑 | 袁斯来 在黄仁勋离职卷起的风暴眼中，英伟达交出了近年来可能最受瞩目的财报。",
-        "北京时间11月18日凌晨，英伟达发布2027财年第三季度财报。这是原CFO Colette Kress接任临时CEO以来，英伟达的首份成绩单。",
-        "财报数据显示，英伟达第三季度营收达到 1158亿美元 ， 同比增长103%； 净利润达到 653亿美元 ， 同比增长105% ，双双创下历史新高。其中，数据中心业务营收达到 1076亿美元，同比增长110% ，占总营收的93%。"
-      ]
-    },
-    {
-      "id": "auto-1472b6b022",
-      "title": "英伟达临时CEO称AI需求旺盛，预计将持续至2028年",
-      "category": "industry",
-      "date": "2026-11-18",
-      "time": "08:45",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4074538601387141?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "智能体"
-      ],
-      "summary": "英伟达临时CEO兼首席财务官科莱特·克雷斯当地时间11月17日在第三财季财报电话会上表示，目前市场需求非常庞大，大型企业正持续开发各类智能体解决方案和新模型，客户近期仍在不断要求英伟达增加供货。",
-      "body": [
-        "英伟达临时CEO兼首席财务官科莱特·克雷斯当地时间11月17日在第三财季财报电话会上表示，目前市场需求非常庞大，大型企业正持续开发各类智能体解决方案和新模型，客户近期仍在不断要求英伟达增加供货。她预计，相关需求不仅将在2027财年持续，还会延续至2028财年。克雷斯还表示，英伟达将2028财年营收增长预期从此前的约70%上调至约75%，主要考虑了持续增长的客户需求以及供应能力的提升。她称，公司目前仍面临需求超过供应的情况。（界面）"
-      ]
-    },
-    {
-      "id": "auto-8bd4679b6f",
-      "title": "爱尔兰叫停X：禁止用AI智能体抓取第三方数据训练Grok",
-      "category": "model",
-      "date": "2026-11-18",
-      "time": "08:42",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4074539437888390?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "智能体",
-        "政策"
-      ],
-      "summary": "爱尔兰数据保护委员会（DPC）证实，已勒令X停止将AI智能体采集的数据用于AI模型训练。这家马斯克旗下社交巨头已经暂停使用其Grok Bot AI智能体采集的第三方数据来训练AI系统。",
-      "body": [
-        "爱尔兰数据保护委员会（DPC）证实，已勒令X停止将AI智能体采集的数据用于AI模型训练。这家马斯克旗下社交巨头已经暂停使用其Grok Bot AI智能体采集的第三方数据来训练AI系统。该智能体自10月开始抓取这类数据。爱尔兰数据保护委员会专员戴尔·桑德兰在采访中表示，监管机构近几周对该类数据处理行为提出了“重大关切”。“我们要求他们暂停这项数据处理，他们已于周一向我们确认执行。”（新浪财经）"
-      ]
-    },
-    {
-      "id": "auto-94662fdbb7",
-      "title": "Nvidia promises that revenue will keep soaring — for now",
-      "category": "industry",
-      "date": "2026-11-18",
-      "time": "08:16",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/17/nvidia-promises-that-revenue-will-keep-soaring-for-now/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Despite the turmoil Nvidia is in after the departure of its disgraced founder and CEO Jensen Huang…",
-      "body": [
-        "Despite the turmoil Nvidia is in after the departure of its disgraced founder and CEO Jensen Huang, the company projected that its streak of record-breaking revenue isn't about to stop."
-      ]
-    },
-    {
-      "id": "auto-8308cdad30",
-      "title": "Not even Sam Altman is safe from AI deepfakes on Instagram",
-      "category": "model",
-      "date": "2026-11-18",
-      "time": "07:52",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/news/1035957/meta-alexandr-wang-sam-altman-instagram-ai-deepfake",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "Instagram is filled with people posting deepfaked content - including, as of late, from one of Meta…",
-      "body": [
-        "Instagram is filled with people posting deepfaked content - including, as of late, from one of Meta's most prominent executives.",
-        "Earlier in November, Alexandr Wang, Meta's chief AI officer, shared a short clip to promote Muse, the company's consumer AI agent.",
-        "In the AI-generated clip, Wang, Meta CEO Mark Zuckerberg, OpenAI CEO Sam Altman, and […]"
-      ]
-    },
-    {
-      "id": "auto-a1841ed793",
-      "title": "Nvidia is abandoning China after Jensen Huang’s ouster",
-      "category": "policy",
-      "date": "2026-11-18",
-      "time": "07:37",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Nvidia's interim CEO says the company is done selling chips to China. How much will that cost?",
-      "body": [
-        "Nvidia's interim CEO says the company is done selling chips to China."
-      ]
-    },
-    {
-      "id": "auto-93cb42107a",
-      "title": "Nvidia says its open source AI strategy remains intact after Jensen Huang’s exit",
-      "category": "industry",
-      "date": "2026-11-18",
-      "time": "07:04",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/17/nvidia-says-its-open-source-ai-strategy-remains-intact-after-jensen-huangs-exit/",
-      "featured": false,
-      "tags": [
-        "开源"
-      ],
-      "summary": "Nvidia's interim CEO reaffirmed its open source AI strategy and plans to acquire Hugging Face, desp…",
-      "body": [
-        "Nvidia's interim CEO reaffirmed its open source AI strategy and plans to acquire Hugging Face, despite Jensen Huang's sudden departure."
-      ]
-    },
-    {
-      "id": "auto-a93c434d22",
-      "title": "Nvidia’s Q3 earnings hit the mark, without mentioning the whole Jensen Huang thing",
-      "category": "model",
-      "date": "2026-11-18",
-      "time": "06:50",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1036032/nvidia-q3-2027-jensen-huang",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Interim Nvidia CEO Colette Kress announced the company's Q3 earnings on Tuesday, without initially…",
-      "body": [
-        "Interim Nvidia CEO Colette Kress announced the company's Q3 earnings on Tuesday, without initially mentioning former CEO Jensen Huang or the details of his departure, or possible attempt at a return.",
-        "On the earnings call accompanying the release, board chair Harvey Jones kicked things off by saying the board \"does not intend to reinstate Huang […]"
-      ]
-    },
-    {
-      "id": "auto-1f49cd42d4",
-      "title": "Nvidia says it doesn’t plan to reappoint Jensen Huang as CEO",
-      "category": "model",
-      "date": "2026-11-18",
-      "time": "06:42",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/17/nvidia-says-it-doesnt-plan-to-reappoint-jensen-huang-as-ceo/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "The former CEO offered to return to his top role at the company after his resignation last week.",
-      "body": [
-        "The former CEO offered to return to his top role at the company after his resignation last week."
-      ]
-    },
-    {
-      "id": "auto-b484c41e98",
-      "title": "Amazon and Google will together own nearly 30% of Anthropic after its IPO",
-      "category": "industry",
-      "date": "2026-11-18",
-      "time": "06:29",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/17/amazon-and-google-will-together-own-nearly-30-of-anthropic-after-its-ipo/",
-      "featured": false,
-      "tags": [
-        "融资"
-      ],
-      "summary": "Amazon will own just under 15% of Anthropic after the IPO, with the option to go much higher.",
-      "body": [
-        "Amazon will own just under 15% of Anthropic after the IPO, with the option to go much higher.",
-        "Google is a close second with holdings of nearly 14%."
-      ]
-    },
-    {
-      "id": "auto-2f818812c6",
-      "title": "Edge AI Daily 早报（11月17日）",
-      "category": "model",
-      "date": "2026-11-17",
-      "time": "08:55",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8207785.html",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "智能体",
-        "算力"
-      ],
-      "summary": "英伟达领导层变动、Anthropic拟上市与财报窗口，使AI交易从增长叙事转向现金流、资本效率和治理连续性验证；美国将先进芯片出口管制延伸至远程算力与最终用户审查。",
-      "body": [
-        "英伟达领导层变动、Anthropic拟上市与财报窗口，使AI交易从增长叙事转向现金流、资本效率和治理连续性验证；美国将先进芯片出口管制延伸至远程算力与最终用户审查。OpenAI在儿童安全、媒体分发与健康研究上推进基础设施化，同时因自主智能体安全遭加州起诉。Claude Fable 5.2展现过程智能，谷歌Gemini4Carbon接入腾讯WorkBuddy，国产算力与开放模型战略迎来重估窗口。"
-      ]
-    },
-    {
-      "id": "auto-167a5ed27c",
-      "title": "Cybersecurity AI startup Corma reaches $1B valuation in about 3 months",
-      "category": "industry",
-      "date": "2026-11-17",
-      "time": "07:32",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/16/cybersecurity-ai-startup-corma-reaches-1b-valuation-in-about-3-months/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Three months since introducing its product, AI cybersecurity startup Corba has raised a $125 millio…",
-      "body": [
-        "Three months since introducing its product, AI cybersecurity startup Corba has raised a $125 million Series A at a $1 billion valuation led by NEA."
       ]
     }
   ]
