@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>管理台 · AI 前沿日报</title>
+<meta name="description" content="AI 前沿日报管理台：数据总览、分类分布、来源统计与最新条目。" />
+<meta name="theme-color" content="#f5f0e3" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%230b1220'/%3E%3Ccircle cx='31' cy='34' r='16' fill='none' stroke='%2346e0ff' stroke-width='2.6'/%3E%3Cpath d='M24 43l7-19 7 19M26.6 37h8.8' fill='none' stroke='%23e9f2fc' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M49 8l2 4.6L55.6 15l-4.6 2L49 21.6l-2-4.6L42.4 15l4.6-2z' fill='%23a78bfa'/%3E%3C/svg%3E" />
+<link rel="stylesheet" href="assets/style.css?v=5" />
+<link rel="stylesheet" href="assets/login.css?v=1" />
+<script>
+  /* 首屏前确定主题，避免切换时闪一下白底 */
+  (function () {
+    var KEY = 'ai-daily.theme.v1';
+    var t = '';
+    try {
+      var q = new URLSearchParams(location.search).get('theme');
+      t = q || localStorage.getItem(KEY) || '';
+    } catch (e) { t = ''; }
+    if (t !== 'tech' && t !== 'paper') t = 'paper';
+    document.documentElement.setAttribute('data-theme', t);
+    try { localStorage.setItem(KEY, t); } catch (e) {}
+  })();
+</script>
+<script src="assets/auth.js?v=1"></script>
+<script>
+  /* 未登录直接去登录页；已登录但不是管理员则留在本页渲染无权限提示 */
+  (function () {
+    var s = window.AIDailyAuth.getSession();
+    if (!s) location.replace('login.html?next=' + encodeURIComponent('admin.html'));
+  })();
+</script>
+</head>
+<body class="adm-page">
+
+<div class="doodles" aria-hidden="true">
+  <svg class="doodle doodle-sun" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+    <circle cx="58" cy="58" r="22" />
+    <path d="M58 18v-9M58 107v9M18 58h-9M107 58h9M30 30l-6-6M86 86l6 6M86 30l6-6M30 86l-6 6" />
+  </svg>
+  <svg class="doodle doodle-star" viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+    <path d="M30 6c1 12 4 18 10 22-8 2-12 6-14 16-2-10-6-14-14-16 8-4 12-10 13-22z" />
+  </svg>
+  <svg class="doodle doodle-arrow" viewBox="0 0 140 90" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+    <path d="M6 74c22-46 58-62 112-58" />
+    <path d="M104 6l16 10-12 13" />
+  </svg>
+</div>
+
+<header class="adm-top">
+  <a class="brand" href="index.html" aria-label="AI 前沿日报 · 回到阅读首页">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="31" cy="33" r="23" />
+        <path d="M23 43l8-21 8 21M26 36h11" />
+        <path d="M50 9l2.5 6L59 17l-6.5 2L50 25l-2.5-6L41 17l6.5-2z" stroke-width="2" />
+      </svg>
+    </span>
+    <span class="brand-text">
+      <h1>AI 前沿日报<span class="brand-dot">.</span></h1>
+      <p>管理台</p>
+    </span>
+  </a>
+
+  <div class="adm-top-side">
+    <div class="theme-switch" role="group" aria-label="切换视觉风格">
+      <button class="theme-opt is-on" type="button" data-theme="paper" aria-pressed="true" title="手绘纸感：暖色纸纹与墨线">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3.5 20.5 11 12 19.5H4.5V12z"/><path d="M11 5.5 18.5 13"/></svg>
+        纸感
+      </button>
+      <button class="theme-opt" type="button" data-theme="tech" aria-pressed="false" title="科技深色：冷色渐变与玻璃质感">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2z"/></svg>
+        科技
+      </button>
+    </div>
+    <div class="user-chip" data-auth-chip></div>
+  </div>
+</header>
+
+<main class="adm-wrap">
+
+  <!-- 无权限：只有阅读者会看到 -->
+  <section class="panel denied" id="deniedPanel" hidden>
+    <h2>这里只对管理员开放</h2>
+    <p>你当前登录的是「阅读者」身份。要查看管理台，请退出后用管理员账号重新登录。</p>
+    <p style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:0">
+      <a class="btn btn-ink" href="index.html">回到今日阅读</a>
+      <button class="btn" type="button" id="deniedOut">退出并切换账号</button>
+    </p>
+  </section>
+
+  <!-- 管理台 -->
+  <div id="dash">
+    <div class="adm-hero">
+      <div>
+        <h2>数据总览</h2>
+        <p id="admSub">数据每天 08:30 自动更新，这里只读当前内容，不改动线上文件。</p>
+      </div>
+      <div class="adm-hero-actions">
+        <a class="btn" href="index.html">去阅读首页</a>
+        <button class="btn" type="button" id="exportBtn">导出 news.json</button>
+      </div>
+    </div>
+
+    <div class="adm-stats">
+      <div class="stat">
+        <div class="stat-label">全部资讯</div>
+        <div class="stat-num" id="stTotal">—</div>
+        <div class="stat-sub" id="stRange">—</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">最新一批</div>
+        <div class="stat-num" id="stLatest">—</div>
+        <div class="stat-sub" id="stLatestSub">—</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">消息来源</div>
+        <div class="stat-num" id="stSrc">—</div>
+        <div class="stat-sub">已收录媒体数</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">最近更新</div>
+        <div class="stat-num" id="stUpd">—</div>
+        <div class="stat-sub" id="stUpdSub">—</div>
+      </div>
+    </div>
+
+    <div class="adm-grid">
+      <section class="panel adm-panel">
+        <div class="panel-head">
+          <h2>分类分布</h2>
+          <span class="panel-tag" id="catTotalTag">共 — 条</span>
+        </div>
+        <div id="catBars"></div>
+        <p class="cat-foot" id="catFoot"></p>
+      </section>
+
+      <section class="panel adm-panel">
+        <div class="panel-head">
+          <h2>来源 TOP 6</h2>
+          <span class="panel-tag">按收录量</span>
+        </div>
+        <div id="srcBars"></div>
+      </section>
+
+      <section class="panel adm-panel adm-panel-wide">
+        <div class="panel-head">
+          <h2>最新条目</h2>
+          <span class="panel-tag">点标题去阅读</span>
+        </div>
+        <ul class="adm-recent" id="recentList"></ul>
+        <p class="adm-empty" id="recentEmpty" hidden>数据文件里还没有条目。</p>
+      </section>
+    </div>
+  </div>
+</main>
+
+<p class="auth-foot">AI 前沿日报 · 管理台 · 演示身份层，非真实鉴权</p>
+
+<script src="data/news.js"></script>
+<script>
+(function () {
+  'use strict';
+  var A = window.AIDailyAuth;
+  var $ = function (id) { return document.getElementById(id); };
+
+  A.initThemeSwitch();
+  A.mountChip();
+
+  var s = A.getSession();
+  if (!s || s.role !== 'admin') {
+    $('dash').hidden = true;
+    $('deniedPanel').hidden = false;
+    $('deniedOut').addEventListener('click', function () { A.logout(); });
+    return;
+  }
+
+  var D = window.AI_DAILY_DATA || { articles: [] };
+  var list = Array.isArray(D.articles) ? D.articles : [];
+  var CATS = [
+    { key: 'model',    label: '模型发布' },
+    { key: 'policy',   label: '政策监管' },
+    { key: 'industry', label: '行业动态' }
+  ];
+
+  /* ---- 统计 ---- */
+  var counts = { model: 0, policy: 0, industry: 0 };
+  var srcCount = {};
+  var dates = [];
+  list.forEach(function (a) {
+    if (counts[a.category] != null) counts[a.category]++;
+    var src = a.source || '未知来源';
+    srcCount[src] = (srcCount[src] || 0) + 1;
+    if (a.date) dates.push(a.date);
+  });
+  dates.sort();
+  var latestDate = dates[dates.length - 1] || '';
+  var earliestDate = dates[0] || '';
+  var latestCount = list.filter(function (a) { return a.date === latestDate; }).length;
+
+  $('stTotal').textContent = list.length;
+  $('stRange').textContent = earliestDate && latestDate ? earliestDate.slice(5) + ' → ' + latestDate.slice(5) : '—';
+  $('stLatest').textContent = latestCount;
+  $('stLatestSub').textContent = latestDate ? latestDate + ' 当日' : '—';
+  $('stSrc').textContent = Object.keys(srcCount).length;
+
+  /* updatedAt 形如 2026-12-14T22:42:46+08:00 */
+  var upd = String(D.updatedAt || '');
+  var m = /^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/.exec(upd);
+  $('stUpd').textContent = m ? m[2] + '-' + m[3] + ' ' + m[4] + ':' + m[5] : '—';
+  $('stUpdSub').textContent = m ? m[1] + '-' + m[2] + '-' + m[3] + ' 更新' : '暂无时间';
+  $('catTotalTag').textContent = '共 ' + list.length + ' 条';
+  if (list.length) {
+    $('catFoot').textContent = CATS.map(function (c) {
+      return c.label + ' ' + Math.round(counts[c.key] / list.length * 100) + '%';
+    }).join(' · ');
+  }
+
+  function esc(x) { return A.esc(x); }
+
+  function rowsHtml(rows, cls, dot) {
+    var max = 1;
+    rows.forEach(function (r) { if (r.n > max) max = r.n; });
+    return rows.map(function (r) {
+      var pct = Math.round((r.n / max) * 100);
+      return '<div class="cat-row ' + cls + '">' +
+        '<span class="cat-name">' + (dot ? '<i class="swatch sw-' + r.key + '"></i>' : '') + esc(r.label) + '</span>' +
+        '<span class="cat-bar"><i style="width:' + pct + '%"></i></span>' +
+        '<span class="cat-num">' + r.n + '</span>' +
+        '</div>';
+    }).join('');
+  }
+
+  /* ---- 分类分布 ---- */
+  $('catBars').innerHTML = rowsHtml(CATS.map(function (c) {
+    return { key: c.key, label: c.label, n: counts[c.key] };
+  }), '', true);
+
+  /* ---- 来源 TOP 6 ---- */
+  var srcRows = Object.keys(srcCount).map(function (k) {
+    return { key: 'src', label: k, n: srcCount[k] };
+  }).sort(function (a, b) { return b.n - a.n; }).slice(0, 6);
+  $('srcBars').innerHTML = srcRows.length
+    ? rowsHtml(srcRows, 'is-source', false)
+    : '<p class="adm-empty">没有来源数据。</p>';
+
+  /* ---- 最新 10 条 ---- */
+  if (!list.length) {
+    $('recentEmpty').hidden = false;
+  } else {
+    $('recentList').innerHTML = list.slice(0, 10).map(function (a) {
+      var cat = counts[a.category] != null ? a.category : 'model';
+      var md = String(a.date || '').slice(5);
+      return '<li>' +
+        '<i class="swatch sw-' + cat + '" aria-hidden="true"></i>' +
+        '<a href="index.html#/a/' + encodeURIComponent(a.id) + '" title="' + esc(a.title) + '">' + esc(a.title) + '</a>' +
+        '<span class="r-meta">' + esc(md + ' ' + (a.time || '')) + ' · ' + esc(a.source || '') + '</span>' +
+        '</li>';
+    }).join('');
+  }
+
+  /* ---- 导出当前数据 ---- */
+  $('exportBtn').addEventListener('click', function () {
+    var blob = new Blob([JSON.stringify(D, null, 2)], { type: 'application/json' });
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url;
+    a.download = 'ai-daily-' + (D.edition || 'export') + '.json';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
+  });
+})();
+</script>
+</body>
+</html>

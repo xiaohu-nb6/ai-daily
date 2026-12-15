@@ -1667,3 +1667,51 @@ html[data-theme="tech"] :focus-visible {
 @media (max-width: 720px) {
   html[data-theme="tech"] .theme-opt { padding: 6px 8px; }
 }
+
+/* =========================================================
+   顶栏身份条（登录后由 assets/auth.js 渲染；登录页与管理台共用）
+   ========================================================= */
+.issue-actions { flex-wrap: wrap; }
+
+.user-chip { display: inline-flex; align-items: center; gap: 6px; }
+.user-chip:empty { display: none; }
+.chip-who {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 5px 10px;
+  font-size: var(--fs-meta);
+  color: var(--ink-2);
+  background: var(--card);
+  border: 1.4px solid var(--ink-3);
+  border-radius: 999px;
+  box-shadow: 2px 2px 0 var(--shadow);
+  white-space: nowrap;
+}
+.chip-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--c-model); }
+.chip-admin .chip-dot { background: var(--c-policy); }
+.chip-link,
+.chip-out {
+  padding: 2px 1px;
+  font-family: var(--font-body);
+  font-size: var(--fs-meta);
+  line-height: 1.5;
+  color: var(--ink-2);
+  background: transparent;
+  border: 0;
+  border-bottom: 1px dashed var(--ink-3);
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.chip-link:hover,
+.chip-out:hover { color: var(--ink); border-bottom-color: var(--ink); }
+.chip-link { color: var(--c-model); border-bottom-color: currentColor; }
+
+html[data-theme="tech"] .chip-who {
+  background: rgba(15, 24, 38, 0.8);
+  border-color: rgba(122, 178, 232, 0.3);
+  box-shadow: none;
+  color: #b9cde4;
+}
+html[data-theme="tech"] .chip-link { color: var(--tech-cyan); }
+html[data-theme="tech"] .chip-out { color: var(--ink-3); border-bottom-color: rgba(122, 178, 232, 0.32); }
+html[data-theme="tech"] .chip-out:hover { color: var(--ink); border-bottom-color: var(--ink); }

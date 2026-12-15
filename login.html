@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>登录 · AI 前沿日报</title>
+<meta name="description" content="AI 前沿日报登录入口：管理员进管理台，阅读者进今日阅读。" />
+<meta name="theme-color" content="#f5f0e3" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%230b1220'/%3E%3Ccircle cx='31' cy='34' r='16' fill='none' stroke='%2346e0ff' stroke-width='2.6'/%3E%3Cpath d='M24 43l7-19 7 19M26.6 37h8.8' fill='none' stroke='%23e9f2fc' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M49 8l2 4.6L55.6 15l-4.6 2L49 21.6l-2-4.6L42.4 15l4.6-2z' fill='%23a78bfa'/%3E%3C/svg%3E" />
+<link rel="stylesheet" href="assets/style.css?v=5" />
+<link rel="stylesheet" href="assets/login.css?v=1" />
+<script>
+  /* 首屏前确定主题，避免切换时闪一下白底 */
+  (function () {
+    var KEY = 'ai-daily.theme.v1';
+    var t = '';
+    try {
+      var q = new URLSearchParams(location.search).get('theme');
+      t = q || localStorage.getItem(KEY) || '';
+    } catch (e) { t = ''; }
+    if (t !== 'tech' && t !== 'paper') t = 'paper';
+    document.documentElement.setAttribute('data-theme', t);
+    try { localStorage.setItem(KEY, t); } catch (e) {}
+  })();
+</script>
+</head>
+<body class="auth-page">
+
+<!-- ===== 手绘背景装饰（与首页同一套） ===== -->
+<div class="doodles" aria-hidden="true">
+  <svg class="doodle doodle-sun" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+    <circle cx="58" cy="58" r="22" />
+    <path d="M58 18v-9M58 107v9M18 58h-9M107 58h9M30 30l-6-6M86 86l6 6M86 30l6-6M30 86l-6 6" />
+    <path d="M48 56c2-4 6-6 10-5" stroke-width="2" />
+  </svg>
+  <svg class="doodle doodle-star" viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+    <path d="M30 6c1 12 4 18 10 22-8 2-12 6-14 16-2-10-6-14-14-16 8-4 12-10 13-22z" />
+  </svg>
+  <svg class="doodle doodle-arrow" viewBox="0 0 140 90" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+    <path d="M6 74c22-46 58-62 112-58" />
+    <path d="M104 6l16 10-12 13" />
+  </svg>
+  <svg class="doodle doodle-spiral" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+    <path d="M50 50c0-8 7-13 14-11s10 12 4 19-20 9-29 1S29 38 38 29s26-11 36 0 10 30-3 41" />
+  </svg>
+</div>
+
+<div class="auth-topbar">
+  <div class="theme-switch" role="group" aria-label="切换视觉风格">
+    <button class="theme-opt is-on" type="button" data-theme="paper" aria-pressed="true" title="手绘纸感：暖色纸纹与墨线">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3.5 20.5 11 12 19.5H4.5V12z"/><path d="M11 5.5 18.5 13"/></svg>
+      纸感
+    </button>
+    <button class="theme-opt" type="button" data-theme="tech" aria-pressed="false" title="科技深色：冷色渐变与玻璃质感">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2z"/></svg>
+      科技
+    </button>
+  </div>
+</div>
+
+<main class="auth-shell">
+
+  <!-- ============ 左：封面 + 通行证 ============ -->
+  <section class="auth-cover" aria-label="关于这份日报">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="31" cy="33" r="23" />
+          <path d="M23 43l8-21 8 21M26 36h11" />
+          <path d="M50 9l2.5 6L59 17l-6.5 2L50 25l-2.5-6L41 17l6.5-2z" stroke-width="2" />
+        </svg>
+      </div>
+      <div class="brand-text">
+        <h1>AI 前沿日报<span class="brand-dot">.</span></h1>
+        <p>每天十分钟，把模型、政策、行业的三条线读明白。</p>
+      </div>
+    </div>
+
+    <h2 class="cover-title">今天的 AI，<br /><span class="hl">三条线</span>读完。</h2>
+    <p class="cover-sub">模型发布、政策监管、行业动态，每天早上 08:30 自动更新；右侧 100 字速览，省掉在信息流里翻找的十分钟。</p>
+    <ul class="cover-points" aria-label="内容栏目">
+      <li>模型发布</li>
+      <li>政策监管</li>
+      <li>行业动态</li>
+      <li>100 字速览</li>
+    </ul>
+
+    <div class="pass is-reader" id="passCard" aria-hidden="true">
+      <div class="pass-head">
+        <span class="pass-kind" id="passKind">读者证</span>
+        <span class="pass-no" id="passNo">NO. 2026-12-15</span>
+      </div>
+      <div class="pass-body">
+        <div class="pass-photo">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V6.5A2.5 2.5 0 016.5 4H20v15.5H6.5A2.5 2.5 0 004 17z"/><path d="M8 8.5h8M8 12h6"/></svg>
+        </div>
+        <div class="pass-info">
+          <div class="pass-row"><span>持证人</span><b id="passHolder">读者</b></div>
+          <div class="pass-row"><span>权限</span><b id="passRight">阅读今日全部资讯</b></div>
+          <div class="pass-row"><span>签发</span><b>每日 08:30 自动更新</b></div>
+        </div>
+      </div>
+      <div class="pass-foot">
+        <span class="pass-barcode"></span>
+        <span class="pass-stamp">每日<br />签发</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 右：登录卡片 ============ -->
+  <section class="auth-card" id="authCard" aria-labelledby="authTitle">
+    <div class="auth-tape" aria-hidden="true"></div>
+
+    <p class="auth-eyebrow">登录 · 签到</p>
+    <h2 class="auth-title" id="authTitle">选一个身份进入日报</h2>
+    <p class="auth-desc">管理员进管理台看数据总览，阅读者直接读今天的资讯。</p>
+
+    <div class="auth-resume" id="authResume">
+      <span>你已以 <b id="resumeWho">读者</b> 身份登录</span>
+      <button class="rs-btn" type="button" id="resumeGo">继续进入</button>
+      <button class="rs-btn" type="button" id="resumeOut">退出登录</button>
+    </div>
+
+    <div class="role-pick" role="group" aria-label="选择登录身份">
+      <button class="role-card" type="button" data-role="admin" aria-pressed="false">
+        <span class="role-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5.2c0 4.4-2.9 7.4-7 8.8-4.1-1.4-7-4.4-7-8.8V6z"/><path d="M9 12l2.2 2.2L15.2 10.4"/></svg>
+        </span>
+        <span class="role-text"><b>管理员</b><i>管理台 · 总览</i></span>
+      </button>
+      <button class="role-card is-on" type="button" data-role="reader" aria-pressed="true">
+        <span class="role-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V6.5A2.5 2.5 0 016.5 4H20v15.5H6.5A2.5 2.5 0 004 17z"/><path d="M8 8.5h8M8 12h6"/></svg>
+        </span>
+        <span class="role-text"><b>阅读者</b><i>今日阅读 · 速览</i></span>
+      </button>
+    </div>
+
+    <form class="auth-form" id="loginForm" novalidate>
+      <label class="field">
+        <span class="field-label">账号</span>
+        <span class="field-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20c1.6-3.4 4.3-5 7.5-5s5.9 1.6 7.5 5"/></svg>
+          <input id="loginUser" name="username" type="text" autocomplete="username" placeholder="输入账号" spellcheck="false" autocapitalize="off" />
+        </span>
+      </label>
+
+      <label class="field">
+        <span class="field-label">密码</span>
+        <span class="field-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="9.5" rx="2"/><path d="M8 10.5V8a4 4 0 018 0v2.5"/></svg>
+          <input id="loginPass" name="password" type="password" autocomplete="current-password" placeholder="输入密码" />
+          <button class="pw-toggle" id="pwToggle" type="button" aria-label="显示密码" aria-pressed="false">
+            <svg class="eye-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 12S6 5.8 12 5.8 21.5 12 21.5 12 18 18.2 12 18.2 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/></svg>
+            <svg class="eye-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l16 16"/><path d="M9.6 5.9A9.9 9.9 0 0112 5.8c6 0 9.5 6.2 9.5 6.2a17 17 0 01-3.2 3.9"/><path d="M6.3 7.6A16.6 16.6 0 002.5 12S6 18.2 12 18.2c1 0 1.9-.2 2.7-.4"/></svg>
+          </button>
+        </span>
+      </label>
+
+      <div class="form-row">
+        <label class="check">
+          <input type="checkbox" id="rememberMe" checked />
+          <span>记住我（30 天）</span>
+        </label>
+        <button class="demo-fill" id="demoFill" type="button" title="把当前身份的演示账号填进表单">填入演示账号</button>
+      </div>
+
+      <p class="auth-error" id="authError" role="alert" hidden></p>
+
+      <button class="btn btn-ink auth-submit" id="loginSubmit" type="submit">
+        <span id="submitLabel">以阅读者身份进入</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15"/><path d="M13 6l6 6-6 6"/></svg>
+      </button>
+    </form>
+
+    <div class="auth-note">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="9.5" rx="2"/><path d="M8 10.5V8a4 4 0 018 0v2.5"/></svg>
+      <span>演示登录：账号密码写在前端脚本里，只用于区分两种身份，<b>不构成真实访问控制</b>。</span>
+    </div>
+    <p class="auth-demo">演示账号：<code id="demoCred">reader / reader123</code></p>
+  </section>
+</main>
+
+<p class="auth-foot">AI 前沿日报 · 登录 · 凭据只在本机校验，不上传</p>
+
+<script src="assets/auth.js?v=1"></script>
+<script>
+(function () {
+  'use strict';
+  var A = window.AIDailyAuth;
+  var $ = function (id) { return document.getElementById(id); };
+
+  var ROLE_UI = {
+    admin:  { pass: '编辑部通行证', holder: '值班主任', right: '管理台 · 数据总览',   action: '以管理员身份进入管理台', demo: 'admin / admin123',   creds: ['admin', 'admin123'] },
+    reader: { pass: '读者证',       holder: '读者',     right: '阅读今日全部资讯', action: '以阅读者身份进入',       demo: 'reader / reader123', creds: ['reader', 'reader123'] }
+  };
+
+  var role = 'reader';
+  var card = $('authCard');
+  var errBox = $('authError');
+  var form = $('loginForm');
+  var userEl = $('loginUser');
+  var passEl = $('loginPass');
+  var submitBtn = $('loginSubmit');
+  var submitLabel = $('submitLabel');
+
+  A.initThemeSwitch();
+
+  function setError(msg) {
+    if (!msg) { errBox.hidden = true; errBox.textContent = ''; return; }
+    errBox.textContent = msg;
+    errBox.hidden = false;
+  }
+
+  function shake() {
+    card.classList.remove('is-shake');
+    void card.offsetWidth; /* 强制重排，连续输错也能重新抖 */
+    card.classList.add('is-shake');
+  }
+
+  function setRole(next) {
+    role = ROLE_UI[next] ? next : 'reader';
+    var ui = ROLE_UI[role];
+    document.querySelectorAll('.role-card').forEach(function (b) {
+      var on = b.dataset.role === role;
+      b.classList.toggle('is-on', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    $('passCard').className = 'pass is-' + role;
+    $('passKind').textContent = ui.pass;
+    $('passHolder').textContent = ui.holder;
+    $('passRight').textContent = ui.right;
+    submitLabel.textContent = ui.action;
+    $('demoCred').textContent = ui.demo;
+    setError('');
+  }
+
+  document.querySelectorAll('.role-card').forEach(function (b) {
+    b.addEventListener('click', function () { setRole(b.dataset.role); });
+  });
+
+  $('pwToggle').addEventListener('click', function () {
+    var show = this.getAttribute('aria-pressed') !== 'true';
+    this.setAttribute('aria-pressed', show ? 'true' : 'false');
+    this.setAttribute('aria-label', show ? '隐藏密码' : '显示密码');
+    passEl.type = show ? 'text' : 'password';
+    passEl.focus();
+  });
+
+  $('demoFill').addEventListener('click', function () {
+    var c = ROLE_UI[role].creds;
+    userEl.value = c[0];
+    passEl.value = c[1];
+    setError('');
+    submitBtn.focus();
+  });
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var res = A.login(userEl.value, passEl.value, role, $('rememberMe').checked);
+    if (!res.ok) {
+      setError(res.error);
+      shake();
+      if (!userEl.value.trim()) userEl.focus();
+      else { passEl.focus(); passEl.select(); }
+      return;
+    }
+    setError('');
+    submitBtn.disabled = true;
+    submitLabel.textContent = '正在进入…';
+
+    var next = '';
+    try { next = A.safeNext(new URLSearchParams(location.search).get('next')); } catch (err) {}
+    var target = next || A.ROLES[role].home;
+    setTimeout(function () { location.replace(target); }, 260);
+  });
+
+  /* 已登录：给出继续进入 / 换账号的入口 */
+  var s = A.getSession();
+  if (s) {
+    $('authResume').classList.add('is-on');
+    $('resumeWho').textContent = s.label + ' · ' + s.name;
+    $('resumeGo').addEventListener('click', function () { location.replace(A.ROLES[s.role].home); });
+    $('resumeOut').addEventListener('click', function () { A.logout(); });
+  }
+
+  /* 通行证编号用当天日期，纯装饰 */
+  var d = new Date();
+  var pad = function (n) { return n < 10 ? '0' + n : '' + n; };
+  $('passNo').textContent = 'NO. ' + d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+
+  setRole('reader');
+  if (!s) userEl.focus();
+})();
+</script>
+</body>
+</html>
