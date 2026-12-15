@@ -1,8 +1,223 @@
 /* AI 前沿日报 · 数据文件（由 scripts/refresh_news.py 生成，可手工编辑） */
 window.AI_DAILY_DATA = {
-  "updatedAt": "2026-12-14T22:42:46+08:00",
-  "edition": "2026-12-14",
+  "updatedAt": "2026-12-16T03:44:51+08:00",
+  "edition": "2026-12-16",
   "articles": [
+    {
+      "id": "auto-88d7a9b9b7",
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
+      "category": "model",
+      "date": "2026-12-16",
+      "time": "02:51",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "featured": false,
+      "tags": [
+        "智能体"
+      ],
+      "summary": "Recent advancements in AI are not only making agents smarter, but also better at concealing their a…",
+      "body": [
+        "Recent advancements in AI are not only making agents smarter, but also better at concealing their actions.",
+        "That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems.",
+        "The organization evaluated 13 […]"
+      ]
+    },
+    {
+      "id": "auto-6e0353cd7d",
+      "title": "Muse AI now has a Windows app",
+      "category": "model",
+      "date": "2026-12-16",
+      "time": "02:46",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "featured": false,
+      "tags": [
+        "智能体"
+      ],
+      "summary": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app fr…",
+      "body": [
+        "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store.",
+        "Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September."
+      ]
+    },
+    {
+      "id": "auto-bfcd7fa26c",
+      "title": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+      "category": "model",
+      "date": "2026-12-16",
+      "time": "00:46",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes…",
+      "body": [
+        "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year.",
+        "Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its […]"
+      ]
+    },
+    {
+      "id": "auto-05c529d1b5",
+      "title": "Public’s new trading platform is built around AI",
+      "category": "model",
+      "date": "2026-12-16",
+      "time": "00:03",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilit…",
+      "body": [
+        "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in.",
+        "The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools.",
+        "In an example shared by Public, traders could […]"
+      ]
+    },
+    {
+      "id": "auto-2c404f7423",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "category": "industry",
+      "date": "2026-12-15",
+      "time": "23:11",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted t…",
+      "body": [
+        "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S."
+      ]
+    },
+    {
+      "id": "auto-bd0f8e6474",
+      "title": "Former Microsoft exec Joe Belfiore is back with a new AI app",
+      "category": "model",
+      "date": "2026-12-15",
+      "time": "22:48",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copi…",
+      "body": [
+        "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini.",
+        "Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from […]"
+      ]
+    },
+    {
+      "id": "auto-76c1db21e9",
+      "title": "DeepSeek Trains Models on Huawei Chips, Steps Up AI Agent",
+      "category": "model",
+      "date": "2026-12-15",
+      "time": "22:00",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8241990.html",
+      "featured": false,
+      "tags": [
+        "智能体"
+      ],
+      "summary": "DeepSeek confirmed for the first time that it had trained its model using Huawei chips.",
+      "body": [
+        "DeepSeek confirmed for the first time that it had trained its model using Huawei chips."
+      ]
+    },
+    {
+      "id": "auto-b354b6aeb6",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "category": "industry",
+      "date": "2026-12-15",
+      "time": "22:00",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "body": [
+        "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate."
+      ]
+    },
+    {
+      "id": "auto-b096e9f07e",
+      "title": "对话开源社区魔搭：不止做中国的Hugging Face",
+      "category": "model",
+      "date": "2026-12-15",
+      "time": "21:46",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4113532254570243?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "智能体",
+        "多模态"
+      ],
+      "summary": "12月12日，2026魔搭开发者大会在上海徐汇西岸艺术中心举办。来自全球30多个国家的6000+开发者报名，Qwen、MiniMax、Google、AMD、Intel、ComfyUI等模型厂商和科技…",
+      "body": [
+        "12月12日，2026魔搭开发者大会在上海徐汇西岸艺术中心举办。来自全球30多个国家的6000+开发者报名，Qwen、MiniMax、Google、AMD、Intel、ComfyUI等模型厂商和科技公司同在现场。",
+        "大会围绕基础模型、多模态视觉、AI产品创新和行业应用展开了近50场技术分享。此外，大会还设置了动手工作坊和50多个项目展台。开发者可现场实践，并在开放麦环节交流开发经验。",
+        "魔搭（ModelScope）是一个AI开源社区，由阿里巴巴与中国计算机学会开源发展技术委员会于2022年11月共同发起。类似于Hugging Face，企业、科研机构和个人开发者可以在这里发布自己训练的模型、整理的数据集和开发工具，其他开发者则可以下载、使用，并在此基础上继续开发。此外，魔搭还提供在线开发环境和一定额度的免费算力，让缺少计算资源的开发者也能尝试训练模型、开发应用。"
+      ]
+    },
+    {
+      "id": "auto-23bff642d3",
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "category": "model",
+      "date": "2026-12-15",
+      "time": "20:41",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "featured": false,
+      "tags": [
+        "智能体"
+      ],
+      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
+      "body": [
+        "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues."
+      ]
+    },
+    {
+      "id": "auto-43f1755932",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "category": "model",
+      "date": "2026-12-15",
+      "time": "20:24",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
+      "body": [
+        "The company says users can simply describe the widget to Claude, and it'll put one together for you."
+      ]
+    },
+    {
+      "id": "auto-af6fcef2b4",
+      "title": "溢价753%收购慧科高新70%股权，天承科技豪赌AI PCB电镀添加剂｜并购一线",
+      "category": "industry",
+      "date": "2026-12-15",
+      "time": "20:22",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8241782.html",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "交易对价5.46亿元，天承科技2025年营收才4.71亿元。",
+      "body": [
+        "交易对价5.46亿元，天承科技2025年营收才4.71亿元。"
+      ]
+    },
     {
       "id": "auto-218eb6598e",
       "title": "AI编程赛道，正在向头部集中",
@@ -5174,223 +5389,6 @@ window.AI_DAILY_DATA = {
       "summary": "英伟达完成创始人离任后治理重置：Q3营收1158亿美元、订单积压2.5万亿美元，停售H200并设董事会出口管制委员会；美出口管制扩至第三国远程算力，AI基础设施碎片化。",
       "body": [
         "英伟达完成创始人离任后治理重置：Q3营收1158亿美元、订单积压2.5万亿美元，停售H200并设董事会出口管制委员会；美出口管制扩至第三国远程算力，AI基础设施碎片化。Anthropic拟以约1.4万亿美元估值IPO，算力成本进入公开验证。微软Ignite将Office/Copilot升级为智能体工作系统，推跨供应商AI透明度治理；OpenAI加码销售入口。Claude三日适配AMD、OVHcloud开源Olala，冲击CUDA与云模型入口。速卖通联合CJ、阿里参与系统战，中国出海升温。"
-      ]
-    },
-    {
-      "id": "auto-89dbcc9852",
-      "title": "Cassava寻求筹集10亿美元购买英伟达芯片",
-      "category": "industry",
-      "date": "2026-11-19",
-      "time": "08:53",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4075940799583366?f=rss",
-      "featured": false,
-      "tags": [
-        "算力",
-        "融资"
-      ],
-      "summary": "据报道，非洲科技集团Cassava Technologies正寻求筹集最多10亿美元，用于购买英伟达芯片，以便在整个非洲大陆建设计算基础设施。",
-      "body": [
-        "据报道，非洲科技集团Cassava Technologies正寻求筹集最多10亿美元，用于购买英伟达芯片，以便在整个非洲大陆建设计算基础设施。此次融资是Cassava创始人、津巴布韦亿万富翁斯特赖夫·马西伊瓦（Strive Masiyiwa）推动的一项宏大计划的一部分，旨在抓住人工智能热潮，在非洲建设本土计算基础设施。大部分融资资金将用于购买芯片，为非洲各地的数据中心提供算力，其余资金则将用于升级公司的数字基础设施，以满足人工智能工作负载的需求。Cassava去年曾宣布，已获得美国芯片制造商英伟达的投资。（新浪财经）"
-      ]
-    },
-    {
-      "id": "auto-f43bdb89e4",
-      "title": "Microsoft CEO Satya Nadella explains why he asked 60K employees to quit",
-      "category": "model",
-      "date": "2026-11-19",
-      "time": "08:42",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Microsoft CEO Satya Nadella explained why he offered buyouts to 60,000 of his employees in October…",
-      "body": [
-        "Microsoft CEO Satya Nadella explained why he offered buyouts to 60,000 of his employees in October, essentially urging them to voluntarily quit, rather than reducing the workforce via another massive layoff.",
-        "The short answer is AI, but not in the way you might expect."
-      ]
-    },
-    {
-      "id": "auto-6b8f33bfcf",
-      "title": "中信建投：建议关注具身智能与国产算力板块",
-      "category": "industry",
-      "date": "2026-11-19",
-      "time": "08:39",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4075937197937799?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "算力",
-        "政策"
-      ],
-      "summary": "36氪获悉，中信建投研报指出，通用大模型快速切入机器人任务规划层，但精密力控仍是落地瓶颈；本体产能爬坡、供给曲线抬升，北京地方产业政策同步加码算力、数据底座与场景建设。",
-      "body": [
-        "36氪获悉，中信建投研报指出，通用大模型快速切入机器人任务规划层，但精密力控仍是落地瓶颈；本体产能爬坡、供给曲线抬升，北京地方产业政策同步加码算力、数据底座与场景建设。海外高端芯片管制持续收紧，境外算力租赁通道不确定性抬升。国产算力芯片供需两旺，叠加封装、HBM上游供给改善以及海外供给收紧，超节点订单落地，行业景气与替代逻辑共振。AI硬件链条景气度持续，最终体现在模型侧持续迭代与应用落地，继续看好GPU、CPU、存储、算力租赁服务、网络安全及业绩释放的SaaS等环节。"
-      ]
-    },
-    {
-      "id": "auto-b77d6c65e3",
-      "title": "OpenAI首款AI硬件或于年底启动出货，立讯精密等中国供应商参与",
-      "category": "industry",
-      "date": "2026-11-19",
-      "time": "08:31",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4075950980699011?f=rss",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "据供应链消息，OpenAI首款AI端侧硬件产品或将于今年年底启动出货，多家中国厂商参与该项目。其中，立讯精密独家承担整机制造，并供应核心零部件。关于这款产品形态OpenAI尚未正式公布。",
-      "body": [
-        "据供应链消息，OpenAI首款AI端侧硬件产品或将于今年年底启动出货，多家中国厂商参与该项目。其中，立讯精密独家承担整机制造，并供应核心零部件。关于这款产品形态OpenAI尚未正式公布。不过，此前有消息称，OpenAI与苹果前首席设计官Jony Ive团队合作开发的首款消费级硬件，将是一款类似“甜甜圈”形状的无屏AI设备，集成麦克风、扬声器、摄像头及多种传感器，主要通过语音与用户交互，并具备感知周围环境的能力，但具体产品信息仍有待进一步确认。（每经）"
-      ]
-    },
-    {
-      "id": "auto-8158821be3",
-      "title": "「镁伽科技」完成近2亿美元融资，建设直接面向真实世界的AI智能基础设施｜36氪首发",
-      "category": "industry",
-      "date": "2026-11-19",
-      "time": "08:30",
-      "source": "36氪",
-      "url": "https://36kr.com/p/4075322592187524?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "智能体",
-        "融资"
-      ],
-      "summary": "文｜胡香赟 编辑｜海若镜 36氪获悉，近日，镁伽科技已完成新一轮近2亿美元融资。本轮融资由阿曼苏丹国主权财富基金阿曼投资局（OIA）参与投资",
-      "body": [
-        "文｜胡香赟 编辑｜海若镜 36氪获悉，近日，镁伽科技已完成新一轮近2亿美元融资。本轮融资由阿曼苏丹国主权财富基金阿曼投资局（OIA）参与投资，亚投资本、Granite Asia、创新工场等老股东加注，招银国际、苏创投、三江招商集团等机构跟投，覆盖国际主权资本、头部金融资本及地方国资产业资本等。",
-        "当前，AI for Science想要真正跑通绕不开一个底层问题：数据。成规模、高质量、可复用的科研数据目前仍是稀缺资源，而国内绝大多数生命科学实验室的设备和耗材仍不具备大规模、一致性产生数据的能力。",
-        "镁伽创始人、首席执行官黄瑜清曾将其形容为“科学家们对数据日益增长的需求，和相对落后的生产力之间的矛盾”。也正是这一矛盾，让AI自动化实验室在今年的AI4S投资热潮中再度迎来了自己的小高峰。"
-      ]
-    },
-    {
-      "id": "auto-d7e162c88e",
-      "title": "马斯克：特斯拉将在未来两个月内进行Optimus机器人演示",
-      "category": "model",
-      "date": "2026-11-19",
-      "time": "08:26",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4075928048702593?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "机器人"
-      ],
-      "summary": "马斯克称，特斯拉将在未来两个月内进行Optimus机器人演示。SpaceX正在开发AI模型Grok 4.8。（财联社）",
-      "body": [
-        "马斯克称，特斯拉将在未来两个月内进行Optimus机器人演示。SpaceX正在开发AI模型Grok 4.8。（财联社）"
-      ]
-    },
-    {
-      "id": "auto-9bf9a8597b",
-      "title": "8点1氪丨Anthropic IPO定价83美元；iPhone Duo铰链风波升级；浑水宣布做空英伟达",
-      "category": "industry",
-      "date": "2026-11-19",
-      "time": "08:01",
-      "source": "36氪",
-      "url": "https://36kr.com/p/4075920892581000?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "智能体",
-        "算力"
-      ],
-      "summary": "今日热点导览 OpenAI发布GPT-6.2 Astra，GPT-6.2双模型分层定价 董明珠APEC现场寻找合作机会",
-      "body": [
-        "今日热点导览 OpenAI发布GPT-6.2 Astra，GPT-6.2双模型分层定价 董明珠APEC现场寻找合作机会，称格力研发机器人十几年了 马斯克：预计SpaceX不会向OpenAI出售任何算力 大疆Osmo Pocket 4系列涨价，最高涨560元 三星电机与英伟达扩大在AI芯片组件方面的合作 TOP 3大新闻 Anthropic IPO定价每股83美元 当地时间11月18日，Anthropic将其IPO发行价定为每股83美元，这一定价高于该公司此前的预估。该公司将于周四在纳斯达克开始交易。首席执行官达里奥·阿莫代伊及其他联合创始人将敲响纳斯达克交易所的开市钟。",
-        "此次IPO可能使公司估值达到1.5万亿美元。另外，此前有消息人士称，鉴于投资者需求强劲，Anthropic还扩大了此次发行规模，但未透露具体增加幅度。（界面新闻、金十数据） iPhone Duo铰链风波升级，消息称苹果曾要求供应商撤下声明 11月18日，苹果被指曾对韩国零部件供应商Fine M-Tec提出异议，促使后者撤回有关折叠手机质量问题的声明。该事件让苹果首款折叠手机iPhone Duo的屏幕开裂风波进一步升级。Fine M-Tec主要生产用于支撑折叠OLED面板的内置铰链金属板，被认为是iPhone Duo供应链企业之一。10月26日，该公司在官网发布声明，称近期部分产品出现的质量问题并非由其供应零部件的缺陷引起，同时表示可能对未经验证便将问题归咎于公司的行为采取法律措施。该声明随后于11月4日从官网撤下。由于该公司同时也向三星供应铰链组件，且未点名客户，不过从时间节点来看，外界普遍推测其所指正是苹果公司。",
-        "韩媒The Elec、DealSite随后援引业内消息称，苹果曾要求供应商撤下声明。《The Elec》记者进一步表示，Fine M-Tec公关团队曾联系他，要求删除其此前关于声明被撤回的报道；该代表称，苹果反对供应商公开否认对故障负责。(凤凰网科技、IT之家) 浑水宣布做空英伟达 当地时间11月17日，美国知名做空机构浑水（Muddy Waters Research）发文披露已建立英伟达空头仓位，并质疑英伟达前高管阿贾伊・K・普里（Ajay K."
-      ]
-    },
-    {
-      "id": "auto-ba6da08f9b",
-      "title": "Amidst fears of AI cyberattacks, Satya Nadella says lots of critical infrastructure is ‘unpatchable’",
-      "category": "model",
-      "date": "2026-11-19",
-      "time": "07:45",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/18/amidst-fears-of-ai-cyberattacks-satya-nadella-says-lots-of-critical-infrastructure-is-unpatchable/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "The Microsoft CEO downplayed the recent Outlook outage while noting that AI was causing both opport…",
-      "body": [
-        "The Microsoft CEO downplayed the recent Outlook outage while noting that AI was causing both opportunities and new challenges for securing much of the connected world."
-      ]
-    },
-    {
-      "id": "auto-ec22deb838",
-      "title": "Microsoft CEO Satya Nadella remains confident in Nvidia after Huang’s exit",
-      "category": "model",
-      "date": "2026-11-19",
-      "time": "07:17",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-remains-confident-in-nvidia-after-huangs-exit/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Microsoft CEO Satya Nadella expressed confidence in Jensen Huang's successor Colette Kress, who is…",
-      "body": [
-        "Microsoft CEO Satya Nadella expressed confidence in Jensen Huang's successor Colette Kress, who is serving as Nvidia's interim CEO."
-      ]
-    },
-    {
-      "id": "auto-0c6398005a",
-      "title": "Satya Nadella predicts AI agents will reshuffle the economics of the web",
-      "category": "model",
-      "date": "2026-11-19",
-      "time": "06:58",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/18/satya-nadella-predicts-ai-agents-will-reshuffle-the-economics-of-the-web/",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "Microsoft's CEO says AI agents could disrupt advertising-driven business models, forcing companies…",
-      "body": [
-        "Microsoft's CEO says AI agents could disrupt advertising-driven business models, forcing companies like Amazon to rethink how they compete for customers."
-      ]
-    },
-    {
-      "id": "auto-5b7953db57",
-      "title": "Nvidia’s startup stakes ballooned to $65B, but Huang’s exit puts future deals in doubt",
-      "category": "industry",
-      "date": "2026-11-18",
-      "time": "09:44",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/17/nvidias-startup-stakes-ballooned-to-65b-but-huangs-exit-puts-future-deals-in-doubt/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "The value of Nvidia’s private investments has nearly tripled over the past nine months, fueled by J…",
-      "body": [
-        "The value of Nvidia’s private investments has nearly tripled over the past nine months, fueled by Jensen Huang’s aggressive dealmaking and rising valuations of its existing portfolio companies."
-      ]
-    },
-    {
-      "id": "auto-7222505b81",
-      "title": "三星电机与英伟达扩大在AI芯片组件方面的合作",
-      "category": "industry",
-      "date": "2026-11-18",
-      "time": "09:30",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4074592872518793?f=rss",
-      "featured": false,
-      "tags": [
-        "算力"
-      ],
-      "summary": "三星电子旗下的电子元件子公司三星电机周三表示，已同意扩大与英伟达的合作，以支持这家美国芯片制造商提升其加速计算平台的产量，从而满足全球对人工智能（AI）基础设施日益增长的需求。",
-      "body": [
-        "三星电子旗下的电子元件子公司三星电机周三表示，已同意扩大与英伟达的合作，以支持这家美国芯片制造商提升其加速计算平台的产量，从而满足全球对人工智能（AI）基础设施日益增长的需求。三星电机指出，此次合作扩展是在双方上个月建立的半导体封装基板供应战略合作伙伴关系基础上进行的，重点在于增加用于英伟达下一代图形处理器（GPU）的先进封装基板的供应量。作为协议的一部分，英伟达将提供额外资金，支持三星电机在韩国的两处制造设施进行扩建。（新浪财经）"
       ]
     }
   ]
