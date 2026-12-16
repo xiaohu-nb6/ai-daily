@@ -1,8 +1,224 @@
 /* AI 前沿日报 · 数据文件（由 scripts/refresh_news.py 生成，可手工编辑） */
 window.AI_DAILY_DATA = {
-  "updatedAt": "2026-12-16T03:44:51+08:00",
+  "updatedAt": "2026-12-16T19:51:47+08:00",
   "edition": "2026-12-16",
   "articles": [
+    {
+      "id": "auto-648a54dae8",
+      "title": "晶合集成：拟出资1.5亿元参设景芯集成，围绕算力与光电互联方向开展业务",
+      "category": "industry",
+      "date": "2026-12-16",
+      "time": "19:05",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4114782895261440?f=rss",
+      "featured": false,
+      "tags": [
+        "算力"
+      ],
+      "summary": "36氪获悉，晶合集成公告，公司拟与合肥国有资本创业投资有限公司、合肥晶桥企业管理合伙企业（有限合伙）等投资方以1.00元/注册资本的价格共同出资设立合肥景芯集成电路有限公司。",
+      "body": [
+        "36氪获悉，晶合集成公告，公司拟与合肥国有资本创业投资有限公司、合肥晶桥企业管理合伙企业（有限合伙）等投资方以1.00元/注册资本的价格共同出资设立合肥景芯集成电路有限公司。景芯集成注册资本为5.5亿元，其中公司拟出资1.5亿元，持股比例为27.27%。景芯集成将围绕算力与光电互联方向开展异构集成平台研发与产业化业务，主要聚焦于2.5D/3D高端异构集成相关工艺及周边元器件需求，核心布局硅电容、硅中介层及混合键合等工艺。"
+      ]
+    },
+    {
+      "id": "auto-9d341fa201",
+      "title": "大模型ARR破500亿，字节AI摊牌了",
+      "category": "model",
+      "date": "2026-12-16",
+      "time": "19:02",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8243543.html",
+      "featured": false,
+      "tags": [
+        "大模型"
+      ],
+      "summary": "字节跳动大模型业务的总体ARR突破500亿元人民币，豆包工作日活用户突破1200万，与飞书合计的企业客户ARR超过65亿元。",
+      "body": [
+        "字节跳动大模型业务的总体ARR突破500亿元人民币，豆包工作日活用户突破1200万，与飞书合计的企业客户ARR超过65亿元。"
+      ]
+    },
+    {
+      "id": "auto-00db5ce0e6",
+      "title": "金刚光伏：全资孙公司与算力客户销售合同总金额由1.59亿元调整为1.39亿元",
+      "category": "industry",
+      "date": "2026-12-16",
+      "time": "19:00",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4114781879633409?f=rss",
+      "featured": false,
+      "tags": [
+        "算力"
+      ],
+      "summary": "36氪获悉，金刚光伏公告，公司全资孙公司北京金刚与算力客户C签署高性能服务器《销售合同》补充协议，因客户需求变更，对原合同部分配件配置作出调整，合同含税总金额由1.59亿元调整为1.39亿元",
+      "body": [
+        "36氪获悉，金刚光伏公告，公司全资孙公司北京金刚与算力客户C签署高性能服务器《销售合同》补充协议，因客户需求变更，对原合同部分配件配置作出调整，合同含税总金额由1.59亿元调整为1.39亿元，采购数量及交付安排未发生变化。"
+      ]
+    },
+    {
+      "id": "auto-1d1c7cffa2",
+      "title": "福龙马携手华为云发布全新一代环卫机器人",
+      "category": "model",
+      "date": "2026-12-16",
+      "time": "18:33",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4114763208443395?f=rss",
+      "featured": false,
+      "tags": [
+        "机器人",
+        "安全"
+      ],
+      "summary": "36氪获悉，12月16日，福龙马集团与华为云联合研制的新一代智能环卫机器人SD22正式对外发售。该产品面向复杂城市环卫场景，在感知能力、作业效率、安全管控、运营管理及规模部署等维度实现全面升级。",
+      "body": [
+        "36氪获悉，12月16日，福龙马集团与华为云联合研制的新一代智能环卫机器人SD22正式对外发售。该产品面向复杂城市环卫场景，在感知能力、作业效率、安全管控、运营管理及规模部署等维度实现全面升级。"
+      ]
+    },
+    {
+      "id": "auto-7fb4c1e2bf",
+      "title": "2.25亿元转让新兴资产，上海电气为何让机器人业务出表？",
+      "category": "industry",
+      "date": "2026-12-16",
+      "time": "17:43",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8243015.html",
+      "featured": false,
+      "tags": [
+        "机器人"
+      ],
+      "summary": "机器人投资热潮之下，上海电气重新审视创新成本与资本回报。",
+      "body": [
+        "机器人投资热潮之下，上海电气重新审视创新成本与资本回报。"
+      ]
+    },
+    {
+      "id": "auto-a9d0385d41",
+      "title": "豆包手机“撤退”，华为星芒降价：AI手机正在打一场反向战争？",
+      "category": "model",
+      "date": "2026-12-16",
+      "time": "17:38",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8242037.html",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "今天看似退一步，实则是在找一条能走远的路。",
+      "body": [
+        "今天看似退一步，实则是在找一条能走远的路。"
+      ]
+    },
+    {
+      "id": "auto-08a514b973",
+      "title": "硬氪独家丨字节芯片业务核心高管施云峰即将离职创业，押注AF分离架构的AI推理芯片",
+      "category": "model",
+      "date": "2026-12-16",
+      "time": "10:31",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4114288714925576?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "智能体",
+        "算力"
+      ],
+      "summary": "作者 | 邱晓芬、邓咏仪 编辑 | 袁斯来、杨轩 硬氪独家获悉，字节跳动芯片业务核心高管施云峰将于2027年1月正式离职，该消息已于今年9月在内部宣布。",
+      "body": [
+        "作者 | 邱晓芬、邓咏仪 编辑 | 袁斯来、杨轩 硬氪独家获悉，字节跳动芯片业务核心高管施云峰将于2027年1月正式离职，该消息已于今年9月在内部宣布。",
+        "多位知情人士告诉硬氪，施云峰正在筹备创业， 方向为基于AF分离架构的AI推理芯片，产品形态或为CPU，瞄准大规模Agent任务。近期，施云峰正在与投资人接洽。",
+        "施云峰是字节自研芯片业务的核心参与者之一。据知情人士透露，施云峰于2009年从北京大学毕业，2018年加入字节跳动，早期负责芯片方向的研究，此后负责AI芯片、DPU两大方向，在字节期间管理的团队规模超过500人。"
+      ]
+    },
+    {
+      "id": "auto-0c22000180",
+      "title": "36氪首发丨前智源具身模型中心负责人创业物理AI，高瓴创投领投，红杉、光源跟投",
+      "category": "model",
+      "date": "2026-12-16",
+      "time": "09:30",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4113246622615299?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "多模态",
+        "融资"
+      ],
+      "summary": "硬氪获悉，通用物理AI公司子午线光年（下称“子午线”）近日完成亿元级种子轮融资。公司首轮融资由高瓴创投领投，红杉中国、L2F光源创业者基金跟投，光源资本担任独家财务顾问。",
+      "body": [
+        "硬氪获悉，通用物理AI公司子午线光年（下称“子午线”）近日完成亿元级种子轮融资。公司首轮融资由高瓴创投领投，红杉中国、L2F光源创业者基金跟投，光源资本担任独家财务顾问。本轮融资将主要用于技术迭代、团队建设与商业化落地。",
+        "与融资同步亮相的，是一支从智源研究院走出的成建制创业团队。子午线创始团队曾主导多项具有国际影响力的具身智能及世界模型研究，核心成员拥有AAAI最佳论文奖、CVPR最佳学生论文荣誉提名等国际顶级学术荣誉。",
+        "子午线创始团队合照 子午线成立于2026年6月，面向具身智能、空间智能、自动驾驶等真实物理场景，研发能够理解世界状态、预测状态变化、支撑行动决策的通用物理AI基座模型。"
+      ]
+    },
+    {
+      "id": "auto-7a5ad1dca7",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "category": "model",
+      "date": "2026-12-16",
+      "time": "07:48",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists…",
+      "body": [
+        "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact."
+      ]
+    },
+    {
+      "id": "auto-126a3b501c",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "category": "industry",
+      "date": "2026-12-16",
+      "time": "07:35",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand…",
+      "body": [
+        "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates."
+      ]
+    },
+    {
+      "id": "auto-94f12c7f12",
+      "title": "Gemini’s computer use is now free on Mac",
+      "category": "model",
+      "date": "2026-12-16",
+      "time": "07:20",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that compute…",
+      "body": [
+        "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app.",
+        "It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]"
+      ]
+    },
+    {
+      "id": "auto-4ab8f6270a",
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "category": "industry",
+      "date": "2026-12-16",
+      "time": "06:54",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on…",
+      "body": [
+        "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday.",
+        "Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap.",
+        "This marks the second AI licensing agreement […]"
+      ]
+    },
     {
       "id": "auto-88d7a9b9b7",
       "title": "AI is getting smarter — and better at hiding what it’s up to",
@@ -5173,222 +5389,6 @@ window.AI_DAILY_DATA = {
       "summary": "具身智能火了，最先赚钱的不是造机器人的，是卖零件的。",
       "body": [
         "具身智能火了，最先赚钱的不是造机器人的，是卖零件的。"
-      ]
-    },
-    {
-      "id": "auto-b987aef8a1",
-      "title": "美光：2027年存储芯片供需形势会比今年更加紧张",
-      "category": "industry",
-      "date": "2026-11-20",
-      "time": "08:59",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4077393376105605?f=rss",
-      "featured": false,
-      "tags": [
-        "算力"
-      ],
-      "summary": "美光科技总裁兼首席技术与产品官Scott DeBoer在接受采访时表示，存储芯片的供需在很长一段时间内都无法达到平衡。",
-      "body": [
-        "美光科技总裁兼首席技术与产品官Scott DeBoer在接受采访时表示，存储芯片的供需在很长一段时间内都无法达到平衡。他指出，在可预见的未来，供需找不到明确的平衡点，预计2027年供需形势会比2026年更加紧张。（财联社）"
-      ]
-    },
-    {
-      "id": "auto-82a94f87c7",
-      "title": "Apple may be developing its own AI agent that runs your Mac",
-      "category": "model",
-      "date": "2026-11-20",
-      "time": "08:56",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "The iPhone maker appears to be building agents that can compete with the likes of Meta Muse, Instin…",
-      "body": [
-        "The iPhone maker appears to be building agents that can compete with the likes of Meta Muse, Instinct, Claude, and OpenAI Dots."
-      ]
-    },
-    {
-      "id": "auto-1398f1e55f",
-      "title": "精准做空英伟达的那位空头，又盯上了一个新目标",
-      "category": "model",
-      "date": "2026-11-20",
-      "time": "08:53",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8211858.html",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Culper Research 表示，Cerebras 的产品寿命并没有该公司宣称的那么长。Cerebras 则称该机构的观点是“一系列持续的虚假说法”。",
-      "body": [
-        "Culper Research 表示，Cerebras 的产品寿命并没有该公司宣称的那么长。Cerebras 则称该机构的观点是“一系列持续的虚假说法”。"
-      ]
-    },
-    {
-      "id": "auto-e3c8be405a",
-      "title": "Anthropic’s 7 founders cashed out nearly $2B in record-breaking IPO",
-      "category": "industry",
-      "date": "2026-11-20",
-      "time": "08:43",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/",
-      "featured": false,
-      "tags": [
-        "融资"
-      ],
-      "summary": "At the upgraded $83/share IPO price, Anthropic's seven founders each pocketed $280 million, while t…",
-      "body": [
-        "At the upgraded $83/share IPO price, Anthropic's seven founders each pocketed $280 million, while the company nabbed nearly $105 billion."
-      ]
-    },
-    {
-      "id": "auto-f16411e908",
-      "title": "苹果公司研发自己的AI智能体，拟与OpenAI和Anthropic竞争",
-      "category": "model",
-      "date": "2026-11-20",
-      "time": "08:41",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4077376355472258?f=rss",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "苹果公司正在开发可以代表用户完成任务的自主AI智能体，并希望进入这个已被OpenAI、Anthropic PBC、Meta Platforms Inc.及其他公司占据的快速增长的市场。",
-      "body": [
-        "苹果公司正在开发可以代表用户完成任务的自主AI智能体，并希望进入这个已被OpenAI、Anthropic PBC、Meta Platforms Inc.及其他公司占据的快速增长的市场。苹果公司本周在网站上列出的招聘信息揭示了这一计划。其中一则信息称，苹果正在为一款主动式、智能AI助手寻找一位高级工程师经理。根据招聘信息，该系统将代表用户编写代码、浏览网页、控制应用程序和操控设备。（新浪财经）"
-      ]
-    },
-    {
-      "id": "auto-24cdcbe220",
-      "title": "华尔街狂热，华盛顿划线：Anthropic的上市前夜",
-      "category": "industry",
-      "date": "2026-11-20",
-      "time": "08:37",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8211445.html",
-      "featured": false,
-      "tags": [
-        "算力",
-        "融资"
-      ],
-      "summary": "在算力被重新划定边界的当下，资本市场究竟在为什么定价？",
-      "body": [
-        "在算力被重新划定边界的当下，资本市场究竟在为什么定价？"
-      ]
-    },
-    {
-      "id": "auto-c4081033e3",
-      "title": "Edge AI Daily 早报（11月20日）",
-      "category": "model",
-      "date": "2026-11-20",
-      "time": "08:25",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8211809.html",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "算力",
-        "政策"
-      ],
-      "summary": "Anthropic以83美元定价登陆纳斯达克，首日高开34%，估值约1.5万亿美元；亚马逊谷歌合计持股28.4%，算力承诺近9000亿美元。",
-      "body": [
-        "Anthropic以83美元定价登陆纳斯达克，首日高开34%，估值约1.5万亿美元；亚马逊谷歌合计持股28.4%，算力承诺近9000亿美元。英伟达Q3营收1158亿美元，董事会接触Arm CEO哈斯接替黄仁勋。OpenAI因训练环境漏洞停训11天，亚利桑那调查AI代理访问银行；谷歌发布Gemini 4 Neon，苹果推进Siri代理平台。美国AI出口管制延伸至IaaS，特朗普推动联邦统一监管；AWS模型榜单与富智康接单重构模型评估及终端供应链。"
-      ]
-    },
-    {
-      "id": "auto-c731aa4e51",
-      "title": "OpenAI印证了梁文锋的“预言”",
-      "category": "model",
-      "date": "2026-11-20",
-      "time": "08:05",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8211368.html",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "机器人"
-      ],
-      "summary": "OpenAI裁撤机器人团队，通用模型“杀死”垂直模型？",
-      "body": [
-        "OpenAI裁撤机器人团队，通用模型“杀死”垂直模型？"
-      ]
-    },
-    {
-      "id": "auto-2e11eedfc7",
-      "title": "8点1氪丨Anthropic上市首日暴涨17%；宗馥莉原“心腹”起诉娃哈哈；OpenAI进军手机领域",
-      "category": "industry",
-      "date": "2026-11-20",
-      "time": "08:04",
-      "source": "36氪",
-      "url": "https://36kr.com/p/4077339293242504?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "智能体",
-        "多模态"
-      ],
-      "summary": "今日热点导览 Kimi API服务出现可用性下降，官方调查中 谷歌推出Gemini 4 Neon模型 马斯克点赞深圳",
-      "body": [
-        "今日热点导览 Kimi API服务出现可用性下降，官方调查中 谷歌推出Gemini 4 Neon模型 马斯克点赞深圳，称是中国的超级粉丝 欧莱雅将收购阿玛尼15%股权 Meta因面临法律挑战暂停新股发行计划 TOP 3大新闻 Anthropic上市首日暴涨17% 人工智能公司Anthropic正式登陆纳斯达克，发行价为83美元/股，开盘报111.5美元，较发行价上涨34%。股价开盘大幅冲高后有所回落，最终收于97.17美元，较83美元的发行价上涨17%。按照完全稀释后的股本计算，公司市值约为1.8万亿美元，跻身全球市值最高的10家上市公司之列。",
-        "此次IPO募资813亿美元，已经超过SpaceX（SPCX）今年6月创纪录的IPO规模。此外，Anthropic还通过同期私募配售募集260亿美元，合计融资达到1073亿美元。（金十数据） 宗馥莉原“心腹”起诉娃哈哈，下周开庭 11月19日，天眼查App显示，原告祝丽丹与被告娃哈哈商业股份有限公司新增一则开庭公告，涉及涤除公司登记（备案）纠纷案件，该案将于11月26日在浙江省杭州市钱塘区人民法院开庭审理。这起诉讼本质上是祝丽丹离职后试图把自己的名字在工商备案中删掉。",
-        "2024年，宗馥莉正式接管娃哈哈后，祝丽丹深度参与管理改革，接管人事、供应链、生产等核心部门，代表宗馥莉出席中层会议，并在150多家“娃哈哈系”“宏胜系”企业中担任法定代表人或高管。直到2025年11月 ，祝丽丹卸任宏胜集团法定代表人、经理，由郑群娣接任，名字转入历史主要人员名单。（中国新闻周刊） OpenAI进军手机领域，富士康旗下富智康集团获组装订单 11月19日，记者从供应链获悉，富士康旗下富智康集团(02038.HK)已获得OpenAI手机项目订单，将参与相关产品的整机组装。富士康同时是苹果iPhone的主要组装商。若OpenAI手机最终面市，其将进入手机终端市场，并可能围绕AI交互体验，与现有手机品牌展开更直接的竞争。相关产品方案、订单规模及量产安排，仍有待进一步获悉。(证券时报) AI最前沿 谷歌推出Gemini 4 Neon模型 谷歌正式推出Gemini 4 Neon。据介绍，企业日常业务高度依赖电子表格、PDF文档、图表及音视频资料。Neon能够在单个100万token上下文窗口内同步处理各类异构数据，并将其整合为结构化交付物。该模型定价为每百万输入token 3美元（缓存输入token享0.5折优惠，仅需0.15美元/百万），每百万输出token 15美元。（界面新闻） 火山引擎上线豆包实时音视频通话模型API服务 36氪获悉，火山引擎正式上线豆包实时音视频通话模型(SeedRealtime1.0)API服务，带来全模态交互的新体验。SeedRealtime将声音、画面、时序与表达统一到同一个端到端模型中，能在连续的多模态信息流上实时交互，带来“边看、边听、边说”的全新体验。"
-      ]
-    },
-    {
-      "id": "auto-19be3dd33b",
-      "title": "【钛晨报】《中俄美元首和平宣言》发布；31家出资主体现身，DeepSeek第二轮融资落地；比亚迪发布折叠方向盘，长鑫科技拟25亿至50亿元回购股份",
-      "category": "model",
-      "date": "2026-11-20",
-      "time": "07:20",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8211593.html",
-      "featured": false,
-      "tags": [
-        "算力",
-        "融资"
-      ],
-      "summary": "燧原科技：在手订单充沛，并正在与多家国内半导体产业伙伴进行合作；吴泳铭：建设超过20GW规模全球数据中心的目标可能下调；拼多多Q3利润295亿元，同比基本持平；因150元成被执行人？",
-      "body": [
-        "燧原科技：在手订单充沛，并正在与多家国内半导体产业伙伴进行合作；吴泳铭：建设超过20GW规模全球数据中心的目标可能下调；拼多多Q3利润295亿元，同比基本持平；因150元成被执行人？格力电器最新回应；OpenAI进军手机领域；马斯克披露多项业务时间表，Optimus拟18个月内胜任家务。"
-      ]
-    },
-    {
-      "id": "auto-a6510ea7a3",
-      "title": "Anthropic IPO日本部分筹资30亿美元，居区间下限",
-      "category": "industry",
-      "date": "2026-11-19",
-      "time": "09:10",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4075944035931012?f=rss",
-      "featured": false,
-      "tags": [
-        "政策",
-        "融资"
-      ],
-      "summary": "根据监管文件，Anthropic PBC作为其首次公开募股（IPO）的一部分，从日本投资者处筹集了约30亿美元，处于其计划筹资区间的下限。日本是少数几个散户投资者能够直接参与此次IPO的市场之一。",
-      "body": [
-        "根据监管文件，Anthropic PBC作为其首次公开募股（IPO）的一部分，从日本投资者处筹集了约30亿美元，处于其计划筹资区间的下限。日本是少数几个散户投资者能够直接参与此次IPO的市场之一。这也为日本资本市场提供了急需的支撑。数据显示，距离2026年结束仅剩约一个月时间，今年以日元计价的IPO筹资额目前低于2011年以来的任何完整年份。继今年6月埃隆·马斯克旗下的SpaceX进行IPO并同样吸引日本资金后，Anthropic也推出了日本发售计划。这类被称为“无上市公开发行”的交易，提升了瑞穗金融集团作为全球交易协调人的知名度。（新浪财经）"
-      ]
-    },
-    {
-      "id": "auto-322f9f509c",
-      "title": "Edge AI Daily 早报（11月19日）",
-      "category": "industry",
-      "date": "2026-11-19",
-      "time": "09:05",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8210615.html",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "智能体",
-        "算力"
-      ],
-      "summary": "英伟达完成创始人离任后治理重置：Q3营收1158亿美元、订单积压2.5万亿美元，停售H200并设董事会出口管制委员会；美出口管制扩至第三国远程算力，AI基础设施碎片化。",
-      "body": [
-        "英伟达完成创始人离任后治理重置：Q3营收1158亿美元、订单积压2.5万亿美元，停售H200并设董事会出口管制委员会；美出口管制扩至第三国远程算力，AI基础设施碎片化。Anthropic拟以约1.4万亿美元估值IPO，算力成本进入公开验证。微软Ignite将Office/Copilot升级为智能体工作系统，推跨供应商AI透明度治理；OpenAI加码销售入口。Claude三日适配AMD、OVHcloud开源Olala，冲击CUDA与云模型入口。速卖通联合CJ、阿里参与系统战，中国出海升温。"
       ]
     }
   ]
