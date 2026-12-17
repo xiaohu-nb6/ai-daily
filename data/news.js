@@ -1,8 +1,216 @@
 /* AI 前沿日报 · 数据文件（由 scripts/refresh_news.py 生成，可手工编辑） */
 window.AI_DAILY_DATA = {
-  "updatedAt": "2026-12-16T19:51:47+08:00",
-  "edition": "2026-12-16",
+  "updatedAt": "2026-12-17T14:22:10+08:00",
+  "edition": "2026-12-17",
   "articles": [
+    {
+      "id": "auto-ab33929e2c",
+      "title": "上海：鼓励金融机构围绕消费者购买人工智能产品的金融需求开发相关金融产品和服务",
+      "category": "model",
+      "date": "2026-12-17",
+      "time": "13:59",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4115909588535049?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "智能体",
+        "算力"
+      ],
+      "summary": "上海市商务委等部门印发《加快上海市“人工智能+消费”发展行动方案（2026—2028年）》，其中提出，加强财政金融支持。",
+      "body": [
+        "上海市商务委等部门印发《加快上海市“人工智能+消费”发展行动方案（2026—2028年）》，其中提出，加强财政金融支持。用好消费新业态新模式新场景试点专项资金、市商务高质量发展、产业高质量发展等专项资金，支持人工智能产品展示展销和场景体验，推动消费者购买人工智能产品。用好算力券、语料券、模型券（Token券）等产业政策，推动完善智能体创新生态。鼓励金融机构围绕消费者购买人工智能产品的金融需求开发相关金融产品和服务。（证券时报）"
+      ]
+    },
+    {
+      "id": "auto-7d3bffb8c9",
+      "title": "上海：力争到2028年上海“人工智能+消费”规模显著提升",
+      "category": "policy",
+      "date": "2026-12-17",
+      "time": "13:58",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4115908802184705?f=rss",
+      "featured": false,
+      "tags": [
+        "政策",
+        "机器人"
+      ],
+      "summary": "上海市商务委等部门印发《加快上海市“人工智能+消费”发展行动方案（2026-2028年）》，其中总体目标提出，立足上海国际消费中心城市建设",
+      "body": [
+        "上海市商务委等部门印发《加快上海市“人工智能+消费”发展行动方案（2026-2028年）》，其中总体目标提出，立足上海国际消费中心城市建设，抢抓人工智能产业发展机遇加快人工智能新产品新服务新场景示范应用，促进人工智能进千家万户、进千商万店，培育形成消费新增长点新动能，推动人工智能与消费深度融合。力争到2028年，上海“人工智能+消费”规模显著提升，智能终端、具身智能、智慧服务等新型消费供给持续扩大，形成一批有全国影响力的“人工智能+消费”品牌企业；人工智能在生活服务、商贸流通、文化旅游、养老服务、教育教学等领域深度应用，打造一批具有示范效应的场景和IP活动；要素保障能力持续增强，包容审慎的监管环境持续优化。形成供给创新活跃、场景丰富多元、制度规范完善、生态开放协同的发展格局。（证券时报）"
+      ]
+    },
+    {
+      "id": "auto-5990c4394c",
+      "title": "SK海力士提出下一代HBM设计方案：针对不同AI服务优化存储架构",
+      "category": "model",
+      "date": "2026-12-17",
+      "time": "13:56",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4115891176785670?f=rss",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "SK海力士宣布，发布一项下一代高带宽存储器（HBM）研究成果，提出系统与技术协同优化（STCO）平台，可评估不同存储技术对AI服务器性能和能效的影响。",
+      "body": [
+        "SK海力士宣布，发布一项下一代高带宽存储器（HBM）研究成果，提出系统与技术协同优化（STCO）平台，可评估不同存储技术对AI服务器性能和能效的影响。研究显示，采用氧化物半导体（AOS）3D DRAM的HBM适合对响应速度要求较高的付费AI服务，能效最高提升22%；AOS 3D FeRAM则更适合大规模并发的免费服务，单位焦耳吞吐量达到传统HBM基准方案的2.3倍。（界面）"
+      ]
+    },
+    {
+      "id": "auto-8c4875ce47",
+      "title": "VAST新一代旗舰AI 3D大模型Tripo H3.5发布",
+      "category": "model",
+      "date": "2026-12-17",
+      "time": "13:53",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4115890325128969?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "融资"
+      ],
+      "summary": "36氪获悉，近日，人工智能公司VAST正式发布新一代旗舰AI 3D大模型Tripo H3.5。据了解，相较于上一代模型，H3.5在几何细节、复杂结构还原、材质表现及不可见部位推断等方面实现提升",
+      "body": [
+        "36氪获悉，近日，人工智能公司VAST正式发布新一代旗舰AI 3D大模型Tripo H3.5。据了解，相较于上一代模型，H3.5在几何细节、复杂结构还原、材质表现及不可见部位推断等方面实现提升，生成网格更加完整，可直接进入3D打印切片和数字资产生产流程。"
+      ]
+    },
+    {
+      "id": "auto-8c64b84250",
+      "title": "企业Agent落地效果初显，火山引擎已与金融、航空、物流等行业客户实现合作",
+      "category": "model",
+      "date": "2026-12-17",
+      "time": "13:43",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4115884495161095?f=rss",
+      "featured": false,
+      "tags": [
+        "智能体"
+      ],
+      "summary": "36氪获悉，火山引擎在Force原动力大会期间举办Agent主论坛，介绍企业Agent产品与服务，发布全托管平台Managed Agents、知识引擎veKnow",
+      "body": [
+        "36氪获悉，火山引擎在Force原动力大会期间举办Agent主论坛，介绍企业Agent产品与服务，发布全托管平台Managed Agents、知识引擎veKnow，升级Agent开发工具AgentKit。火山引擎总裁谭待提出从AI个人提效走向组织提效的五步路径，涵盖豆包工作与飞书结合、AI同事协作、知识沉淀、统一Agent API与基础设施、FDE及客户成功服务。携程商旅、Dairy Queen、大北农、四川航空、货拉拉、国金证券等分享落地经验，涉及金融、航空、物流、零售等行业。火山引擎表示将通过FDE驻场与客户共同验证方案。"
+      ]
+    },
+    {
+      "id": "auto-73fb2176c2",
+      "title": "澳新银行：因AI热潮将韩国2027年GDP增长预测上调至4%",
+      "category": "industry",
+      "date": "2026-12-17",
+      "time": "13:34",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4115856079783429?f=rss",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "澳新银行（ANZ）东南亚及印度首席经济学家桑杰·马图尔（Sanjay Mathur）在周四的一份报告中写道，随着持续的半导体需求支撑投资以及家庭消费走强，韩国经济扩张预计在2027年将进一步扩大。",
+      "body": [
+        "澳新银行（ANZ）东南亚及印度首席经济学家桑杰·马图尔（Sanjay Mathur）在周四的一份报告中写道，随着持续的半导体需求支撑投资以及家庭消费走强，韩国经济扩张预计在2027年将进一步扩大。经济增长：将2026年GDP增长预测上调至3.9%，2027年增长预测上调至4%。（新浪财经）"
+      ]
+    },
+    {
+      "id": "auto-56611138cc",
+      "title": "三星：2030年AI推理KV Cache需求或将超越全球DRAM与NAND总产量",
+      "category": "model",
+      "date": "2026-12-17",
+      "time": "13:13",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4115853820823299?f=rss",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "三星电子存储事业部商品企划团队负责人崔长锡（常务）于AISFC 2026上表示，随着AI处理长文档和长对话的能力不断增强，用于存储历史计算结果的空间需求正呈现指数级增长",
+      "body": [
+        "三星电子存储事业部商品企划团队负责人崔长锡（常务）于AISFC 2026上表示，随着AI处理长文档和长对话的能力不断增强，用于存储历史计算结果的空间需求正呈现指数级增长，AI推理所必需的“键值缓存（KV Cache）”的容量需求将以每年2.5倍的速度激增。三星电子预测，到2030年，KV Cache容量需求可能会超过当前全球DRAM和NAND闪存的总产量。（新浪财经）"
+      ]
+    },
+    {
+      "id": "auto-5bee9c1475",
+      "title": "存储芯片告别普涨，部分型号价格跌回一年前",
+      "category": "industry",
+      "date": "2026-12-17",
+      "time": "13:04",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4115850647832066?f=rss",
+      "featured": false,
+      "tags": [
+        "算力"
+      ],
+      "summary": "通过日实地探访深圳华强北电子世界、赛格广场发现，近期存储芯片现货价格已出现回落，部分型号价格甚至已跌回一年前水平。",
+      "body": [
+        "通过日实地探访深圳华强北电子世界、赛格广场发现，近期存储芯片现货价格已出现回落，部分型号价格甚至已跌回一年前水平。同时，机构数据显示，NAND Flash（闪存）合约价已出现下跌，DRAM（动态随机存取存储器，常称为内存‌）合约价仍在上涨，但涨幅明显收窄。业内人士认为，现货市场价格松动并不等于行业全面进入降价周期。手机、PC等消费电子终端由积极备货转向按实际需求补库，但存储成本压力尚未根本缓解。（证券时报）"
+      ]
+    },
+    {
+      "id": "auto-3b9e08c4a8",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "category": "model",
+      "date": "2026-12-17",
+      "time": "12:53",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims…",
+      "body": [
+        "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors."
+      ]
+    },
+    {
+      "id": "auto-fdaeefcbce",
+      "title": "我们教会了AI说话，但AI正在抛弃人类语言",
+      "category": "model",
+      "date": "2026-12-17",
+      "time": "12:12",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8244291.html",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "未来，人类与机器之间，或许又将形成一道新的语言壁垒。",
+      "body": [
+        "未来，人类与机器之间，或许又将形成一道新的语言壁垒。"
+      ]
+    },
+    {
+      "id": "auto-a848ddb5e7",
+      "title": "字节为“国内超一半算力在造爽剧”正名",
+      "category": "industry",
+      "date": "2026-12-17",
+      "time": "11:36",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8244218.html",
+      "featured": false,
+      "tags": [
+        "算力"
+      ],
+      "summary": "一门在大众眼中狂烧算力的生意，在它的源头字节公司里却处处指向“不值钱”？",
+      "body": [
+        "一门在大众眼中狂烧算力的生意，在它的源头字节公司里却处处指向“不值钱”？"
+      ]
+    },
+    {
+      "id": "auto-5858283268",
+      "title": "千问办公“应用”发布：谁在打造真AI原生的Agent生态？",
+      "category": "model",
+      "date": "2026-12-17",
+      "time": "11:32",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8244169.html",
+      "featured": false,
+      "tags": [
+        "智能体"
+      ],
+      "summary": "越来越多的专业能力被封装为标准化、可调用的组件。",
+      "body": [
+        "越来越多的专业能力被封装为标准化、可调用的组件。"
+      ]
+    },
     {
       "id": "auto-648a54dae8",
       "title": "晶合集成：拟出资1.5亿元参设景芯集成，围绕算力与光电互联方向开展业务",
@@ -5175,220 +5383,6 @@ window.AI_DAILY_DATA = {
       "summary": "Mathematicians are having their minds blown by the latest AI-driven result — and there's a competin…",
       "body": [
         "Mathematicians are having their minds blown by the latest AI-driven result — and there's a competing human solution, too."
-      ]
-    },
-    {
-      "id": "auto-091fd72c75",
-      "title": "Trump threatens ‘tremendous tax’ for moving AI data centers outside the US",
-      "category": "industry",
-      "date": "2026-11-21",
-      "time": "02:50",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/policy/1038892/trump-foreign-data-centers-tax",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "President Donald Trump promised to put a \"tremendous tax\" on companies that build data centers outs…",
-      "body": [
-        "President Donald Trump promised to put a \"tremendous tax\" on companies that build data centers outside of the US, even as states and cities around the country are placing restrictions on new applications to build them.",
-        "\"We're not going to allow our companies to build data centers outside of our country,\" Trump said at a […]"
-      ]
-    },
-    {
-      "id": "auto-1fb1da6d01",
-      "title": "Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude",
-      "category": "model",
-      "date": "2026-11-21",
-      "time": "00:57",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Anthropic mathematician Levent Alpöge claims he has proved the Riemann hypothesis, one of mathemati…",
-      "body": [
-        "Anthropic mathematician Levent Alpöge claims he has proved the Riemann hypothesis, one of mathematics's most notoriously difficult problems, with the help of Claude, cracking a puzzle that has eluded some of the world's best mathematicians for decades.",
-        "If verified, it would mark yet another seismic achievement for AI in mathematics and add to the upheaval […]"
-      ]
-    },
-    {
-      "id": "auto-fc0c9e942d",
-      "title": "Apple is hiring engineers to build its own AI agent",
-      "category": "model",
-      "date": "2026-11-20",
-      "time": "23:13",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "Apple is working on its own AI agent that can perform a range of tasks for you, including browsing…",
-      "body": [
-        "Apple is working on its own AI agent that can perform a range of tasks for you, including browsing the web, working across apps, writing code, and calling services.",
-        "That's according to a now-removed job listing spotted by Bloomberg, which said Apple is looking for an engineer to lead the creation of an agentic AI […]"
-      ]
-    },
-    {
-      "id": "auto-420e84af29",
-      "title": "The fallout from Nvidia’s Jensen Huang scandal continues",
-      "category": "industry",
-      "date": "2026-11-20",
-      "time": "22:55",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/podcast/the-fallout-from-nvidias-jensen-huang-scandal-continues/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "In the midst of dealing with the fallout from its ouster of CEO Jensen Huang, Nvidia delivered its…",
-      "body": [
-        "In the midst of dealing with the fallout from its ouster of CEO Jensen Huang, Nvidia delivered its latest earnings report this week, with healthy growth and promises that the good times will continue.",
-        "At the same time, the chipmaker said it will stop selling its H200 chips in China, and it dismissed calls to […]"
-      ]
-    },
-    {
-      "id": "auto-0209e678eb",
-      "title": "Signal is blocking Gemini and Siri AI from reading your screen",
-      "category": "model",
-      "date": "2026-11-20",
-      "time": "22:36",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "Signal is restricting the ability to take screenshots on Android and iOS devices in an effort to pr…",
-      "body": [
-        "Signal is restricting the ability to take screenshots on Android and iOS devices in an effort to prevent AI agents from reading users' messages and other data.",
-        "The agentic AI capabilities built into operating systems that analyze on-screen information to learn more about the user are \"undermining Signal's ability to independently guarantee privacy,\" Signal president […]"
-      ]
-    },
-    {
-      "id": "auto-7bb0aeea19",
-      "title": "A brief history of Nvidia’s recent stock fluctuations",
-      "category": "industry",
-      "date": "2026-11-20",
-      "time": "22:20",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1038063/nvidia-stock-market-price-earnings",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "\"We've got this,\" Colette Kress, interim CEO of Nvidia, said Tuesday night as she closed out the em…",
-      "body": [
-        "\"We've got this,\" Colette Kress, interim CEO of Nvidia, said Tuesday night as she closed out the embattled chip company's third quarter earnings call.",
-        "By Thursday, the company's stock price was hovering at around $150 per share, a nearly 40 percent drop from its all-time high on October 6th, and wiping out a brief post-earnings […]"
-      ]
-    },
-    {
-      "id": "auto-bc6bd4902a",
-      "title": "Six AI-powered gadgets that could make your home office smarter",
-      "category": "model",
-      "date": "2026-11-20",
-      "time": "22:00",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/20/6-ai-powered-gadgets-that-could-make-your-home-office-smarter/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "From notetakers to webcams, here are six AI-powered gadgets to upgrade your workspace.",
-      "body": [
-        "From notetakers to webcams, here are six AI-powered gadgets to upgrade your workspace."
-      ]
-    },
-    {
-      "id": "auto-18e617a8bb",
-      "title": "美股大型科技股盘前普跌，Anthropic跌超9%",
-      "category": "model",
-      "date": "2026-11-20",
-      "time": "20:54",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4078096790525063?f=rss",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "36氪获悉，美股大型科技股盘前普跌，截至发稿，Anthropic跌超9%，闪迪跌超6%，Meta跌超3%，英伟达、亚马逊、微软跌超2%，特斯拉跌超1%，谷歌跌0.57%，苹果涨0.15%。",
-      "body": [
-        "36氪获悉，美股大型科技股盘前普跌，截至发稿，Anthropic跌超9%，闪迪跌超6%，Meta跌超3%，英伟达、亚马逊、微软跌超2%，特斯拉跌超1%，谷歌跌0.57%，苹果涨0.15%。"
-      ]
-    },
-    {
-      "id": "auto-c794f1a65d",
-      "title": "Anthropic IPO募集资金总额约为935亿美元",
-      "category": "industry",
-      "date": "2026-11-20",
-      "time": "20:48",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4078090882601862?f=rss",
-      "featured": false,
-      "tags": [
-        "融资"
-      ],
-      "summary": "Anthropic报告称IPO已结束，承销商全额行使超额配售权，公司IPO募集资金总额约为935亿美元。（财联社）",
-      "body": [
-        "Anthropic报告称IPO已结束，承销商全额行使超额配售权，公司IPO募集资金总额约为935亿美元。（财联社）"
-      ]
-    },
-    {
-      "id": "auto-7acc03d317",
-      "title": "Anthropic上市首日涨17%，市值一度冲至2万亿刀，AI热潮还能持续多久？",
-      "category": "industry",
-      "date": "2026-11-20",
-      "time": "17:14",
-      "source": "36氪",
-      "url": "https://36kr.com/p/4077873869099904?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "算力",
-        "政策"
-      ],
-      "summary": "Anthropic与科技巨头们唇齿相依 文 | 刘思洁 封面来源 | Unsplash 11月19日，Anthropic（Nasdaq：ANT） 正式登陆纳斯达克 ，股票发行价最终定在83美元",
-      "body": [
-        "Anthropic与科技巨头们唇齿相依 文 | 刘思洁 封面来源 | Unsplash 11月19日，Anthropic（Nasdaq：ANT） 正式登陆纳斯达克 ，股票发行价最终定在83美元，开盘价111.50美元，盘中最高涨至115.10美元，按完全稀释口径计算，市值一度约 2.08万亿美元，按已发行股份计算约1.51万亿美元， 收盘报97.17美元，收盘时较发行价高约17%。",
-        "其募资额也超越SpaceX，为813亿美元，刷新了全球IPO募资纪录。盘中最高时，Anthropic一度成为全球市值第六大的上市公司（ 完全稀释市值口径）， 位于Apple、Microsoft、Nvidia、Alphabet和Amazon之后。",
-        "截至2026年9月30日约有5300名员工，按照盘中最高时市值计算，也就是说人均创造了3.925亿美元的市值，约为英伟达的4.7倍。而按照招股书的披露，过去12个月人均创造的营收超过660万美元。按照盘中最高股价计算，其七位联创的身家合计超过1900亿美元。"
-      ]
-    },
-    {
-      "id": "auto-2a33999f8c",
-      "title": "国内推出首个智能座舱AI分级评价体系",
-      "category": "model",
-      "date": "2026-11-20",
-      "time": "09:16",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4077411037434755?f=rss",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "随着新能源汽车快速普及，日前，中国汽车技术研究中心推出了国内首个汽车智能座舱AI能力分级评价体系。这次中汽中心推出的AI能力分级评价体系，共分为C1到C5五级",
-      "body": [
-        "随着新能源汽车快速普及，日前，中国汽车技术研究中心推出了国内首个汽车智能座舱AI能力分级评价体系。这次中汽中心推出的AI能力分级评价体系，共分为C1到C5五级，把座舱AI主观体验转化为可量化的评价指标，覆盖八大能力和行为属性、九大用车场景。（央视新闻）"
-      ]
-    },
-    {
-      "id": "auto-e407e37159",
-      "title": "人形机器人“卖铲人”先富了，然后呢？",
-      "category": "model",
-      "date": "2026-11-20",
-      "time": "09:14",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8211616.html",
-      "featured": false,
-      "tags": [
-        "机器人"
-      ],
-      "summary": "具身智能火了，最先赚钱的不是造机器人的，是卖零件的。",
-      "body": [
-        "具身智能火了，最先赚钱的不是造机器人的，是卖零件的。"
       ]
     }
   ]
