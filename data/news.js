@@ -1,8 +1,219 @@
 /* AI 前沿日报 · 数据文件（由 scripts/refresh_news.py 生成，可手工编辑） */
 window.AI_DAILY_DATA = {
-  "updatedAt": "2026-12-18T13:44:47+08:00",
-  "edition": "2026-12-18",
+  "updatedAt": "2026-12-19T13:35:39+08:00",
+  "edition": "2026-12-19",
   "articles": [
+    {
+      "id": "auto-f921ef654c",
+      "title": "韩国将把AI补贴与用户数量挂钩，三家企业角逐市场份额",
+      "category": "industry",
+      "date": "2026-12-19",
+      "time": "12:55",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4118562511704065?f=rss",
+      "featured": false,
+      "tags": [
+        "算力"
+      ],
+      "summary": "由韩国政府与SK电讯、KT和Kakao牵头的三大财团共同打造的公共人工智能服务“AI for All”，在上线三天内录得累计应用下载量120万次，平均日活跃用户203万。",
+      "body": [
+        "由韩国政府与SK电讯、KT和Kakao牵头的三大财团共同打造的公共人工智能服务“AI for All”，在上线三天内录得累计应用下载量120万次，平均日活跃用户203万。政府计划根据各服务的使用数据和表现，对明年用于“AI for All”图形处理器（GPU）租赁成本的1700亿韩元预算在企业间进行差异化分配。（新浪财经）"
+      ]
+    },
+    {
+      "id": "auto-39015b5831",
+      "title": "美官员私下推动AI接管部分空中交通管制工作",
+      "category": "model",
+      "date": "2026-12-19",
+      "time": "11:37",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4118600563625988?f=rss",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "媒体查阅到多名美国联邦航空局内部人员消息以及一份近期会议一手记录，报道称，该局局长正大力推动人工智能接手部分原本由空中交通管制员承担的工作。",
+      "body": [
+        "媒体查阅到多名美国联邦航空局内部人员消息以及一份近期会议一手记录，报道称，该局局长正大力推动人工智能接手部分原本由空中交通管制员承担的工作。联邦航空局局长布莱恩·贝德福德的这项构想尚处于早期阶段，没有明确落地时间表，可能耗时数年。但其目标比该局对外公开描述的人工智能应用设想更进一步。（新浪财经）"
+      ]
+    },
+    {
+      "id": "auto-8e879598c7",
+      "title": "台积电：将持续为中国车企以及地平线等芯片设计伙伴提供车规级先进工艺和产能支持",
+      "category": "industry",
+      "date": "2026-12-19",
+      "time": "10:49",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4118554148491264?f=rss",
+      "featured": false,
+      "tags": [
+        "算力"
+      ],
+      "summary": "36氪获悉，12月19日，台积电（中国）总经理罗镇球在地平线技术生态大会上表示，台积电将持续为中国车企以及地平线等芯片设计伙伴，提供稳定可靠的车规级先进工艺和产能支持，助力客户产品顺利量产交付。",
+      "body": [
+        "36氪获悉，12月19日，台积电（中国）总经理罗镇球在地平线技术生态大会上表示，台积电将持续为中国车企以及地平线等芯片设计伙伴，提供稳定可靠的车规级先进工艺和产能支持，助力客户产品顺利量产交付。未来，台积电将继续携手地平线及中国汽车产业伙伴，共同推动智能驾驶与人工智能的规模化应用。"
+      ]
+    },
+    {
+      "id": "auto-95d35883cf",
+      "title": "OpenAI推出面向营销领域的ChatGPT",
+      "category": "model",
+      "date": "2026-12-19",
+      "time": "10:37",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4118507542040834?f=rss",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "OpenAI推出面向营销领域的ChatGPT。（财联社）",
+      "body": [
+        "OpenAI推出面向营销领域的ChatGPT。（财联社）"
+      ]
+    },
+    {
+      "id": "auto-f268dcb95b",
+      "title": "Anthropic扩大Claude AI研究安全防护，将限制下一代Opus模型参与大模型预训练研究",
+      "category": "model",
+      "date": "2026-12-19",
+      "time": "10:26",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4118531321155588?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "安全"
+      ],
+      "summary": "当地时间12月18日，Anthropic表示，正在扩大Claude在AI研究领域的安全保障措施。从下一代Opus模型开始，公司将限制其参与大型语言模型（LLM）的预训练研究。",
+      "body": [
+        "当地时间12月18日，Anthropic表示，正在扩大Claude在AI研究领域的安全保障措施。从下一代Opus模型开始，公司将限制其参与大型语言模型（LLM）的预训练研究。自发布Claude Fable 5.2以来，Anthropic还针对公开模型的训练方式进行了专项调整，旨在放缓新模型在大型语言模型研发方面的能力提升速度。该公司表示，采取这些措施的目的是确保新模型在这一领域的能力不会大幅超越Claude Opus 5.5。针对大型语言模型以外的其他模型（例如金融模型、推荐系统或反欺诈工具）所开展的编程及机器学习相关研究，并不在限制范围内。（界面）"
+      ]
+    },
+    {
+      "id": "auto-60371928ee",
+      "title": "本周具身智能概念股接待调研机构数量较为集中",
+      "category": "industry",
+      "date": "2026-12-19",
+      "time": "10:17",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4118522335203591?f=rss",
+      "featured": false,
+      "tags": [
+        "融资",
+        "机器人"
+      ],
+      "summary": "本周（12月13日至18日），机构调研热情比上周有所降温。根据Wind统计，有161家上市公司接受机构投资者调研，仅约上周一半。",
+      "body": [
+        "本周（12月13日至18日），机构调研热情比上周有所降温。根据Wind统计，有161家上市公司接受机构投资者调研，仅约上周一半。单家企业组织的调研机构数量也有所下滑，本周东微半导接待68家机构调研领跑各公司，海伦哲、新和成、亿嘉和等接待约40家机构调研。从调研方向来看，具身智能概念股接待调研机构数量较为集中，企业资本运作动向也受到瞩目。从赚钱效应来看，约半数被调研公司本周实现股价上涨。（证券时报）"
+      ]
+    },
+    {
+      "id": "auto-04fb41b86b",
+      "title": "据悉Waymo游说纽约重启自动驾驶出租车落地计划",
+      "category": "model",
+      "date": "2026-12-19",
+      "time": "10:11",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4118487579594755?f=rss",
+      "featured": false,
+      "tags": [
+        "机器人"
+      ],
+      "summary": "据报道，两名知情人士透露，在美国纽约州州长凯西·霍楚尔撤回允许自动驾驶出租车上路运营的提案近一年后，Waymo一直在与州长办公室及州议员会面，敦促他们重启该计划。",
+      "body": [
+        "据报道，两名知情人士透露，在美国纽约州州长凯西·霍楚尔撤回允许自动驾驶出租车上路运营的提案近一年后，Waymo一直在与州长办公室及州议员会面，敦促他们重启该计划。Waymo是谷歌母公司Alphabet的子公司，已在洛杉矶、凤凰城、旧金山和迈阿密等15个城市运营所谓的自动驾驶出租车，并迫切希望将其引入纽约。（财联社）"
+      ]
+    },
+    {
+      "id": "auto-659c37f555",
+      "title": "TCL：已上线超1万个AI Agent，2026年Token消耗量超过14万亿",
+      "category": "model",
+      "date": "2026-12-19",
+      "time": "10:07",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4118491405848834?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "智能体"
+      ],
+      "summary": "36氪获悉，12月18日，2026TCL全球技术创新大会（TIC2026）在广州举办，TCL华星星智X-Intelligence大模型4.0、格创东智“章鱼智脑”工业智能决策中枢、TCL Solar…",
+      "body": [
+        "36氪获悉，12月18日，2026TCL全球技术创新大会（TIC2026）在广州举办，TCL华星星智X-Intelligence大模型4.0、格创东智“章鱼智脑”工业智能决策中枢、TCL Solar C3 BC光伏组件等创新成果集中亮相。目前，TCL已上线超1万个AI Agent，实现全流程AI渗透率超30%，培养约2000名AI人才，2026年Token消耗量超过14万亿。"
+      ]
+    },
+    {
+      "id": "auto-fc03233f2f",
+      "title": "机器人数据的下一道关：标准与流动",
+      "category": "policy",
+      "date": "2026-12-19",
+      "time": "09:20",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8238446.html",
+      "featured": false,
+      "tags": [
+        "机器人"
+      ],
+      "summary": "把训练数据砍掉四分之三，机器人为什么学得反而更好了？",
+      "body": [
+        "把训练数据砍掉四分之三，机器人为什么学得反而更好了？"
+      ]
+    },
+    {
+      "id": "auto-b3e0c04725",
+      "title": "假如给AI喂上1亿小时的脑电波......",
+      "category": "model",
+      "date": "2026-12-19",
+      "time": "09:00",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4117288954155008?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "智能体",
+        "多模态"
+      ],
+      "summary": "文 | 刘凌果 编辑 | 海若镜 “2030年左右，非侵入式脑机接口将成为我们日常生活的一部分。” 11月24日，亚马逊CTO沃纳·沃格尔斯在个人博客《2027年及未来技术趋势预测》写道。",
+      "body": [
+        "文 | 刘凌果 编辑 | 海若镜 “2030年左右，非侵入式脑机接口将成为我们日常生活的一部分。” 11月24日，亚马逊CTO沃纳·沃格尔斯在个人博客《2027年及未来技术趋势预测》写道。无创、安全、低成本，让非侵入式脑机接口有可能成为普通人的“第一款脑机接口”产品。",
+        "理想中，它有望带来一种近乎无感、又极高效的人机交互新模态。例如，脑控机器狗在地震灾区展开搜寻、意念给Agent派活儿，仅凭想法操控游戏角色等。",
+        "据不完全统计，截至2026年12月中旬，今年国内非侵入式脑机接口公开披露的融资交易额已超40亿元。"
+      ]
+    },
+    {
+      "id": "auto-fdfbbb8553",
+      "title": "Edge AI Daily 早报（12月19日）",
+      "category": "model",
+      "date": "2026-12-19",
+      "time": "08:46",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8246327.html",
+      "featured": false,
+      "tags": [
+        "大模型"
+      ],
+      "summary": "谷歌Gemini Helium全球推送百万Token上下文与并行子代理，主打可预测的单位任务成本；OpenAI推出GPT-Live-1.2全双工实时视频与API；",
+      "body": [
+        "谷歌Gemini Helium全球推送百万Token上下文与并行子代理，主打可预测的单位任务成本；OpenAI推出GPT-Live-1.2全双工实时视频与API；Meta以Muse Realtime Voice开放语音到语音模型，支持任务后台异步委派；xAI以Loop Transformer将Grok竞赛转向有效计算深度；Anthropic Quick Write把Claude嵌入操作系统级输入层，并以1亿美元资助AI生成生物学假说的实验验证。"
+      ]
+    },
+    {
+      "id": "auto-9b63bca981",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "category": "model",
+      "date": "2026-12-19",
+      "time": "07:43",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about A…",
+      "body": [
+        "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him."
+      ]
+    },
     {
       "id": "auto-d8d01c0fc4",
       "title": "大华股份：公司已将DeepSeek能力融入内部办公提效流程",
@@ -5182,217 +5393,6 @@ window.AI_DAILY_DATA = {
       "summary": "The public hearing follows bipartisan calls for Huang to testify about the affair with the suspecte…",
       "body": [
         "The public hearing follows bipartisan calls for Huang to testify about the affair with the suspected Chinese spy."
-      ]
-    },
-    {
-      "id": "auto-ed601c9b84",
-      "title": "AI抛售潮来袭，新兴市场股票势将抹去2026年全部涨幅",
-      "category": "industry",
-      "date": "2026-11-23",
-      "time": "09:46",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4081686973485954?f=rss",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "随着市场对人工智能交易可持续性的担忧不断加剧，抛售潮从美国蔓延至亚洲，新兴市场股票正面临抹去今年全部涨幅的局面。周一，MSCI新兴市场股指下跌1.2%至1404.03点",
-      "body": [
-        "随着市场对人工智能交易可持续性的担忧不断加剧，抛售潮从美国蔓延至亚洲，新兴市场股票正面临抹去今年全部涨幅的局面。周一，MSCI新兴市场股指下跌1.2%至1404.03点，有望创下自2023年以来最长的“八连跌”纪录。上周五，该指数较6月份的高点下跌逾20%，正式进入技术性熊市。（新浪财经）"
-      ]
-    },
-    {
-      "id": "auto-35fded8da3",
-      "title": "How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO",
-      "category": "industry",
-      "date": "2026-11-23",
-      "time": "09:25",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
-      "featured": false,
-      "tags": [
-        "融资"
-      ],
-      "summary": "Three significant backers share what gave them conviction to bet billions on Anthropic.",
-      "body": [
-        "Three significant backers share what gave them conviction to bet billions on Anthropic."
-      ]
-    },
-    {
-      "id": "auto-8dc94b9776",
-      "title": "Edge AI Daily 早报（11月23日）",
-      "category": "industry",
-      "date": "2026-11-23",
-      "time": "08:48",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8214195.html",
-      "featured": false,
-      "tags": [
-        "算力",
-        "融资"
-      ],
-      "summary": "英伟达季度营收1158亿美元、下季指引1300亿美元，市场焦点转向基建支出能否转化为可量化回报；Anthropic完成IPO募资约916亿美元，却背负约9009亿美元算力采购承诺",
-      "body": [
-        "英伟达季度营收1158亿美元、下季指引1300亿美元，市场焦点转向基建支出能否转化为可量化回报；Anthropic完成IPO募资约916亿美元，却背负约9009亿美元算力采购承诺，成本刚性与收入弹性错配待解；甲骨文筹足OpenAI合同资金，阿比林园区进入GPT-6 Astra训练。Anthropic数学家称与Claude提出黎曼猜想证明并经Lean/Mathlib形式化检查。"
-      ]
-    },
-    {
-      "id": "auto-9a7ee6ddd9",
-      "title": "微软AI首席执行官苏莱曼：支持OpenAI提高透明度的倡议",
-      "category": "model",
-      "date": "2026-11-23",
-      "time": "08:47",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4081628288881544?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "安全"
-      ],
-      "summary": "微软人工智能首席执行官穆斯塔法·苏莱曼转发OpenAI首席科学家雅库布·帕乔茨基的文章，表示微软完全支持OpenAI提高透明度的倡议，并将共同分享预训练进展。",
-      "body": [
-        "微软人工智能首席执行官穆斯塔法·苏莱曼转发OpenAI首席科学家雅库布·帕乔茨基的文章，表示微软完全支持OpenAI提高透明度的倡议，并将共同分享预训练进展。苏莱曼透露，经OpenAI许可，微软公布了MAI-2基础模型在OpenAI评估数据集上的对数困惑度为0.819，与GPT-5.6 Sol基础模型处于相近水平。他表示，AI安全与协调应成为行业首要任务，微软承诺推动行业建立共同评估标准和AI发展节奏协调机制。（财联社）"
-      ]
-    },
-    {
-      "id": "auto-6e872533bc",
-      "title": "OpenAI’s chief scientist has thoughts on how to limit AI development",
-      "category": "model",
-      "date": "2026-11-23",
-      "time": "05:14",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "To establish a speed limit on AI development, you need to agree on how to measure speed.",
-      "body": [
-        "To establish a speed limit on AI development, you need to agree on how to measure speed."
-      ]
-    },
-    {
-      "id": "auto-ee2ee4b8b8",
-      "title": "Binding of Isaac developer removes AI music from Repentance Plus",
-      "category": "model",
-      "date": "2026-11-23",
-      "time": "01:25",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "The Binding of Isaac: Repentance Plus has spent the last few days getting review-bombed on Steam af…",
-      "body": [
-        "The Binding of Isaac: Repentance Plus has spent the last few days getting review-bombed on Steam after it was discovered that a particular segment of the game used AI music.",
-        "Reddit user ShweetsStuff discovered the songs used during a Grand Theft Auto-themed section.",
-        "They found several audio files with Suno metadata that pointed back to […]"
-      ]
-    },
-    {
-      "id": "auto-e7efe2348f",
-      "title": "从黄仁勋看AI时代的领导力：为什么有些企业能够实现指数级增长？",
-      "category": "model",
-      "date": "2026-11-22",
-      "time": "22:09",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8214129.html",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "领导者的决策边界仍然比较有限。企业能够走多远，很大程度上取决于领导者本人能够看到多大的范围，以及能不能把个人判断变成组织能力。",
-      "body": [
-        "领导者的决策边界仍然比较有限。企业能够走多远，很大程度上取决于领导者本人能够看到多大的范围，以及能不能把个人判断变成组织能力。"
-      ]
-    },
-    {
-      "id": "auto-6f68fb6fe3",
-      "title": "拆解大厂财报：谁最舍得为AI花钱？",
-      "category": "industry",
-      "date": "2026-11-22",
-      "time": "19:05",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8212870.html",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "算力"
-      ],
-      "summary": "四家大厂的业务线里，算力、模型服务和AI工具已经形成可以辨认的收入模式。",
-      "body": [
-        "四家大厂的业务线里，算力、模型服务和AI工具已经形成可以辨认的收入模式。"
-      ]
-    },
-    {
-      "id": "auto-c257bc775a",
-      "title": "跨境收款之后，中国公司盯上智能体支付的新生意",
-      "category": "model",
-      "date": "2026-11-22",
-      "time": "16:19",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8213773.html",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "中国公司正在通过智能体支付，从赚通道费走向把经营能力捆绑进企业的日常工作流。",
-      "body": [
-        "中国公司正在通过智能体支付，从赚通道费走向把经营能力捆绑进企业的日常工作流。"
-      ]
-    },
-    {
-      "id": "auto-2e969bfb82",
-      "title": "Edge AI Daily 早报（11月22日）",
-      "category": "model",
-      "date": "2026-11-22",
-      "time": "09:06",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8213684.html",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "智能体",
-        "算力"
-      ],
-      "summary": "英伟达同时面临治理追问、加州传票与SEC调查传闻，AI芯片估值经历重估；亚马逊拟以最高75亿美元收购Decart，AWS将LLM缓存推向集群。",
-      "body": [
-        "英伟达同时面临治理追问、加州传票与SEC调查传闻，AI芯片估值经历重估；亚马逊拟以最高75亿美元收购Decart，AWS将LLM缓存推向集群。谷歌调整TPU出货并研究Agent记忆迁移，OpenAI把对抗性蒸馏防护推进API层。Anthropic黎曼猜想主张待验证，IPO定价为模型公司提供估值参照。Meta Muse用户破千万，AI脱衣应用引发参议员质询；特斯拉FSD V15与马斯克上海行受关注；GrapheneOS指控谷歌限制Android开源生态。"
-      ]
-    },
-    {
-      "id": "auto-92e6668dc0",
-      "title": "特锐德、LG抢跑进场，AI抢电抢到气田门口，气电先端走69%份额，真正的账单还在后面",
-      "category": "industry",
-      "date": "2026-11-22",
-      "time": "08:45",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8213639.html",
-      "featured": false,
-      "tags": [
-        "算力"
-      ],
-      "summary": "数据中心抢购稳定电力，重画美国气电定价与电网调峰；国内东数西算调峰账本同步重算，订单兑现待观察。",
-      "body": [
-        "数据中心抢购稳定电力，重画美国气电定价与电网调峰；国内东数西算调峰账本同步重算，订单兑现待观察。"
-      ]
-    },
-    {
-      "id": "auto-d11f7cae25",
-      "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
-      "category": "model",
-      "date": "2026-11-22",
-      "time": "05:37",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Signal is limiting users' ability to take screenshots in both its Android and iOS apps.",
-      "body": [
-        "Signal is limiting users' ability to take screenshots in both its Android and iOS apps."
       ]
     }
   ]
