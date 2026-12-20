@@ -1,8 +1,217 @@
 /* AI 前沿日报 · 数据文件（由 scripts/refresh_news.py 生成，可手工编辑） */
 window.AI_DAILY_DATA = {
-  "updatedAt": "2026-12-19T13:35:39+08:00",
-  "edition": "2026-12-19",
+  "updatedAt": "2026-12-20T13:29:19+08:00",
+  "edition": "2026-12-20",
   "articles": [
+    {
+      "id": "auto-81337464d1",
+      "title": "韩文秀：关注就业结构性矛盾 加强对人工智能就业影响监测应对",
+      "category": "policy",
+      "date": "2026-12-20",
+      "time": "13:05",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4120102555111688?f=rss",
+      "featured": false,
+      "tags": [
+        "政策"
+      ],
+      "summary": "第18届中国经济年会（2026—2027）今天在北京举办。中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示，这次中央经济工作会议将财政、货币、就业三大政策并列",
+      "body": [
+        "第18届中国经济年会（2026—2027）今天在北京举办。中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示，这次中央经济工作会议将财政、货币、就业三大政策并列，充分体现了党中央高度重视解决群众就业问题，我国将充分发挥中小微企业和服务业吸纳就业的重要作用，同时，加强对人工智能就业影响的监测评估和有效应对。韩文秀介绍，明年高校毕业生等劳动力供给刚性增长，而市场招聘需求不足，特别是高质量就业岗位不多，就业结构性矛盾突出，要构建就业友好型发展方式，扩大就业容量，优化就业结构，促进高质量充分就业。要着力稳定高校毕业生、农民工等重点群体就业，加强对人工智能就业影响的监测评估和有效应对。特别是要大力支持中小微企业，大力发展服务业，充分发挥中小微企业和服务业吸纳就业的重要作用。"
+      ]
+    },
+    {
+      "id": "auto-26563ed1f2",
+      "title": "OpenAI论文声称证明BSD猜想核心命题，覆盖所有秩情形",
+      "category": "model",
+      "date": "2026-12-20",
+      "time": "12:58",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4120096536006918?f=rss",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "当地时间12月19日，OpenAI将一篇关于伯奇–斯温纳顿-戴尔猜想（BSD猜想）的修订版论文合并至其主代码库，论文篇幅由893页增至896页。",
+      "body": [
+        "当地时间12月19日，OpenAI将一篇关于伯奇–斯温纳顿-戴尔猜想（BSD猜想）的修订版论文合并至其主代码库，论文篇幅由893页增至896页。该猜想是克莱数学研究所设立的七大千禧年大奖难题之一，奖金为每题100万美元。论文声称证明了该猜想的核心秩等式，即有理数域上椭圆曲线的有理点群秩等于其L函数在1处的零点阶数，并将这一结论推广至所有秩。目前，该证明仍需数学界独立审查和验证。（界面新闻）"
+      ]
+    },
+    {
+      "id": "auto-619bbd51a4",
+      "title": "苹果CEO称AI应以人为中心，帮助用户拓展创造力",
+      "category": "model",
+      "date": "2026-12-20",
+      "time": "12:57",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4120095452680448?f=rss",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "当地时间12月15日，苹果CEO约翰·特努斯（John Ternus）在接受采访时表示，苹果将坚持以人为中心的AI发展理念，将人工智能视为能够持续扩展的技术和能力，帮助人们开展创作",
+      "body": [
+        "当地时间12月15日，苹果CEO约翰·特努斯（John Ternus）在接受采访时表示，苹果将坚持以人为中心的AI发展理念，将人工智能视为能够持续扩展的技术和能力，帮助人们开展创作，而非取代人的创造力。他举例称，在德国访问期间，苹果团队走访了一家建筑事务所，一名员工利用编程开发了多款应用，以改善工作流程。此外，摄影师、设计师等创意工作者也开始借助AI掌握新的技能，完成过去难以实现的工作。特努斯表示，创作者的作品、艺术和设计仍是核心，AI则作为额外工具赋能创作。（界面新闻）"
+      ]
+    },
+    {
+      "id": "auto-e6d6313972",
+      "title": "卖算力的地平线，开始反思算力崇拜了",
+      "category": "industry",
+      "date": "2026-12-20",
+      "time": "11:15",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8246814.html",
+      "featured": false,
+      "tags": [
+        "算力"
+      ],
+      "summary": "地平线宣布调整芯片算力标注口径，在反思行业过度营销的同时，余凯正试图寻找新的评价标准。",
+      "body": [
+        "地平线宣布调整芯片算力标注口径，在反思行业过度营销的同时，余凯正试图寻找新的评价标准。"
+      ]
+    },
+    {
+      "id": "auto-4d46f724c6",
+      "title": "机构：中国AI核心产业规模将达2.1万亿元",
+      "category": "model",
+      "date": "2026-12-20",
+      "time": "09:11",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4119873021071363?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "智能体",
+        "机器人"
+      ],
+      "summary": "赛迪顾问预计，2027年，中国人工智能核心产业规模将达到2.1万亿元左右，增长的来源发生置换。白润轩预计，增速最快的板块集中在大模型服务、智能体应用与具身智能整机及服务",
+      "body": [
+        "赛迪顾问预计，2027年，中国人工智能核心产业规模将达到2.1万亿元左右，增长的来源发生置换。白润轩预计，增速最快的板块集中在大模型服务、智能体应用与具身智能整机及服务，三者在核心产业结构中的占比合计接近一半，具身智能整机及服务从样机进入批量出货。其中大模型服务占24%、行业软件与解决方案占20%、智能体应用占12%、具身智能整机及服务占10%。产业向头部集中也在加快。白润轩表示，预计2027年，通用大模型市场将形成寡头主导的格局，缺乏场景支撑的模型公司转向行业模型或退出市场，中间层模型公司成建制退出或被并购的情况预计将首次出现。（新浪财经）"
+      ]
+    },
+    {
+      "id": "auto-76b07bad54",
+      "title": "Edge AI Daily 早报（12月20日）",
+      "category": "industry",
+      "date": "2026-12-20",
+      "time": "09:11",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8246828.html",
+      "featured": false,
+      "tags": [
+        "算力",
+        "政策",
+        "安全"
+      ],
+      "summary": "美国芯片管制延伸至远程算力核验，合规决定GPU商用。英伟达对华H20/H200许可未转化为收入，45亿美元费用与6000万美元营收反差显著。Anthropic自用约80%算力并以股权锁定人才。",
+      "body": [
+        "美国芯片管制延伸至远程算力核验，合规决定GPU商用。英伟达对华H20/H200许可未转化为收入，45亿美元费用与6000万美元营收反差显著。Anthropic自用约80%算力并以股权锁定人才。PJM警告数据中心接入限制，亚马逊推960兆瓦SMR核电。OpenAI安全汇报线回调，Codex研究决策增16倍、监督识别率不足，GPT-Live-1.2进入实时视频协作。谷歌AI摘要关闭权争议与Alphabet自由现金流转负。"
+      ]
+    },
+    {
+      "id": "auto-cf61592d9f",
+      "title": "近一周76只个股获机构调研 机器人概念股、千亿市值AI硬件龙头均获调研",
+      "category": "model",
+      "date": "2026-12-20",
+      "time": "08:50",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4119851931963392?f=rss",
+      "featured": false,
+      "tags": [
+        "机器人"
+      ],
+      "summary": "近一周（12月12日至18日），有76只个股获机构调研，其中20股获得10家及以上机构调研。东微半导获调研的机构数量最多，有68家机构参与调研，包括23家证券公司、16家基金、5家保险机构等。",
+      "body": [
+        "近一周（12月12日至18日），有76只个股获机构调研，其中20股获得10家及以上机构调研。东微半导获调研的机构数量最多，有68家机构参与调研，包括23家证券公司、16家基金、5家保险机构等。海伦哲、欧克科技、亿道信息等机器人概念股近期均获得机构调研。值得一提的是，天孚通信、沪电股份、深南电路等3只千亿市值AI硬件龙头近期均获得机构调研。（证券时报）"
+      ]
+    },
+    {
+      "id": "auto-71c52495a3",
+      "title": "美国在线券商罗宾汉将智能体交易功能接入ChatGPT、Grok等平台",
+      "category": "model",
+      "date": "2026-12-20",
+      "time": "08:28",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4119830466810118?f=rss",
+      "featured": false,
+      "tags": [
+        "智能体"
+      ],
+      "summary": "当地时间12月17日，美国在线券商罗宾汉（Robinhood）宣布推出智能体交易服务，用户可通过其Muse连接器及ChatGPT、Grok Bot插件，将AI智能体接入罗宾汉交易MCP服务器",
+      "body": [
+        "当地时间12月17日，美国在线券商罗宾汉（Robinhood）宣布推出智能体交易服务，用户可通过其Muse连接器及ChatGPT、Grok Bot插件，将AI智能体接入罗宾汉交易MCP服务器，用于资产研究、投资组合分析及提出或执行交易。通过Muse和ChatGPT进行的智能体交易目前均需人工批准，Grok用户则可自行选择是否启用人工审批。罗宾汉称，自今年5月推出相关服务以来，已有超过25万名客户开设智能体交易账户，智能体每日工具调用量超过1亿次。（界面）"
+      ]
+    },
+    {
+      "id": "auto-fe09816eca",
+      "title": "Claude iOS应用部分用户无法通过苹果账号登录",
+      "category": "model",
+      "date": "2026-12-20",
+      "time": "08:25",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4119827992924161?f=rss",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "当地时间12月19日，Claude状态页面显示，其iOS应用的“通过Apple登录”功能出现故障，导致部分用户登录失败。目前Anthropic仍在调查此问题，并表示多次尝试通常可以成功。",
+      "body": [
+        "当地时间12月19日，Claude状态页面显示，其iOS应用的“通过Apple登录”功能出现故障，导致部分用户登录失败。目前Anthropic仍在调查此问题，并表示多次尝试通常可以成功。通过浏览器访问claude.ai并使用Apple账号登录不受影响。（财联社）"
+      ]
+    },
+    {
+      "id": "auto-263563d631",
+      "title": "The year AI got better, and the backlash got worse",
+      "category": "model",
+      "date": "2026-12-20",
+      "time": "08:06",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "featured": false,
+      "tags": [
+        "智能体"
+      ],
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig in…",
+      "body": [
+        "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it.",
+        "This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]"
+      ]
+    },
+    {
+      "id": "auto-943c9d269c",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "category": "model",
+      "date": "2026-12-20",
+      "time": "04:43",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of…",
+      "body": [
+        "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”"
+      ]
+    },
+    {
+      "id": "auto-eb1e0ba92d",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "category": "model",
+      "date": "2026-12-20",
+      "time": "04:05",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "body": [
+        "Anthropic said, \"We expect this approach to be unpopular.\""
+      ]
+    },
     {
       "id": "auto-f921ef654c",
       "title": "韩国将把AI补贴与用户数量挂钩，三家企业角逐市场份额",
@@ -5180,219 +5389,6 @@ window.AI_DAILY_DATA = {
       "summary": "The British cyber agency says that \"building strong foundations has never mattered more\" as AI hack…",
       "body": [
         "The British cyber agency says that \"building strong foundations has never mattered more\" as AI hacking tools rely on exploiting simple security flaws."
-      ]
-    },
-    {
-      "id": "auto-17a2a2d150",
-      "title": "三成门店暴毙，“酸奶贵族”靠AI续命？",
-      "category": "model",
-      "date": "2026-11-24",
-      "time": "09:20",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8215060.html",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "千店目标落空，Blueglass靠新科技能续命多久？",
-      "body": [
-        "千店目标落空，Blueglass靠新科技能续命多久？"
-      ]
-    },
-    {
-      "id": "auto-372180b684",
-      "title": "Edge AI Daily 早报（11月24日）",
-      "category": "model",
-      "date": "2026-11-24",
-      "time": "08:54",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8215144.html",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "智能体",
-        "算力"
-      ],
-      "summary": "本期核心情报由三条主线构成。其一，英伟达董事会于11月23日一致恢复黄仁勋总裁、CEO及董事职务，股价日内大涨逾30%、纳指与标普同步反弹，特朗普公开背书称不构成国家安全风险；",
-      "body": [
-        "本期核心情报由三条主线构成。其一，英伟达董事会于11月23日一致恢复黄仁勋总裁、CEO及董事职务，股价日内大涨逾30%、纳指与标普同步反弹，特朗普公开背书称不构成国家安全风险；公司同步设立国家安全与出口管制监督委员会并启动首席合规官招聘，但独立调查、国会12月3日听证及Megaspeed实体清单风险未消，涨势被定性为治理溢价修复而非业绩验证，AI芯片出口管制正由货物流向转向远程算力访问与终端用户识别。其二，谷歌DeepMind与量子AI以Gemini 4智能体协同搜索、Lean验证重写量子算法，聚变与光化学模拟获优化但未及商业化；谷歌同时将Drive、Wallet、Gemini接入搜索AI Mode，搜索竞争焦点转向生态数据关系。其三，模型经济学加速转向：OpenAI以困惑度、交叉熵为能力与安全共同尺度并倡议行业限速，甲骨文完成OpenAI合同融资，Anthropic千亿募资对应约9000亿算力承诺、债券大概率落于BB区间，Arm续约至2033年锚定软银AI底座，马斯克警告明年算力投入或面临数千亿营运资金缺口。开源侧，记忆张量联合英伟达开源554B记忆原生模型MemT-1.0-Pro，Thinking Machines发布26.4B循环Transformer模型Inkling 2 Mini，开放模型竞争由参数规模转向有效计算与部署效率。"
-      ]
-    },
-    {
-      "id": "auto-a4e25b517e",
-      "title": "【钛晨报】英伟达董事会一致同意恢复黄仁勋CEO职务；荣耀CEO李健：荣耀阔折叠明年3月发布｜独家；中汽协：1-10月，销量排名前十位的MPV生产企业共销售64.8万辆",
-      "category": "model",
-      "date": "2026-11-24",
-      "time": "07:20",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8215026.html",
-      "featured": false,
-      "tags": [
-        "智能体",
-        "政策",
-        "融资"
-      ],
-      "summary": "蚂蚁阿福App新版发布，蚂蚁阿福医生版上线“循证金标准”UpToDate；亚马逊将支付75亿美元获取人工智能初创公司Decart的技术；微软AI首席执行官苏莱曼：支持OpenAI提高透明度的倡议；",
-      "body": [
-        "蚂蚁阿福App新版发布，蚂蚁阿福医生版上线“循证金标准”UpToDate；亚马逊将支付75亿美元获取人工智能初创公司Decart的技术；微软AI首席执行官苏莱曼：支持OpenAI提高透明度的倡议；四部门：鼓励发展适合养老场景的人工智能体、服务机器人、智能穿戴设备、外骨骼等新产品；人社部：非法骗取社保基金支出或者社保待遇，拟处骗取金额2倍以上5倍以下的罚款；市场监管总局发布《婴幼儿辅助食品生产许可审查细则（2026版）》；“固态锂电池标准项目组”将成立，正式编制《固态锂离子电池和电池组安全技术规范》；中国牵头的摩托车及轻便摩托车信息与服务国际标准正式立项；监管明确两融调整要求，违约处置要稳妥审慎；中金所增加10年期国债期货合约可交割国债；深交所首批主动ETF平稳上市，引入180亿元增量资金；首批主动ETF在沪深交易所上市；乘联分会秘书长崔东树：2026年动力电池市场竞争趋向多元化"
-      ]
-    },
-    {
-      "id": "auto-50fc913d11",
-      "title": "Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes",
-      "category": "model",
-      "date": "2026-11-24",
-      "time": "06:05",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "As AI-generated code piles up, Anthropic's new developer tools aim to eliminate another bottleneck…",
-      "body": [
-        "As AI-generated code piles up, Anthropic's new developer tools aim to eliminate another bottleneck by letting agents handle routine approvals."
-      ]
-    },
-    {
-      "id": "auto-104e82dc9a",
-      "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-      "category": "industry",
-      "date": "2026-11-24",
-      "time": "06:02",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "Think you know where the market is headed? A startup called Supertake lets you put money behind you…",
-      "body": [
-        "Think you know where the market is headed?",
-        "A startup called Supertake lets you put money behind your ideas without having to pick the stocks yourself."
-      ]
-    },
-    {
-      "id": "auto-bf60588e73",
-      "title": "Elon Musk and others rejoice as Jensen Huang is reinstated at Nvidia amid scandal",
-      "category": "model",
-      "date": "2026-11-24",
-      "time": "05:47",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/23/elon-musk-and-others-rejoice-as-jensen-huang-is-reinstated-at-nvidia-amid-scandal/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "\"The mistake has been corrected,\" Elon Musk chimed in.",
-      "body": [
-        "\"The mistake has been corrected,\" Elon Musk chimed in."
-      ]
-    },
-    {
-      "id": "auto-0f4581ae6a",
-      "title": "AI data centers throw another wrench into chaotic UN climate talks",
-      "category": "industry",
-      "date": "2026-11-24",
-      "time": "05:09",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "The clean energy revolution hinges on electrifying the entire global economy just as power-hungry d…",
-      "body": [
-        "The clean energy revolution hinges on electrifying the entire global economy just as power-hungry data centers are surging.",
-        "It's a challenge delegates from all over the world had to grapple with during the United Nations climate conference, called COP31, that came to a chaotic and unsatisfying close in Antalya, Turkey, on Sunday."
-      ]
-    },
-    {
-      "id": "auto-8212d4d965",
-      "title": "Nvidia employees greet Jensen Huang like a hero as he returns to company’s HQ",
-      "category": "model",
-      "date": "2026-11-24",
-      "time": "04:38",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/23/nvidia-employees-greet-jensen-huang-like-a-hero-as-he-returns-to-companys-hq/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "\"I'm going to be a better CEO the second time around,\" Huang told employees.",
-      "body": [
-        "\"I'm going to be a better CEO the second time around,\" Huang told employees."
-      ]
-    },
-    {
-      "id": "auto-bfe0e89135",
-      "title": "How Jensen Huang ended up as Nvidia CEO again",
-      "category": "model",
-      "date": "2026-11-24",
-      "time": "04:38",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1040428/nvidia-jensen-huang-ceo-return",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "The Jensen Huang era of Nvidia nearly came to an end this month.",
-      "body": [
-        "The Jensen Huang era of Nvidia nearly came to an end this month.",
-        "Huang, who three decades ago cofounded what's come to be considered one of the most important companies in AI, resigned from his role on November 12th over mounting scrutiny around his alleged affairs.",
-        "Huang admitted he had been \"unfaithful\" to his wife […]"
-      ]
-    },
-    {
-      "id": "auto-d0ae482dbe",
-      "title": "Google Search’s AI Mode can now tap into Drive and Wallet for more personalized responses",
-      "category": "model",
-      "date": "2026-11-24",
-      "time": "03:14",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "By bringing Personal Intelligence in AI Mode to Drive, Wallet, and the Gemini app, Google is levera…",
-      "body": [
-        "By bringing Personal Intelligence in AI Mode to Drive, Wallet, and the Gemini app, Google is leveraging the wealth of user data that's already within its ecosystem"
-      ]
-    },
-    {
-      "id": "auto-5cfbb472fc",
-      "title": "Nothing’s upcoming Ear Note is a pair of earbuds with AI transcription",
-      "category": "model",
-      "date": "2026-11-24",
-      "time": "03:04",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/gadgets/1040357/nothing-ear-note-earbuds-ai-recording",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Nothing's new AI device is the Ear Note, a set of earbuds and their microphone-equipped charging ca…",
-      "body": [
-        "Nothing's new AI device is the Ear Note, a set of earbuds and their microphone-equipped charging case that can record and transcribe conversations, with a connected app to manage the recordings, transcriptions and AI-generated summaries, similar to Apple's new Watch feature and devices like Amazon's Bee wearable.",
-        "Nothing CEO Carl Pei demonstrated the new device […]"
-      ]
-    },
-    {
-      "id": "auto-5369c477c4",
-      "title": "Jensen Huang scheduled to testify next week in Senate following reinstatement as Nvidia CEO",
-      "category": "model",
-      "date": "2026-11-24",
-      "time": "02:12",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/23/jensen-huang-scheduled-to-testify-next-week-in-senate-following-reinstatement-as-nvidia-ceo/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "The public hearing follows bipartisan calls for Huang to testify about the affair with the suspecte…",
-      "body": [
-        "The public hearing follows bipartisan calls for Huang to testify about the affair with the suspected Chinese spy."
       ]
     }
   ]
