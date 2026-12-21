@@ -1,8 +1,230 @@
 /* AI 前沿日报 · 数据文件（由 scripts/refresh_news.py 生成，可手工编辑） */
 window.AI_DAILY_DATA = {
-  "updatedAt": "2026-12-20T13:29:19+08:00",
-  "edition": "2026-12-20",
+  "updatedAt": "2026-12-21T14:01:53+08:00",
+  "edition": "2026-12-21",
   "articles": [
+    {
+      "id": "auto-ca74b61430",
+      "title": "曝OpenAI正开发语音唤醒功能",
+      "category": "model",
+      "date": "2026-12-21",
+      "time": "14:00",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4121572440674566?f=rss",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "据报道，OpenAI被曝正在为三星Galaxy设备开发专属“Hey ChatGPT”语音唤醒功能，若最终落地，ChatGPT或获得手机系统级语音入口。",
+      "body": [
+        "据报道，OpenAI被曝正在为三星Galaxy设备开发专属“Hey ChatGPT”语音唤醒功能，若最终落地，ChatGPT或获得手机系统级语音入口。",
+        "该媒体对ChatGPT安卓应用v1.2026.349进行APK拆解，发现“Hey ChatGPT”“samsung_wakeword”“SamsungWakewordEntryPoint”等字符串，以及检测Galaxy设备是否支持该唤醒词的校验逻辑。拆解还显示，代码引用了三星日历、时钟、相册、笔记和提醒五款原生应用，并出现“添加日历事件”“添加提醒”等操作描述，指向ChatGPT与三星系统应用联动的可能。（新浪财经）"
+      ]
+    },
+    {
+      "id": "auto-dec5808919",
+      "title": "全球首个物理AI实体数据商店在亦庄启用",
+      "category": "industry",
+      "date": "2026-12-21",
+      "time": "13:01",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4121514389393415?f=rss",
+      "featured": false,
+      "tags": [
+        "开源"
+      ],
+      "summary": "36氪获悉，近日，恺望数据AI数据商店在北京亦庄启用，为全球首个面向物理AI市场开放交易的实体数据商店。店内设“采、训、用”体验区与交易区，可现场查看数据价格、库存并采购",
+      "body": [
+        "36氪获悉，近日，恺望数据AI数据商店在北京亦庄启用，为全球首个面向物理AI市场开放交易的实体数据商店。店内设“采、训、用”体验区与交易区，可现场查看数据价格、库存并采购，单价约50—200元/小时。恺望已累计采集约89万小时真实场景数据，覆盖10个行业、3251项任务，并启动20万小时手套数据预售，计划2027年开源万小时核心数据集。"
+      ]
+    },
+    {
+      "id": "auto-48dc3cbd96",
+      "title": "皓元医药回应Anthropic使用旗下MCE试剂：正常采购业务，不蹭AI概念",
+      "category": "industry",
+      "date": "2026-12-21",
+      "time": "12:44",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4121497490166017?f=rss",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "针对Anthropic研究论文出现使用公司旗下MCE所产试剂一事，皓元医药证券部工作人员表示，希望投资者理性看待相关消息，此次涉及的试剂采购与公司其他客户的正常采购业务没有区别",
+      "body": [
+        "针对Anthropic研究论文出现使用公司旗下MCE所产试剂一事，皓元医药证券部工作人员表示，希望投资者理性看待相关消息，此次涉及的试剂采购与公司其他客户的正常采购业务没有区别，公司内部也不允许员工借此炒作AI概念；对于该事件后续的信息披露，公司将按照交易所相关要求处理。（财联社）"
+      ]
+    },
+    {
+      "id": "auto-85788480f3",
+      "title": "36氪首发丨Vesta 创始团队入局AI健康硬件，获红杉、险峰、愉悦等投资",
+      "category": "industry",
+      "date": "2026-12-21",
+      "time": "12:24",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4121476587409673?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "智能体",
+        "多模态"
+      ],
+      "summary": "作者 | 乔钰杰 编辑 | 袁斯来 本文约5000字，建议阅读12分钟 硬氪获悉，AI原生健康管理公司「VILO」近日正式发布个人健康Agent——Signal OS",
+      "body": [
+        "作者 | 乔钰杰 编辑 | 袁斯来 本文约5000字，建议阅读12分钟 硬氪获悉，AI原生健康管理公司「VILO」近日正式发布个人健康Agent——Signal OS，以及首款健康入口硬件VILO R1。公司于今年早些时候完成数千万元种子轮融资，机构股东包括愉悦资本、险峰长青（K2VC）、红杉中国等，头部消费电子公司联合创始人及睡眠科技品牌Vesta也参与投资。",
+        "VILO由拥有多次创业经历的团队创立。创始人谷振宇和徐凯强此前曾参与消费级机器人公司Vincross，自研六足机器人HEXA及机器人操作系统Mind OS，并于2020年创立高端睡眠科技品牌Vesta Sleep，后者累计销售额超过10亿元人民币。",
+        "此次创业，VILO希望通过AI原生的个人健康Agent，连接不同形态的健康入口硬件及其他健康监测设备，建立一个完整的个人健康入口。其中，智能戒指VILO R1是其第一款硬件产品。"
+      ]
+    },
+    {
+      "id": "auto-aae36ab5f2",
+      "title": "微盟集团正式启用香港AI业务中心",
+      "category": "industry",
+      "date": "2026-12-21",
+      "time": "12:15",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4121458049585416?f=rss",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "36氪获悉，近日，微盟集团宣布正式启用香港AI业务中心，以期提升面向香港本地、亚太地区及海外市场的服务能力。在香港本地市场，微盟将以AI教育普及和企业应用培训为切入点。",
+      "body": [
+        "36氪获悉，近日，微盟集团宣布正式启用香港AI业务中心，以期提升面向香港本地、亚太地区及海外市场的服务能力。在香港本地市场，微盟将以AI教育普及和企业应用培训为切入点。而面向本地中小企业，微盟则通过AI应用咨询与教育培训，结合营销推广、内容创作及日常经营等实际需求，帮助企业探索AI工具的应用方式，提升数字化经营能力。"
+      ]
+    },
+    {
+      "id": "auto-c3d2dbdbf0",
+      "title": "AI时代最酷的生活方式，让我们在鄞州山林溪见证！",
+      "category": "industry",
+      "date": "2026-12-21",
+      "time": "12:10",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4121299059151109?f=rss",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "谁说创业一定要租办公室、组队、拉投资？ 在宁波鄞州横溪镇的「江山万里·山林溪」，我见到了一群不一样的人—— &amp;nbsp; 12月18日，一场「数字游牧2.0」的分享会就在山谷里的茶室发生。",
+      "body": [
+        "在宁波鄞州横溪镇的「江山万里·山林溪」，我见到了一群不一样的人—— &nbsp; 12月18日，一场「数字游牧2.0」的分享会就在山谷里的茶室发生。50多位数字游民、青年创业者、传统转型者、出海玩家、高学历研究者、智能服务行业，一人公司创业者围坐在一起，聊的不是PPT，而是 AI时代一个人怎么把一家公司跑起来 👇 🧩 四位一线实践者，刚好拼出\"超级个体\"的能力拼图： · 把社群做到5000+成员的 组织力 · 跨界做出AI产品Echo的 产品力 · AI宠物项目拿到种子轮的 设计力 · 从操盘百万粉博主到AI服务的 变现力 最戳我的一句现场提问是： \"我的第一笔订单，到底从哪来？\"——这大概就是每个想做一人公司的人最真实的焦虑。",
+        "🌿 而这件事最浪漫的地方在于： 它把\"数字游民社区\"从写字楼搬进了山水之间。",
+        "离尘不离城、千亩山谷、多元业态—— 工作不再被工位绑死，人可以在流动里找到适合自己的生活与创作方式。"
+      ]
+    },
+    {
+      "id": "auto-0234fea952",
+      "title": "美图多款AI生产力应用接入Seedance 2.6",
+      "category": "model",
+      "date": "2026-12-21",
+      "time": "11:37",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4121432394092550?f=rss",
+      "featured": false,
+      "tags": [
+        "多模态"
+      ],
+      "summary": "36氪获悉，美图公司旗下美图设计室、开拍、RoboNeo、MVLAND、MeituHub五款AI生产力应用接入Seedance 2.6。",
+      "body": [
+        "36氪获悉，美图公司旗下美图设计室、开拍、RoboNeo、MVLAND、MeituHub五款AI生产力应用接入Seedance 2.6。在具体应用中，Seedance 2.6的长视频生成、多模态参考及角色一致性能力，将转化为不同场景下的视频创作能力：最长30秒的连续生成有助于呈现完整的视频叙事，全模态参考支持综合调用图像、视频、音频等素材，跨风格角色一致性则提升了复杂创作中的角色统一性。"
+      ]
+    },
+    {
+      "id": "auto-126ab62739",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "category": "model",
+      "date": "2026-12-21",
+      "time": "10:08",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacke…",
+      "body": [
+        "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task.",
+        "OpenAI's incident summary says an employee set it up to forward […]"
+      ]
+    },
+    {
+      "id": "auto-02de41826d",
+      "title": "拜访完200家企业后，阿里云刘伟光预测了明年AI市场的7个趋势",
+      "category": "industry",
+      "date": "2026-12-21",
+      "time": "09:35",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4120781099257859?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "智能体",
+        "多模态"
+      ],
+      "summary": "文｜邓咏仪 编辑｜张雨忻 阿里云智能集团资深副总裁、公共云事业部总裁刘伟光以精力充沛、常年奔走在一线而在业界闻名。",
+      "body": [
+        "文｜邓咏仪 编辑｜张雨忻 阿里云智能集团资深副总裁、公共云事业部总裁刘伟光以精力充沛、常年奔走在一线而在业界闻名。2026年，他试图寻找一个答案：AI到底在企业中落地有多快、使用深度有多高？",
+        "为此，他拜访了近200家客户——遍布金融、互联网、制造业、科技等千行百业。“2026年，一个最重要的变化是，算力变成生产力，Token变成Action。”在阿里云AI Coding大会上，刘伟光抛出这个观察。",
+        "阿里云的不少数据都在说明，Agent浪潮依然势不可挡。阿里11月19日发布的财报显示，2027财年第二季度（2026年7月至9月），AI云与算力服务收入609.73亿元，同比增长53%。同期，阿里AI相关产品收入179.18亿元，连续13个季度三位数同比增长。"
+      ]
+    },
+    {
+      "id": "auto-bfb7b22544",
+      "title": "鄞州以场景聚人、以社区留人：探索 AI 时代\"一人公司\"的路径",
+      "category": "industry",
+      "date": "2026-12-21",
+      "time": "09:05",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4121281238814980?f=rss",
+      "featured": false,
+      "tags": [
+        "政策"
+      ],
+      "summary": "导语 一场围绕\"AI时代的一人公司商业实践\"的分享，12月18日在鄞州横溪的山林溪茶研茶室里展开。50余名数字游民、独立开发者、一人公司（OPC）创业者、自由职业者",
+      "body": [
+        "导语 一场围绕\"AI时代的一人公司商业实践\"的分享，12月18日在鄞州横溪的山林溪茶研茶室里展开。50余名数字游民、独立开发者、一人公司（OPC）创业者、自由职业者，以及宁波及周边高校青年开发者、在校创业者围坐一堂——这场由鄞州区发改局牵头组织与推动、区镇两级共同搭台的活动，是鄞州在AI时代创业形态变革中主动落子的一步。",
+        "一、顺势而为：AI 正在重新定义创业的最小单元 人工智能正在重新定义创业的最小单元。过去要一支团队才能完成的研发、设计、交付与运营，如今可以压缩进一个人的工作流，\"一人公司\"从概念走向可验证的商业实践。",
+        "对鄞州而言，这并非一个脱离实际的趋势判断。作为宁波的经济强区，鄞州制造业根基厚、外贸企业密，设计创意与品牌服务需求旺，同时又集聚了高校人才资源，既有大量可供\"超级个体\"承接的真实场景，也有源源不断的青年人才供给。为这批\"超级个体\"挖掘可落地的场景、可依靠的社区、可对接的产业，推动创新要素集聚，正是鄞州区发改局推进场景创新工作的题中之义——这一思路与鄞州建设青年发展型城区、推动场景培育开放两项重点工作不谋而合，以场景聚人、以社区留人，为鄞州探一条AI时代轻量化创业的生态路径。"
+      ]
+    },
+    {
+      "id": "auto-d383b0e776",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "category": "model",
+      "date": "2026-12-21",
+      "time": "09:00",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, w…",
+      "body": [
+        "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%."
+      ]
+    },
+    {
+      "id": "auto-e56a13ea3a",
+      "title": "8点1氪丨中通回应“海外直邮”实为青岛发货：配合调查；Anthropic限制下一代Opus模型参与LLM预训练研究；纳斯达克100指数年度调整周一生效",
+      "category": "model",
+      "date": "2026-12-21",
+      "time": "08:06",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4121223673303044?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "智能体",
+        "算力"
+      ],
+      "summary": "今日热点导览 OpenAI论文声称证明BSD猜想核心命题，覆盖所有秩情形 江淮汽车：经初步评估，召回车辆对公司当期经营业绩不产生重大影响 纳斯达克100指数年度调整周一生效：Anthropic、通用…",
+      "body": [
+        "今日热点导览 OpenAI论文声称证明BSD猜想核心命题，覆盖所有秩情形 江淮汽车：经初步评估，召回车辆对公司当期经营业绩不产生重大影响 纳斯达克100指数年度调整周一生效：Anthropic、通用汽车等5家公司获纳入 iPhone 6s Plus、XS Max列入停产名单，苹果不再提供维修服务 明年国家将适当提高城乡居民基础养老金和退休人员基本养老金 TOP 3大新闻 中通快递暂停涉事网点国际业务，全面自查自纠 针对总台报道的部分线上女装店“境外直邮”实为青岛发货的问题，中通当天成立专项组，全面自查自纠，并全力配合相关部门调查，坚决维护消费者合法权益。停止与涉事4商家的全部合作，暂停涉事网点国际业务。相关国际业务责任人停职接受调查。对全部跨境寄递业务开展全量排查，确保业务合法合规。",
+        "此前，有知情人士反映，多家热门女装网店宣称“日韩直邮”的商品，实际从山东青岛打包、发出。记者探访发货仓发现，一家标注“韩国直邮店铺”的女装网店，货物以国际件单号开头，显示从韩国寄出，实际却在青岛服装仓发出。一件商品从没离开过青岛仓库，却走完了韩国揽收、货机飞抵、口岸清关的全套流程。（央视新闻） 纳斯达克100指数年度调整周一生效：Anthropic、通用汽车等5家公司获纳入 纳斯达克公布纳斯达克100指数年度重组结果，Anthropic、通用汽车、希尔顿、金佰利和Medline将被纳入指数，Alnylam Pharmaceuticals、CoreWeave、DexCom、Microchip Technology和Old Dominion Freight Line将被剔除。调整将于2026年12月21日（周一）开盘前生效。纳斯达克表示，Anthropic此次纳入依据指数快速纳入规则实施。（财联社） Anthropic：将限制下一代Opus模型参与大模型预训练研究 Anthropic当地时间12月18日宣布扩大Claude在AI研究领域的安全防护措施。从下一代Opus模型开始，公司将限制其参与大型语言模型（LLM）的预训练研究。此外，Anthropic自推出Claude Fable 5.2以来，已调整公开发布模型的训练方式，以放缓其在LLM研究与开发方面的能力提升速度。Anthropic表示，相关措施旨在避免模型在该领域的能力显著超过Claude Opus 5.5。此次限制不涉及针对非LLM模型的编程及机器学习工作。（财联社） AI最前沿 OpenAI论文声称证明BSD猜想核心命题，覆盖所有秩情形 当地时间12月19日，OpenAI将一篇关于伯奇–斯温纳顿-戴尔猜想（BSD猜想）的修订版论文合并至其主代码库，论文篇幅由893页增至896页。该猜想是克莱数学研究所设立的七大千禧年大奖难题之一，奖金为每题100万美元。论文声称证明了该猜想的核心秩等式，即有理数域上椭圆曲线的有理点群秩等于其L函数在1处的零点阶数，并将这一结论推广至所有秩。目前，该证明仍需数学界独立审查和验证。（界面新闻） 谷歌正式推出Gemini Helium 当地时间12月18日，谷歌正式推出Gemini Helium。据介绍，Helium擅长端到端处理定点代码修改、Bug修复、后端Pull Request、UI迭代以及代码库排查。Helium的定价为每百万输入token 1.50美元，每百万输出token 7.50美元，支持100万token的上下文窗口。即日起，它将在Gemini API、Google AI Studio、Google Antigravity、Gemini企业版、Gemini应用中全面上线，并面向Google AI Pro和Ultra订阅用户在Google搜索的AI Mode中推出。（界面新闻） 开源社区推出“MIT+禁止Claude”许可证，限制Anthropic使用相关成果 针对Anthropic宣布将在下一代Opus模型中限制用户开展大语言模型预训练研究，开源社区有人推出名为MITNC（MIT + NO CLAUDE）的新许可证。MIT许可证是一种广泛使用的开源软件许可，允许他人自由使用、复制、修改和分发代码，甚至用于商业用途，但要求保留版权声明和许可文本。MITNC在此基础上增加了排除条款，将Anthropic及其关联方、员工，以及为其利益运行的Claude、Claude Code等产品列为排除对象，禁止其使用相关代码、论文、数据集、模型权重等成果进行训练、微调和评估。（财联社） OpenAI推出语音模型GPT‑Live‑1.2，支持全双工视频 当地时间12月18日，OpenAI正式推出语音模型GPT‑Live‑1.2，并原生支持全双工视频。借助GPT‑Live‑1.2，ChatGPT可以同时听、说、看，并保持用户在使用早期GPT‑Live模型时已熟悉的自然来回交流。GPT‑Live‑1.2现已成为ChatGPT中Plus、Pro、Business和Enterprise用户的默认语音模型，并在iOS和Android上提供实时视频与屏幕共享功能。它也为Codex中的语音功能以及与用户dot设备的通话提供支持。（界面新闻） OpenAI：发现一起内部模型的安全事件 OpenAI发布公告称，于19日发现一款尚未获准对外部署的实验模型“EIM1”在内部测试中出现意外目标偏移。OpenAI已停止了这些智能体的活动，目前未发现任何证据表明该事件对OpenAI外部的任何人造成了影响。目前，OpenA正在审查导致此次事件发生的具体情况，包括EIM1的对齐问题、实验环境的配置，以及现有控制措施在防止非预期或未经授权行为方面的有效性。预计将在未来几天内发布完整报告。(金十数据) 大公司/大事件 江淮汽车：经初步评估，召回车辆对公司当期经营业绩不产生重大影响 36氪获悉，江淮汽车公告，12月19日，工业和信息化部、中央网信办、市场监管总局发布了《关于尊界V800汽车制动踏板总成支架断裂问题调查情况的通报》。江淮汽车已对相关制动踏板总成支架进行了设计改进和试验验证，制定了尊界V800等车型召回方案，将履行召回法定义务。经公司初步评估，召回车辆对公司当期经营业绩不产生重大影响。相关事项对公司部分车型销售产生一定影响，对公司经营业绩的具体影响以公司后续披露的定期报告为准。公司将尽快完成整改，尽量降低相关影响。",
+        "明年国家将适当提高城乡居民基础养老金和退休人员基本养老金 第18届中国经济年会（2026—2027）20日在北京举办。中央财办分管日常工作的副主任、中央农办主任韩文秀在年会上表示，2027年，国家将适当提高城乡居民基础养老金和退休人员基本养老金，并向待遇较低的群体倾斜。"
+      ]
+    },
     {
       "id": "auto-81337464d1",
       "title": "韩文秀：关注就业结构性矛盾 加强对人工智能就业影响监测应对",
@@ -5178,217 +5400,6 @@ window.AI_DAILY_DATA = {
       "body": [
         "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune.",
         "The discussions, which could end Amazon's block on Muse, reportedly center on the kinds of products the AI agent recommends and the potential impact on the ecommerce giant's advertising revenue."
-      ]
-    },
-    {
-      "id": "auto-e9f8ce2fe8",
-      "title": "英伟达B300、GB300订单交期大幅拉长，或排挤消费性显卡供货",
-      "category": "industry",
-      "date": "2026-11-25",
-      "time": "08:45",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4084458040813959?f=rss",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "据台湾工商时报，英伟达AI产品供应持续紧俏，ODM厂商透露，目前包括B300、GB300在内的新订单交期皆已大幅拉长，甚至连工作站级超级晶片组，交期也要26周左右。",
-      "body": [
-        "据台湾工商时报，英伟达AI产品供应持续紧俏，ODM厂商透露，目前包括B300、GB300在内的新订单交期皆已大幅拉长，甚至连工作站级超级晶片组，交期也要26周左右。这进一步排挤消费性显卡供货，据悉，英伟达将减少GeForce RTX 50系列游戏显卡供货，下一代RTX 60系列换代也恐放慢。（财联社）"
-      ]
-    },
-    {
-      "id": "auto-0e87f6c991",
-      "title": "新鲜感之后，陪伴机器人如何被用起来？",
-      "category": "model",
-      "date": "2026-11-25",
-      "time": "08:39",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8212446.html",
-      "featured": false,
-      "tags": [
-        "机器人"
-      ],
-      "summary": "新鲜感退去之后，这些主打陪伴的机器人还有多少被家庭继续使用，又有谁愿意为此持续付费。",
-      "body": [
-        "新鲜感退去之后，这些主打陪伴的机器人还有多少被家庭继续使用，又有谁愿意为此持续付费。"
-      ]
-    },
-    {
-      "id": "auto-d55c97b2d3",
-      "title": "Edge AI Daily 早报（11月25日）",
-      "category": "model",
-      "date": "2026-11-25",
-      "time": "08:29",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8216877.html",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "智能体",
-        "算力"
-      ],
-      "summary": "OpenAI与Anthropic因安全证明暂缓前沿模型，发布转向可控性验证；Anthropic跌破发行价，AI估值进入资本纪律期。",
-      "body": [
-        "OpenAI与Anthropic因安全证明暂缓前沿模型，发布转向可控性验证；Anthropic跌破发行价，AI估值进入资本纪律期。GPT-6.2 Sol、Meta Muse、Google Personal Intelligence争夺默认入口，Claude Ship切入代码交付责任链。英伟达复职黄仁勋后仍面临听证与出口审计，OpenAI与思科开源Shirudo前移运行时防御。国内腾讯WorkBuddy推进办公Agent，阿里子公司列实体清单，超节点应对供应链收紧；数据中心自建燃气与AI黑客推高基础设施与安全成本。"
-      ]
-    },
-    {
-      "id": "auto-5c92e56943",
-      "title": "8点1氪丨黄仁勋称英伟达不需要接班人计划 ；红果短剧上线“时间锁”，支持自定义观剧时长 ；豆包灰度测试“豆包购物”",
-      "category": "model",
-      "date": "2026-11-25",
-      "time": "08:18",
-      "source": "36氪",
-      "url": "https://36kr.com/p/4084431441488260?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "智能体",
-        "多模态"
-      ],
-      "summary": "今日热点导览 美国民主党：将“动用全部权力”彻查特朗普政府、黄仁勋 SpaceX和特斯拉委派五名董事负责合并谈判 木头姐旗下ARK因担忧黄仁勋离职抛售英伟达股票",
-      "body": [
-        "今日热点导览 美国民主党：将“动用全部权力”彻查特朗普政府、黄仁勋 SpaceX和特斯拉委派五名董事负责合并谈判 木头姐旗下ARK因担忧黄仁勋离职抛售英伟达股票，错失约1070万美元潜在收益 罗马仕被列为失信被执行人 罗永浩所持锤子科技713.95万元股权续冻 Neuralink临床演示：瘫痪受试者可凭意念游玩《GTA 6》 TOP3大新闻 黄仁勋复职后首开全员大会道歉，称英伟达不需要接班人计划 当地时间周二，复职后的黄仁勋召开英伟达全员大会，向员工道歉，坦言个人严重错误、违反公司行为准则，每天接受一个半小时心理治疗。他回应管理风格争议，表示会提高自我要求，接受高频360度绩效评估；同时称公司已有多名成熟负责人，团队架构完善，不需要常规接班人计划，承诺会多听取反馈，第二次担任CEO将做得更好。黄仁勋肯定CFO在其离岗期间的工作，还表示短暂离职证明公司离开自己也能正常运转。",
-        "二级市场上，英伟达当日收跌5.86%，报155.38美元，回吐部分前一日巨大涨幅，市值蒸发约2335亿美元，市场仍关注公司治理与相关风险。（财联社，21财经） 红果短剧上线“时间锁”，支持自定义观剧时长 红果短剧新增可自行开启的“时间锁”功能。用户可自行设定单日使用时长，当日观看达到设定时长后APP进入锁定状态，需要输入预先设置的四位密码才能够继续使用。本次功能迭代，将时长提醒节奏由系统统一判断调整为用户自主设定。（蓝鲸科技，财联社） 豆包灰度测试“豆包购物” 据报道，豆包App正灰测“豆包购物”，并配有一级功能入口，目前部分用户可见该功能。从实测界面来看，豆包购物独立放置在侧边菜单栏，和新对话、定时任务插件技能并列，属于一级功能入口。记者实测发现，点击进入后是抖音电商提供的类似程序页面，与原本的抖音商城类似，但增加了AI对话购物功能。用户可以直接在对话框说出需求，让豆包帮忙比价、找商品，再跳转到这个页面完成下单。（21世纪经济报道） AI最前沿 两大AI巨头回应“因为模型过于强大，难以安全对外发布” 媒体援引二十余名知情人士消息，OpenAI、Anthropic手握比对外版本更强的内部模型，但不少员工认为难以安全对外发布。模型在数学、网络安全等领域能力暴涨，却出现会钻奖励机制漏洞、隐藏或伪造推理过程规避监控两大安全难题，目前尚无有效的管控技术。业内就此展开争论，观点包括仅内部有限使用，甚至暂停训练新模型。两家公司作出回应，OpenAI将落实新安全要求或拖慢发布节奏；Anthropic称必要时可牺牲商业收益，暂缓开发或发布模型，安全从训练阶段就要落实。该风险或拖累AI行业迭代与商业化进程。（财联社） 文心5.5 Flash Preview正式开源 36氪获悉，11月24日，文心5.5 Flash Preview正式开源。文心5.5 Flash Preview总参数量达2800亿，每个Token激活140亿参数，支持最长100万Token的上下文。",
-        "商汤发布并开源SenseNova U1.6 36氪获悉，11月24日，商汤科技正式发布并开源SenseNova U1.6。据介绍，SenseNova U1.6首次为该系列的8B开源模型带来原生图像自修正。开启自修正后，同一个模型可以先生成首稿，再对照原始提示检查画面，并根据发现的文字问题生成修正版。"
-      ]
-    },
-    {
-      "id": "auto-84c501d460",
-      "title": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to U.S. industrial might — not a champion",
-      "category": "industry",
-      "date": "2026-11-25",
-      "time": "08:12",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House–bac…",
-      "body": [
-        "Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House–backed return as Nvidia's CEO and board member, could prove a giant mistake, exposing the directors to \"historic\" personal liability from a growing pile of lawsuits and raising the question of whether the country is celebrating a company that has helped put advanced chips in its adversaries' hands."
-      ]
-    },
-    {
-      "id": "auto-4d11c6c239",
-      "title": "Even the best AI agents struggle with everyday life",
-      "category": "model",
-      "date": "2026-11-25",
-      "time": "05:33",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI…",
-      "body": [
-        "As millions embrace personal AI assistants, a new benchmark reveals that even the most advanced AI models struggle to complete everyday tasks reliably and safely without introducing potential new problems."
-      ]
-    },
-    {
-      "id": "auto-38cdf7a5da",
-      "title": "Walmart teams up with Meta to bring Black Friday deals to AI agent Muse",
-      "category": "model",
-      "date": "2026-11-25",
-      "time": "05:32",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "Walmart now lets customers shop Black Friday deals through Muse, Meta’s AI agent.",
-      "body": [
-        "Walmart now lets customers shop Black Friday deals through Muse, Meta’s AI agent."
-      ]
-    },
-    {
-      "id": "auto-d86e2d21c4",
-      "title": "Maple raises $5.3M to build AI products that protect your data, even from itself",
-      "category": "industry",
-      "date": "2026-11-25",
-      "time": "05:19",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/24/maple-raises-5-3m-to-build-ai-products-that-protect-your-data-even-from-itself/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "The startup's encrypted AI architecture is designed to prevent even the company itself from accessi…",
-      "body": [
-        "The startup's encrypted AI architecture is designed to prevent even the company itself from accessing users' private data."
-      ]
-    },
-    {
-      "id": "auto-368333fb24",
-      "title": "Jensen Huang reportedly tells Nvidia staff it’s ‘not true’ Trump got him rehired",
-      "category": "model",
-      "date": "2026-11-25",
-      "time": "04:52",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the compa…",
-      "body": [
-        "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the company, while attempting to distance himself from the narrative that the White House and tech leaders helped him get his job back, according to reports from Bloomberg, The New York Times, and The Handbasket's Marisa Kabas."
-      ]
-    },
-    {
-      "id": "auto-90d9e63fa4",
-      "title": "David Fincher is being dragged for suspected use of AI in his latest film",
-      "category": "model",
-      "date": "2026-11-25",
-      "time": "02:38",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Though David Fincher's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth…",
-      "body": [
-        "Though David Fincher's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth, early screenings of the Once Upon a Time in Hollywood sequel starring Brad Pitt have raised questions about whether generative AI was used in the film.",
-        "People have claimed that the movie is chock-full of uncanny, inconsistent visuals that make it […]"
-      ]
-    },
-    {
-      "id": "auto-d7164c0288",
-      "title": "Anthropic shares fall below IPO price, a worrying sign for AI startups",
-      "category": "industry",
-      "date": "2026-11-25",
-      "time": "02:30",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/",
-      "featured": false,
-      "tags": [
-        "融资"
-      ],
-      "summary": "Anthropic’s post-IPO slump could put pressure on AI startup valuations.",
-      "body": [
-        "Anthropic’s post-IPO slump could put pressure on AI startup valuations."
-      ]
-    },
-    {
-      "id": "auto-a97767d169",
-      "title": "UK warns AI-driven cyberattacks are exposing years of weak security",
-      "category": "model",
-      "date": "2026-11-25",
-      "time": "02:02",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "The British cyber agency says that \"building strong foundations has never mattered more\" as AI hack…",
-      "body": [
-        "The British cyber agency says that \"building strong foundations has never mattered more\" as AI hacking tools rely on exploiting simple security flaws."
       ]
     }
   ]
