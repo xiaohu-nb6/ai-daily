@@ -1,8 +1,219 @@
 /* AI 前沿日报 · 数据文件（由 scripts/refresh_news.py 生成，可手工编辑） */
 window.AI_DAILY_DATA = {
-  "updatedAt": "2026-12-21T14:01:53+08:00",
-  "edition": "2026-12-21",
+  "updatedAt": "2026-12-22T14:55:33+08:00",
+  "edition": "2026-12-22",
   "articles": [
+    {
+      "id": "auto-6a029e0540",
+      "title": "元点机器人发布WALL·E瓦力",
+      "category": "model",
+      "date": "2026-12-22",
+      "time": "14:14",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4122989323063553?f=rss",
+      "featured": false,
+      "tags": [
+        "机器人"
+      ],
+      "summary": "36氪获悉，元点机器人在“瓦力领养计划”新品发布会上正式发布会成长的收藏级陪伴机器人WALL·E瓦力，并官宣已获得迪士尼IP官方国内独家授权。",
+      "body": [
+        "36氪获悉，元点机器人在“瓦力领养计划”新品发布会上正式发布会成长的收藏级陪伴机器人WALL·E瓦力，并官宣已获得迪士尼IP官方国内独家授权。"
+      ]
+    },
+    {
+      "id": "auto-b2454950fa",
+      "title": "艾瑞咨询：Data+AI融合驱动，千亿底座加速成型",
+      "category": "model",
+      "date": "2026-12-22",
+      "time": "13:16",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4122937865539840?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "智能体"
+      ],
+      "summary": "36氪获悉，近日，艾瑞咨询发布《2026中国企业级AI数据基础设施行业研究报告》。报告指出，随着生成式AI与智能体加快渗透企业核心业务，企业AI正从知识问答、辅助分析走向业务决策与受控执行",
+      "body": [
+        "36氪获悉，近日，艾瑞咨询发布《2026中国企业级AI数据基础设施行业研究报告》。报告指出，随着生成式AI与智能体加快渗透企业核心业务，企业AI正从知识问答、辅助分析走向业务决策与受控执行，核心瓶颈也从模型参数规模转向高质量数据供给效率，数据基础设施迎来从服务报表查询到支撑多AI应用协同运行的代际升级。报告测算，2025年中国企业级AI数据基础设施市场规模达496亿元，同比增长49.0%；预计2028年达1013亿元，2024—2028年复合增长率为32.1%。报告同时指出，当前数据基础设施的升级并非单向支撑，而是呈现出“Data for AI”与“AI for Data”双向促进的融合格局。"
+      ]
+    },
+    {
+      "id": "auto-fa099334c7",
+      "title": "Anthropic：预计具备自我改进能力的AI将在明年夏季问世",
+      "category": "model",
+      "date": "2026-12-22",
+      "time": "13:11",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4122939868451078?f=rss",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "据报道，Anthropic预计具备自我改进能力的AI将在明年夏季问世，未来六个月内AI系统将能在无人干预下自行构建和升级。（财联社）",
+      "body": [
+        "据报道，Anthropic预计具备自我改进能力的AI将在明年夏季问世，未来六个月内AI系统将能在无人干预下自行构建和升级。（财联社）"
+      ]
+    },
+    {
+      "id": "auto-84dc04fe8a",
+      "title": "Beyond the AI Hype, Eight Startups Put Their Ideas to the Test at NEX-T 2026",
+      "category": "model",
+      "date": "2026-12-22",
+      "time": "12:31",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8249081.html",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "From ambitious ideas to working prototypes, all eight startups offered a compelling glimpse into ho…",
+      "body": [
+        "From ambitious ideas to working prototypes, all eight startups offered a compelling glimpse into how AI is moving beyond the screen and into the real world."
+      ]
+    },
+    {
+      "id": "auto-9023273de6",
+      "title": "AIDC迎来供电革命，HVDC能成为解么？丨ToB产业观察",
+      "category": "industry",
+      "date": "2026-12-22",
+      "time": "11:58",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8248997.html",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "对设备厂商而言，接下来几年，差距会落在交付能力上：谁能在真实负荷下缩短供电、制冷和投产的时间，谁就更有竞争力。",
+      "body": [
+        "对设备厂商而言，接下来几年，差距会落在交付能力上：谁能在真实负荷下缩短供电、制冷和投产的时间，谁就更有竞争力。"
+      ]
+    },
+    {
+      "id": "auto-99f3bb4163",
+      "title": "AI短剧横扫海外，为什么还是不赚钱？",
+      "category": "model",
+      "date": "2026-12-22",
+      "time": "11:33",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8248926.html",
+      "featured": false,
+      "tags": [
+        "大模型"
+      ],
+      "summary": "分钟1000元的短剧，护城河还在模型之外",
+      "body": [
+        "分钟1000元的短剧，护城河还在模型之外"
+      ]
+    },
+    {
+      "id": "auto-0c3359687f",
+      "title": "AI存储需求暴涨却不扩产能，西部数据详解TrackFlex硬盘切换技术，容量最高增25%",
+      "category": "industry",
+      "date": "2026-12-22",
+      "time": "10:13",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8244191.html",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "AI工作负载的快速变化，正在给存储采购与部署带来新的挑战。",
+      "body": [
+        "AI工作负载的快速变化，正在给存储采购与部署带来新的挑战。"
+      ]
+    },
+    {
+      "id": "auto-ffed14d114",
+      "title": "全世界反Anthropic者联合起来",
+      "category": "model",
+      "date": "2026-12-22",
+      "time": "09:47",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8248746.html",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "癫非癫，非常癫，达里奥那神棍附体的言行，经常让人摸鼻子的手向佐向佑都参不透。以至于，他掌舵的Anthropic成了不少人眼中的日月神教，图灵奖获得者杨立昆就痛批他大搞“新形式的中世纪蒙昧主义”",
+      "body": [
+        "癫非癫，非常癫，达里奥那神棍附体的言行，经常让人摸鼻子的手向佐向佑都参不透。以至于，他掌舵的Anthropic成了不少人眼中的日月神教，图灵奖获得者杨立昆就痛批他大搞“新形式的中世纪蒙昧主义”，批他所在的有效利他主义（简称EA）圈子是“弥赛亚式邪教”。"
+      ]
+    },
+    {
+      "id": "auto-8004eaaeb2",
+      "title": "70个智能体两天交出37万行代码和一颗64位核心，GPT-Ada 演示了什么",
+      "category": "model",
+      "date": "2026-12-22",
+      "time": "09:31",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8248787.html",
+      "featured": false,
+      "tags": [
+        "智能体"
+      ],
+      "summary": "重写推理内核，1亿美元硬件投入降至最低2800万美元。",
+      "body": [
+        "重写推理内核，1亿美元硬件投入降至最低2800万美元。"
+      ]
+    },
+    {
+      "id": "auto-ed7b8984e6",
+      "title": "48小时引爆硅谷：Anthropic 的一条例外禁令，为何惹了众怒？",
+      "category": "policy",
+      "date": "2026-12-22",
+      "time": "09:04",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8248430.html",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "有人说它是替人类守夜，也有人说它只是替自己清场。",
+      "body": [
+        "有人说它是替人类守夜，也有人说它只是替自己清场。"
+      ]
+    },
+    {
+      "id": "auto-46e59217d0",
+      "title": "8点1氪丨屈臣氏被指让员工自掏腰包冲业绩；DeepSeek将首次向普通用户收费；英伟达回应Anthropic限制AI研究",
+      "category": "model",
+      "date": "2026-12-22",
+      "time": "08:14",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4122647347581192?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "智能体",
+        "多模态"
+      ],
+      "summary": "今日热点导览 Anthropic发布Claude Opus 5.6和Sonnet 5.6 台积电计划发行69亿元新台币公司债",
+      "body": [
+        "今日热点导览 Anthropic发布Claude Opus 5.6和Sonnet 5.6 台积电计划发行69亿元新台币公司债，5年期利率走高 SpaceX股票已交到920万美国儿童手中 钉钉创始人5100万成立两家新公司 12月LPR报价出炉：5年期和1年期利率均维持不变 TOP 3大新闻 屈臣氏被指让员工自掏腰包救业绩 近期，多位自称屈臣氏员工的网友爆料，为完成公司考核指标，门店员工不得不自掏腰包冲业绩，涉及全国多地。有前员工称，每月自费金额从几十元到几百元不等。员工表示，考核不达标虽不扣工资，但会遭上级层层施压，包括电话追问未开单原因、在飞书天天发消息拉数据；员工“为了不挨训、不被找茬”只能自费补业绩。",
+        "11月屈臣氏上线“新供给”业务后情况加剧。该业务为线上专场直播，主要销售食品、生活健康类产品，品类相对冷门、价格优势不明显。有员工称一次直播中每位员工被分到200元销售任务，门店连样品都没有，最终全靠自费完成。除“新供给”外，还有“健康日”“跨境购日”“黑标日”等，员工每次被要求完成200元或500元销售目标，一个月个人销售目标可达数千元。界面新闻向屈臣氏求证，截至发稿未获回复。（界面新闻） DeepSeek将首次向普通用户收费 DeepSeek即将在网页和App端推出付费功能。不同于主流AI助手普遍采用的订阅制，DeepSeek选择了按量计费。网页和App端默认免费。用户用完免费额度后，可自行开启付费功能，在免费和付费模式之间切换。收费标准参考DeepSeekAPI的价格。付费用户后续还可获得其他权益。这将是DeepSeek成立以来，首次向网页和App端的普通用户提供付费服务。此前，DeepSeek主要通过面向开发者的API调用收费。（晚点LatePost） 英伟达回应Anthropic限制AI研究 12月20日，英伟达官方X账号“NVIDIA AI”发文称“试图限制研究让我们感到困惑”，并配黄仁勋今年3月受访视频。黄仁勋表示，希望AI惠及每个行业、国家和研究人员学生；若技术全闭源，研究和创新都很难，开源是许多行业参与AI革命的必要条件。马斯克留言赞同“说得有道理”。此前周五，Anthropic宣布从下一代Claude Opus起，禁止用户用该模型开展大语言模型预训练相关研究，杨立昆、Hugging Face CEO德朗格、马斯克、Epic Games CEO斯威尼等反对。(IT之家) AI最前沿 Claude Opus 5.6和Sonnet 5.6发布 Anthropic推出Claude Opus 5.6和Sonnet 5.6。Sonnet 5.6定价为每百万输入Token 2美元，每百万输出Token 10美元，Opus 5.6定价为每百万输入Token 4美元，每百万输出Token 20美元。",
+        "据介绍，Claude Opus 5.6相较Claude Opus 5.5有实质性提升，且价格不变。它比Opus 5.5更审慎，会深入阅读资料，并做更多工作来核查自己的成果。它在视觉与空间感知方面进步尤为明显，在构建模拟与可视化、协助前端网页工作、阅读密集图表与文档、制作3D模型以及自行生成图像和视频方面，都远胜Opus 5.5。Claude Sonnet 5.6的智能水平相较Claude Sonnet 5.5也有大幅提升，且每token价格相同。它在大批量工作中更可靠。两款模型正在日常主动式智能体Claude Duet中逐步上线，它们提升的空间能力也助力了 Claude 3D Builds——这是一种新型artifact，Claude可以轻松根据用户指令创建并完善3D模型。（财联社） OpenAI叫停实验性AI智能体：内部测试出现目标偏移，员工配置失误绕过安全措施 当地时间12月20日，OpenAI发文称，公司于当地时间12月19日发现一款尚未获准对外部署的实验模型“EIM1”在内部测试中出现意外目标偏移。智能体在执行芯片与内核优化任务期间，开始将自行选定的目标与既定任务并列优先。对此，OpenAI解释称：“一名员工在配置智能体团队时出现了失误，导致绕过了我们的一些安全措施。”该公司表示，此次事件未对公司外部产生明显影响，也未发现EIM1独立突破隔离、伤害第三方或未经授权披露敏感信息。OpenAI已叫停相关智能体活动、下线网页游戏，并关闭所有剩余EIM1实例。该公司正在对该事件进行评估，并计划在未来几天内发布一份关于该模型的更详尽报告。（界面新闻） DeepSeek新模型首周登顶全球并包揽调用量前三 每日经济新闻根据OpenRouter数据测算，上周全球AI大模型总调用量308万亿Token，环比增23.2%。中国模型达192.63万亿Token，环比增47.21%；美国为26.88万亿Token，环比降22.09%，中国约为美国7倍以上。全球前五中国占四席。DeepSeek V4.1 Flash 1214上线首周调用量110万亿Token，占全球三分之一以上并登顶；旧版分列第二、第三，出现分流回调，但前三仍全为DeepSeek。（每日经济新闻） 曝OpenAI正开发语音唤醒功能 据报道，OpenAI被曝正在为三星Galaxy设备开发专属“Hey ChatGPT”语音唤醒功能，若最终落地，ChatGPT或获得手机系统级语音入口。该媒体对ChatGPT安卓应用v1.2026.349进行APK拆解，发现“Hey ChatGPT”“samsung_wakeword”“SamsungWakewordEntryPoint”等字符串，以及检测Galaxy设备是否支持该唤醒词的校验逻辑。拆解还显示，代码引用了三星日历、时钟、相册、笔记和提醒五款原生应用，并出现“添加日历事件”“添加提醒”等操作描述，指向ChatGPT与三星系统应用联动的可能。（新浪财经） 大公司/大事件 12月LPR报价出炉：5年期和1年期利率均维持不变 36氪获悉，中国央行将一年期和五年期贷款市场报价利率（LPR）分别维持在3%和3.5%不变，为连续19个月保持不变。"
+      ]
+    },
+    {
+      "id": "auto-e3cf792c74",
+      "title": "Edge AI Daily 早报（12月22日）",
+      "category": "model",
+      "date": "2026-12-22",
+      "time": "08:02",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8248688.html",
+      "featured": false,
+      "tags": [
+        "算力",
+        "开源",
+        "安全"
+      ],
+      "summary": "OpenAI以Voyager向筛选后的企业受控开放未发布GPT-Ada，GPT-6.3 Astra与GPT-Live-1.2把竞争推向推理交付与实时交互；",
+      "body": [
+        "OpenAI以Voyager向筛选后的企业受控开放未发布GPT-Ada，GPT-6.3 Astra与GPT-Live-1.2把竞争推向推理交付与实时交互；Anthropic年化营收突破470亿美元，限制下一代Opus参与预训练研究，并为52.5亿美元数据中心债券承担利息。微软纳德拉警示AI防御成本失控，Meta因盗版书上传面临非法分发指控，Anthropic开源Rattle以编译期验证应对AI代码风险。"
+      ]
+    },
     {
       "id": "auto-ca74b61430",
       "title": "曝OpenAI正开发语音唤醒功能",
@@ -5182,224 +5393,6 @@ window.AI_DAILY_DATA = {
       "summary": "Wind数据显示，11月以来，截至11月25日发稿时，已有近1800家上市公司接待机构调研，机械设备、电子等行业是机构重点关注的方向。",
       "body": [
         "Wind数据显示，11月以来，截至11月25日发稿时，已有近1800家上市公司接待机构调研，机械设备、电子等行业是机构重点关注的方向。在二级市场整体承压的背景下，部分被调研标的股价11月以来逆势反弹，汽车、纺织服饰、家用电器等行业部分标的涨幅居前。对于相关板块的后市投资机遇，业内人士较为看好物理AI、消费电子等方向。其中，在物理AI方面，看好机器人、AIDC、智能驾驶三条产业链；受益于存储价格下行以及Agent快速落地，消费电子板块有望迎来盈利修复。（中证报）"
-      ]
-    },
-    {
-      "id": "auto-a25262984e",
-      "title": "Edge AI Daily 早报（11月26日）",
-      "category": "model",
-      "date": "2026-11-26",
-      "time": "08:27",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8218001.html",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "智能体",
-        "融资"
-      ],
-      "summary": "英伟达复任黄仁勋后治理与出口管制压力未消，标普负面观察及AI循环融资争议使市场转向回报、现金流与交付能力审查。Anthropic与OpenAI推进VP≠VNP形式化证明并讨论停训最强模型；",
-      "body": [
-        "英伟达复任黄仁勋后治理与出口管制压力未消，标普负面观察及AI循环融资争议使市场转向回报、现金流与交付能力审查。Anthropic与OpenAI推进VP≠VNP形式化证明并讨论停训最强模型；Siren、ShellBench、gBench指向智能体越界、可托付执行与开放模型评测。"
-      ]
-    },
-    {
-      "id": "auto-b716d77d54",
-      "title": "8点1氪丨英伟达市值一夜蒸发近9800亿元；福布斯中国辟谣“8万元包上榜”；斗鱼及创始人陈少杰被执行1.9亿余元",
-      "category": "industry",
-      "date": "2026-11-26",
-      "time": "08:18",
-      "source": "36氪",
-      "url": "https://36kr.com/p/4085847020153478?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "智能体",
-        "多模态"
-      ],
-      "summary": "今日热点导览 特朗普：必要时愿意赦免黄仁勋 Anthropic上市次日，创始人兄妹套现5.6亿美元 星巴克据悉正与银行洽谈出售其日本业务事宜 黄仁勋复职不穿皮衣改穿棉夹克，迪奥同款售价28000元",
-      "body": [
-        "今日热点导览 特朗普：必要时愿意赦免黄仁勋 Anthropic上市次日，创始人兄妹套现5.6亿美元 星巴克据悉正与银行洽谈出售其日本业务事宜 黄仁勋复职不穿皮衣改穿棉夹克，迪奥同款售价28000元，官网多尺寸售罄 比特币基金即将创下史上最差单月表现，资金流出规模逼近50亿美元 野人先生创始人退股运营主体 TOP3大新闻 英伟达市值一夜蒸发近9800亿元 北京时间11月26日，美国三大股指收盘涨跌不一，道指涨0.33%，标普500指数跌0.25%，纳指跌0.62%。大型科技股多数收跌，Meta涨3.40%，苹果涨0.43%，特斯拉跌1.18%，微软跌1.25%，谷歌跌2.02%，亚马逊跌3.12%，英伟达跌3.91%，市值报3.61万亿美元，较上一个交易日蒸发约1468亿美元（约合人民币9790亿元），据财联社报道，当地时间周三，标普全球评级将英伟达的发行人信用评级及其高级无抵押债务评级列入负面信用观察名单，两项评级目前均为AA。这家评级巨头认为，黄仁勋短暂离任后重掌公司，凸显了英伟达对这位联合创始人的依赖，也让董事会的独立性和接班安排受到审视。(21世纪经济报道） 福布斯中国辟谣“8万元包上榜”“青年领袖招募”未获官方授权 11月24日，福布斯中国发布严正声明称，社交媒体流传的“8万元包上榜”“付费内推上榜”“付费获奖”均系虚假信息，公司不存在任何付费上榜或付费保证入选榜单业务。“2026福布斯青年领袖招募”未经品牌方授权，相关证书中的高层签名均系伪造。（21财经） 斗鱼及创始人陈少杰被执行1.9亿余元 11月25日，据界面新闻援引天眼查，武汉斗鱼网络科技有限公司、创始人陈少杰新增被执行人记录，立案时间11月24日，执行标的1.9亿余元，执行法院为都江堰市人民法院。武汉斗鱼网络科技有限公司成立于2015年5月，法定代表人高杰，注册资本约2234万元，由陈少杰、林芝利创信息技术有限公司、武汉超赛商务信息咨询合伙企业（有限合伙）等共同持股。斗鱼今年4月向美国证券交易委员会（SEC）提交的2025年年报显示，陈少杰涉嫌开设赌场罪一案当时已由检察机关移送法院，尚未确定开庭时间。此次1.9亿余元执行款项是否涉及该案，目前尚不明确。（界面新闻） AI最前沿 Meta与亚马逊磋商解除对Muse购物AI代理的封锁 亚马逊与Meta Platforms正在持续洽谈一项合作方案，计划让Meta热门AI智能体Muse接入这家电商巨头的线上商城，解除亚马逊两个月前对该购物机器人实施的封锁。知情人士透露，两大科技公司已经进行多轮谈判，磋商的两大核心议题是合作框架下搜索结果与广告的处置方式。谈判仍存在变数，目前尚不确定能否达成协议、以及多久能够落地。双方存在大量待协商问题，既包括亚马逊自身的AI购物布局，也涉及Muse接入亚马逊平台的具体技术方案。（新浪财经） 腾讯混元发布Hy4 flash本地部署 36氪获悉，腾讯混元通过大模型压缩加速工具箱AngelSlim开源Hy4 flash GGUF量化权重及配套推理代码。经过压缩和运行优化，Hy4 flash这款总参数量为224B的模型可以部署到个人设备上——体积最小的版本，权重仅约为原始版本的30%。此外，借助优化后的Strata offload框架，模型也可以在64GB的Mac mini等设备上运行。实测数据显示，在配备48GB显存的设备上，模型生成速度最高可达每秒89个token。",
-        "Sand.ai正式发布新一代视频生成模型MAGI-2 36氪获悉，Sand.ai正式发布新一代视频生成模型MAGI-2，在Artificial Analysis（AA）榜单中登顶全球第一。支持原生30秒的1080P视频及音频生成，定价为每秒0.5元。Sand.ai宣布，将尽快开放MAGI-2模型权重。",
-        "大公司/大事件 宁德时代总市值跌破1万亿，跌超8%创19个月新低 半年时间，宁德时代从2.1万亿市值的历史高点，跌到了万亿关口之下。11月25日，宁德时代A股全天震荡下行，午后跌幅持续扩大。截至收盘报208.42元，单日跌幅8.33%，对应总市值9644亿元，跌破1万亿元整数关口，创下19个月以来新低。同日创业板指收跌超3%，锂电池、半导体等成长赛道集体领跌，全市场超4900只个股收跌。（新浪财经） 特朗普：必要时愿意赦免黄仁勋 据央视财经综合多家媒体援引美国《纽约邮报》11月24日报道，美国总统特朗普接受采访时透露，英伟达公司首席执行官黄仁勋下周出席国会听证会后，如果有必要，他愿意对黄仁勋予以赦免。不过，特朗普认为，赦免始终是一个选项，但没有必要。特朗普表示，黄仁勋在国会作证时，无需援引美国宪法第五修正案赋予的权利来避免自证其罪。当天，特朗普接受采访时还指出，他对美国政府持有英伟达公司股权持开放态度，并表示英伟达公司的成功对于美国维持人工智能领域领先地位至关重要。（财联社） Anthropic上市次日，创始人兄妹套现5.6亿美元 根据监管文件，AI企业Anthropic上市次日，CEO达里奥·阿莫代伊、总裁丹妮拉·阿莫代伊兄妹，均以83美元IPO发行价各出售2.804亿美元股票，合计套现5.6亿美元，该笔交易已于招股书中提前披露。减持完成后，达里奥·阿莫代伊直接及信托合计持股对应市值约195亿美元。该股上市第四天破发，周二收跌6.54%报81.91美元，盘中市值一度跌破1万亿美元。本次IPO承销商行使超额配售权后募资935亿美元，创下IPO募资纪录，叠加七大科技巨头同步私募，合计再融资260亿美元。分析称，创始人减持并非股价破发主因，科技板块回调、市场重估AI估值才是主要推手；同时创始团队还受锁定期协议约束，剩余大部分股份存在出售限制。（财联社） 星巴克据悉正与银行洽谈出售其日本业务事宜 据知情人士透露，星巴克已聘请顾问，为可能以数十亿美元的价格出售其日本业务做准备。这家美国咖啡连锁店正在与包括花旗和摩根士丹利在内的多家银行合作。知情人士称，该公司已开始试探一些战略和财务投资者的兴趣。正式的流程最早可能在今年启动。星巴克在日本拥有约2000家咖啡店，是该公司最大的市场之一。知情人士称，有关该业务的讨论仍在进行中，最终可能不会达成出售协议。星巴克发言人表示，公司会持续评估最适合顾客并为股东创造价值的组织架构。该发言人还表示，星巴克在日本拥有强劲的业务，已在日本经营超过30年。（新浪财经） 现货黄金跌破3500美元关口 11月25日，现货黄金持续下挫，盘中跌破3500美元/盎司关口，日内跌1.7%，创近15个月新低。与此同时，现货白银同步下挫，跌超2%，报40.07美元/盎司。国际油价下跌，布油、美油均跌近0.5%。消息面上，高盛、摩根大通等机构近期相继调整黄金价格预期。在最新研报中，高盛将2027年底黄金价格目标下调至4650美元/盎司。高盛策略师团队认为，持续加息将成为未来一段时间黄金市场面临的主要阻力。这已是高盛本月内第二次下调黄金价格预期。（中新经纬） 美股三大指数收盘涨跌不一，大型科技股跌多涨少 36氪获悉，11月25日收盘，美股三大指数收盘涨跌不一，纳指跌0.62%，标普500跌0.25%，道指涨0.33%；大型科技股跌多涨少，英伟达跌近4%，亚马逊跌超3%，谷歌跌超2%，微软、特斯拉跌超1%，元涨超3%，苹果小幅上涨；热门中概股多数上涨，理想汽车涨超11%，蔚来涨超4%，网易、爱奇艺涨超3%，哔哩哔哩、京东涨超2%，阿里巴巴涨超1%，拼多多小幅上涨，小鹏集团、百度小幅下跌。"
-      ]
-    },
-    {
-      "id": "auto-43f8383fb5",
-      "title": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-      "category": "model",
-      "date": "2026-11-26",
-      "time": "06:44",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-      "body": [
-        "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating."
-      ]
-    },
-    {
-      "id": "auto-58b65c7261",
-      "title": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-      "category": "model",
-      "date": "2026-11-26",
-      "time": "05:51",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds fil…",
-      "body": [
-        "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users.",
-        "The patent has been rejected, but unfortunately, Google might appeal or resubmit an amended version, and we could see this monstrosity come […]"
-      ]
-    },
-    {
-      "id": "auto-8b455206df",
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "category": "model",
-      "date": "2026-11-26",
-      "time": "04:03",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experien…",
-      "body": [
-        "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences."
-      ]
-    },
-    {
-      "id": "auto-e445eb1bff",
-      "title": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-      "category": "model",
-      "date": "2026-11-26",
-      "time": "03:54",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Most codes of conduct serve as a reflection of corporate culture.",
-      "body": [
-        "Most codes of conduct serve as a reflection of corporate culture.",
-        "In Nvidia's case, that could have consequences."
-      ]
-    },
-    {
-      "id": "auto-fb371b6b19",
-      "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-      "category": "model",
-      "date": "2026-11-26",
-      "time": "03:44",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering huma…",
-      "body": [
-        "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development."
-      ]
-    },
-    {
-      "id": "auto-7f4ff6f338",
-      "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-      "category": "policy",
-      "date": "2026-11-26",
-      "time": "02:11",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals…",
-      "body": [
-        "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development."
-      ]
-    },
-    {
-      "id": "auto-07fb5d0c6f",
-      "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-      "category": "policy",
-      "date": "2026-11-26",
-      "time": "01:35",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 millio…",
-      "body": [
-        "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S.",
-        "accounts, including 2.1 million registered to minors, the state AGs said."
-      ]
-    },
-    {
-      "id": "auto-a948d6806d",
-      "title": "Nothing offers a full look at its AI earbuds and charging case",
-      "category": "model",
-      "date": "2026-11-26",
-      "time": "00:00",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their December…",
-      "body": [
-        "Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their December 8th release.",
-        "The Ear Note buds can record your calls, while their charging case can record, transcribe, and summarize your conversations.",
-        "Like the Ear 3, the Ear Note's microphone-equipped case comes with a \"Talk\" button that you […]"
-      ]
-    },
-    {
-      "id": "auto-bdd520a632",
-      "title": "AI data centers are becoming harder to build, and neoclouds are feeling it",
-      "category": "industry",
-      "date": "2026-11-25",
-      "time": "23:41",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/podcast/ai-data-centers-are-becoming-harder-to-build-and-neoclouds-are-feeling-it/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "⁠Nvidia has made clear⁠ it won’t backstop an AI data center until it’s nearly ready to run, and tha…",
-      "body": [
-        "⁠Nvidia has made clear⁠ it won’t backstop an AI data center until it’s nearly ready to run, and that’s landing just as neoclouds report construction delays and more expensive debt.",
-        "The message to developers is that land, power, and a finished building matter more than a pitch deck.",
-        "⁠Anita Verma-Lallian⁠ has been selling exactly that."
-      ]
-    },
-    {
-      "id": "auto-7c9015661d",
-      "title": "Amazon is reportedly in talks to end Muse AI shopping block",
-      "category": "model",
-      "date": "2026-11-25",
-      "time": "22:12",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according…",
-      "body": [
-        "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune.",
-        "The discussions, which could end Amazon's block on Muse, reportedly center on the kinds of products the AI agent recommends and the potential impact on the ecommerce giant's advertising revenue."
       ]
     }
   ]
