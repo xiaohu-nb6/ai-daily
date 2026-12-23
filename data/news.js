@@ -1,8 +1,227 @@
 /* AI 前沿日报 · 数据文件（由 scripts/refresh_news.py 生成，可手工编辑） */
 window.AI_DAILY_DATA = {
-  "updatedAt": "2026-12-22T14:55:33+08:00",
-  "edition": "2026-12-22",
+  "updatedAt": "2026-12-23T14:23:56+08:00",
+  "edition": "2026-12-23",
   "articles": [
+    {
+      "id": "auto-46d81315e9",
+      "title": "韩国央行：网络威胁、AI投资放缓和私营部门债务可能带来金融稳定风险",
+      "category": "industry",
+      "date": "2026-12-23",
+      "time": "13:55",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4124379041353984?f=rss",
+      "featured": false,
+      "tags": [
+        "政策",
+        "安全"
+      ],
+      "summary": "韩国央行周三表示，日益扩大的网络威胁、人工智能（AI）相关投资的收缩、全球货币政策紧缩，以及私营部门财务稳健性较弱，这些因素可能会损害韩国的金融稳定。",
+      "body": [
+        "韩国央行周三表示，日益扩大的网络威胁、人工智能（AI）相关投资的收缩、全球货币政策紧缩，以及私营部门财务稳健性较弱，这些因素可能会损害韩国的金融稳定。韩国央行在其发布的金融稳定报告中指出，得益于实体经济的稳健增长、金融机构的韧性以及雄厚的对外支付能力，韩国金融体系目前保持相对稳定。该行补充称，尽管全球人工智能投资、主要经济体的货币与财政政策存在不确定性，但韩国金融体系的整体稳定依然得以维持。（新浪财经）"
+      ]
+    },
+    {
+      "id": "auto-fe583146ff",
+      "title": "Claude Code之父最新访谈：Anthropic现在百分百的代码由AI编写，我半年前就不看代码",
+      "category": "model",
+      "date": "2026-12-23",
+      "time": "12:57",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8249038.html",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "100%的代码由AI编写，Anthropic的程序员反而更忙了",
+      "body": [
+        "100%的代码由AI编写，Anthropic的程序员反而更忙了"
+      ]
+    },
+    {
+      "id": "auto-32aa10cb42",
+      "title": "2026年AI上市成绩单：58家企业扎堆上市，AI产业链进入估值分层时代",
+      "category": "industry",
+      "date": "2026-12-23",
+      "time": "12:40",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8250249.html",
+      "featured": false,
+      "tags": [
+        "融资"
+      ],
+      "summary": "2026年，AI产业链IPO“冷热分化”。",
+      "body": [
+        "2026年，AI产业链IPO“冷热分化”。"
+      ]
+    },
+    {
+      "id": "auto-b4843aba72",
+      "title": "AI喧嚣中，张朝阳把搜狐押回“人”",
+      "category": "model",
+      "date": "2026-12-23",
+      "time": "11:47",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8248892.html",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "当算法信息流和AI生成内容填满屏幕，真人表达与真实关系反而成了稀缺品。搜狐视频关注流，是搜狐在“信息获取”与“人际连接”两条互联网主线之间的重新选择，也是张朝阳在AI时代对社交产品的一次再思考。",
+      "body": [
+        "当算法信息流和AI生成内容填满屏幕，真人表达与真实关系反而成了稀缺品。搜狐视频关注流，是搜狐在“信息获取”与“人际连接”两条互联网主线之间的重新选择，也是张朝阳在AI时代对社交产品的一次再思考。"
+      ]
+    },
+    {
+      "id": "auto-cc920bfc5a",
+      "title": "2027年AI Agent风险预警：白盒化治理成企业考题",
+      "category": "model",
+      "date": "2026-12-23",
+      "time": "11:29",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8250169.html",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "智能体",
+        "开源"
+      ],
+      "summary": "通过复盘2026年开源模型生态的变化与商业博弈，王铁震认为行业表层的松弛感掩盖不了底层商业规则与安全边界的剧变，2027年的潜在风险未必会等人“睡醒”才显现。",
+      "body": [
+        "通过复盘2026年开源模型生态的变化与商业博弈，王铁震认为行业表层的松弛感掩盖不了底层商业规则与安全边界的剧变，2027年的潜在风险未必会等人“睡醒”才显现。"
+      ]
+    },
+    {
+      "id": "auto-e810a5ee7a",
+      "title": "红杉、宁德投了一台数字阻力训练器，售价上万元，超九成NBA球队采购 ｜Insight全球",
+      "category": "industry",
+      "date": "2026-12-23",
+      "time": "11:00",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4123053768183816?f=rss",
+      "featured": false,
+      "tags": [
+        "融资",
+        "机器人"
+      ],
+      "summary": "作者｜黄楠 编辑｜袁斯来 编者按： 当出海越来越成为一家中国公司核心战略时，如何征战全球市场就成为一个极其专业的话题。在全球化的演变中，已有不少中国品牌站立潮头。",
+      "body": [
+        "作者｜黄楠 编辑｜袁斯来 编者按： 当出海越来越成为一家中国公司核心战略时，如何征战全球市场就成为一个极其专业的话题。在全球化的演变中，已有不少中国品牌站立潮头。鉴于此，硬氪特推出「Insight全球」专栏，从品牌成长与变迁，探索中国品牌出海的前沿方向与时代契机，为出海玩家与行业提供思考与启发。",
+        "这是我们专栏第67期——Beyond Power长期低调深耕数字阻力训练方向，核心团队来自微软、德州仪器、大疆等大厂，累计获得数亿元融资。它推出鞋盒尺寸的VOLTRA I，依靠自研电控与动力系统实现可编程动态阻力，把专业力量训练能力装进便携机身。产品自2021年登陆北美，率先切入职业体育赛道，已覆盖超九成NBA球队，走出了一条先验证专业场景、再向外渗透的硬件新品类路线。",
+        "在NBA鹈鹕队教练的客场行囊里，随时装带着多台来自中国的智能健身硬件。"
+      ]
+    },
+    {
+      "id": "auto-051b839039",
+      "title": "36氪首发丨芯片级超声平台公司连续完成两轮融资，启明、吉利资本领投",
+      "category": "industry",
+      "date": "2026-12-23",
+      "time": "10:46",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4124211596333057?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "算力",
+        "融资"
+      ],
+      "summary": "作者 | 乔钰杰 编辑 | 袁斯来 本文约2800字，建议阅读8分钟 硬氪获悉，芯片级超声平台公司「荷声科技」近日连续完成A1、A2两轮融资，累计融资金额数亿元。",
+      "body": [
+        "作者 | 乔钰杰 编辑 | 袁斯来 本文约2800字，建议阅读8分钟 硬氪获悉，芯片级超声平台公司「荷声科技」近日连续完成A1、A2两轮融资，累计融资金额数亿元。其中，A1轮由启明创投领投，中芯聚源、丹麓资本、水木创投、嘉程资本和拙朴投资跟投；A2轮则引入吉利资本、德联资本和某全球消费电子与半导体全产业链巨头和艾克斯光谷。熙桥资本担任独家财务顾问。",
+        "荷声科技成立于2023年，是一家聚焦片上超声模组与系统研发创新的技术平台型公司。创始陈超本科毕业于清华大学电子工程系，博士毕业于荷兰代尔夫特理工大学（TU Delft），曾任美国半导体超声上市公司Butterfly Network创始技术团队成员，推动了全球首款MUT-on-CMOS片上超声产品的研发和量产及掌上超声设备的商业化。",
+        "联合创始人Michiel Pertijs教授担任公司科学顾问；作为TU Delft终身教授，他是全球智能超声芯片领域的技术开创者。"
+      ]
+    },
+    {
+      "id": "auto-7aa82aab19",
+      "title": "DeepSeek即将收费，小白一个月顶多花几块钱",
+      "category": "model",
+      "date": "2026-12-23",
+      "time": "10:34",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8249035.html",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "1.5亿人免费用的DeepSeek，现在要收钱了",
+      "body": [
+        "1.5亿人免费用的DeepSeek，现在要收钱了"
+      ]
+    },
+    {
+      "id": "auto-330a5c9fb7",
+      "title": "2026 AI资本开支的隐秘转身：逾1200亿美元被移出表外，风险由谁兜底",
+      "category": "model",
+      "date": "2026-12-23",
+      "time": "09:10",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8246333.html",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "算力",
+        "安全"
+      ],
+      "summary": "资金投向芯片，风险留给债主。2026年4660亿美元AI交易背后，钱没流向模型。",
+      "body": [
+        "资金投向芯片，风险留给债主。2026年4660亿美元AI交易背后，钱没流向模型。"
+      ]
+    },
+    {
+      "id": "auto-5c56eb8b93",
+      "title": "Edge AI Daily 早报（12月23日）",
+      "category": "industry",
+      "date": "2026-12-23",
+      "time": "08:21",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8249992.html",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "算力",
+        "政策"
+      ],
+      "summary": "美国众议院以331比0通过《2026年出口管制现代化法案》，管制范围从先进AI芯片延伸至远程访问、制造设备、模型能力窃取与盟友协同。",
+      "body": [
+        "美国众议院以331比0通过《2026年出口管制现代化法案》，管制范围从先进AI芯片延伸至远程访问、制造设备、模型能力窃取与盟友协同。巴克莱调查显示近四分之三投资者预计AI基建支出两年内见顶，竞争重心从抢占算力转向利用率与回报验证。密码分析能力平台化推动后量子迁移与使用授权争议。中国AI因英伟达供应不稳转向芯片、互连、内存、软件与数据中心的全栈整合，股市托底被纳入维持AI融资窗口的产业政策工具。"
+      ]
+    },
+    {
+      "id": "auto-8e04ab594c",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "category": "policy",
+      "date": "2026-12-23",
+      "time": "07:28",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsui…",
+      "body": [
+        "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission.",
+        "Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of […]"
+      ]
+    },
+    {
+      "id": "auto-1111b7e092",
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "category": "model",
+      "date": "2026-12-23",
+      "time": "05:13",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premi…",
+      "body": [
+        "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model."
+      ]
+    },
     {
       "id": "auto-6a029e0540",
       "title": "元点机器人发布WALL·E瓦力",
@@ -5180,219 +5399,6 @@ window.AI_DAILY_DATA = {
         "机器人跨过演示、走向场景的这一年，落地的问题换了一副面孔：过去问「能不能做到」，现在问「敢不敢用、值不值、怎么合作」。11月26日，WISE2026商业之王大会「具身智能&文商旅」分会场在北京亦庄举行——商场、乐园、酒店的运营方与具身智能企业、投资机构、律所和银行代表坐进同一个会场，把技术趋势放进最具体的消费场景里讨论。",
         "这场分会场的与众不同之处，在于它聊的不是技术有多强，而是生意怎么成：机器人进商场，是替人还是加岗；成本能不能扛住，出了问题谁负责；当规则与资金的服务体系先于机器人到位，落地才有了前提。",
         "接下来，36氪将以现场忠实的记录者身份，完整刻录这一天的呼唤与回应——每一个参与产业的角色，都值得被逐字记下。"
-      ]
-    },
-    {
-      "id": "auto-7d9c7acd8e",
-      "title": "AI制药：科技巨头集体下注，研发从“工具外挂”奔赴临床大考丨盘点2026",
-      "category": "model",
-      "date": "2026-11-27",
-      "time": "09:08",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8219609.html",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "算力"
-      ],
-      "summary": "这是一场缓慢而务实的范式迁移，算力、模型、数据、实验能力、临床证据，缺一不可。",
-      "body": [
-        "这是一场缓慢而务实的范式迁移，算力、模型、数据、实验能力、临床证据，缺一不可。"
-      ]
-    },
-    {
-      "id": "auto-ebb50cef40",
-      "title": "Edge AI Daily 早报（11月27日）",
-      "category": "model",
-      "date": "2026-11-27",
-      "time": "09:00",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8219678.html",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "OpenAI宣称将方阵矩阵乘法渐近指数ω精确证明为9/4，谷歌以Cogentic生成6篇数学预印本，OpenAI与Anthropic同日发布VP≠VNP论文及Lean形式化材料",
-      "body": [
-        "OpenAI宣称将方阵矩阵乘法渐近指数ω精确证明为9/4，谷歌以Cogentic生成6篇数学预印本，OpenAI与Anthropic同日发布VP≠VNP论文及Lean形式化材料，AI科研正逼近机器可验证边界。OpenAI测试面向企业客户的私有推理，零数据留存与运行时保护成竞争焦点。"
-      ]
-    },
-    {
-      "id": "auto-e12379ec50",
-      "title": "【钛晨报】部署7方面25项重点任务，《服务贸易发展“十五五”规划》印发；英伟达据悉暂停向四个东南亚国家出货服务器；四大商业银行已与上市公司签订股票回购增持贷款合同超6000亿元",
-      "category": "industry",
-      "date": "2026-11-27",
-      "time": "07:20",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8219586.html",
-      "featured": false,
-      "tags": [
-        "政策",
-        "融资"
-      ],
-      "summary": "爱奇艺触发退市警告，回应：暂不停牌，180日内整改；美团、淘宝闪购官宣：全面取消超时扣款处罚；祝丽丹起诉娃哈哈商业股份有限公司案件未开庭，法院工作人员称“已撤诉”；",
-      "body": [
-        "爱奇艺触发退市警告，回应：暂不停牌，180日内整改；美团、淘宝闪购官宣：全面取消超时扣款处罚；祝丽丹起诉娃哈哈商业股份有限公司案件未开庭，法院工作人员称“已撤诉”；SpaceX官宣儿童赠股计划，马斯克个人捐赠等额匹配；三部委：积极推进5G-A网络规模覆盖，适时开展6G网络建设；五部门部署推进技工教育高质量特色发展，将建设100个优质专业；国家数据局：人工智能企业不得侵害他人隐私、商业秘密、著作权等合法权益；有饮料可以不标生产日期？市场监管总局回应；中国央行1000亿元人民币2个月国库现金定期存款定于12月1日招投标；中上协：以10月收盘价计算，上市公司境内股份总市值100万亿元；中信证券：11月30日起两融保证金比例降至80%；香港联交所对中国恒大集团、恒大物业集团有限公司及七名董事采取纪律行动；国家发改委：自11月26日24时起，国内汽、柴油（标准品）价格每吨分别下调440元、425元"
-      ]
-    },
-    {
-      "id": "auto-5e7b1c60b8",
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "category": "industry",
-      "date": "2026-11-27",
-      "time": "04:03",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand a…",
-      "body": [
-        "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S.",
-        "tightens its push to keep AI chips out of China."
-      ]
-    },
-    {
-      "id": "auto-44755714ab",
-      "title": "Jensen Huang deepfakes are the hot new AI slop",
-      "category": "model",
-      "date": "2026-11-26",
-      "time": "20:29",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Jensen Huang is partying it up in Ibiza. In a video with nearly 6 million views on Instagram, the f…",
-      "body": [
-        "Jensen Huang is partying it up in Ibiza.",
-        "In a video with nearly 6 million views on Instagram, the former CEO of Nvidia is dancing in a crowded club, champagne glass in hand, still wearing his signature black leather jacket.",
-        "Suddenly, from behind him, Alice Huang - the Chinese technology executive and suspected spy he […]"
-      ]
-    },
-    {
-      "id": "auto-bdec40bcd7",
-      "title": "Anthropic上市：从Uber的预算看Claude怎么赚钱",
-      "category": "industry",
-      "date": "2026-11-26",
-      "time": "18:34",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8218636.html",
-      "featured": false,
-      "tags": [
-        "融资"
-      ],
-      "summary": "Anthropic 在纳斯达克上市。今年前三季度，它近八成收入来自按使用量计费的业务。",
-      "body": [
-        "Anthropic 在纳斯达克上市。今年前三季度，它近八成收入来自按使用量计费的业务。"
-      ]
-    },
-    {
-      "id": "auto-a241ace8ec",
-      "title": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-      "category": "model",
-      "date": "2026-11-26",
-      "time": "17:54",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user d…",
-      "body": [
-        "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings.",
-        "In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million U.S."
-      ]
-    },
-    {
-      "id": "auto-3868e30637",
-      "title": "中信建投：AI科研取得突破，办公Agent需求增长",
-      "category": "model",
-      "date": "2026-11-26",
-      "time": "09:33",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4085884337580680?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "智能体"
-      ],
-      "summary": "36氪获悉，中信建投研报称，AI能力向科研与实际工作持续拓展，继续看好模型领先、拥有应用入口的头部平台。Claude辅助数学家证明黎曼猜想，获Lean与Mathlib社区验证；",
-      "body": [
-        "36氪获悉，中信建投研报称，AI能力向科研与实际工作持续拓展，继续看好模型领先、拥有应用入口的头部平台。Claude辅助数学家证明黎曼猜想，获Lean与Mathlib社区验证；GPT-6.2与Gemini 4 Neon提升复杂任务能力与执行效率。11月16日至22日，OpenRouter周用量增长8.38%，腾讯用量增长300.66%；Claude Code的7日平均下载量增长25.79%，WorkBuddy商店收入增长23.03%。科研突破打开专业任务空间，低成本模型与产品接入推动用户采用，编程、办公Agent需求增长明确。重点关注腾讯、谷歌及Anthropic的模型与应用进展。"
-      ]
-    },
-    {
-      "id": "auto-2c158a3267",
-      "title": "千亿“果链”巨头利润腰斩，中国女首富要靠芯片突围？",
-      "category": "industry",
-      "date": "2026-11-26",
-      "time": "09:14",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8217779.html",
-      "featured": false,
-      "tags": [
-        "算力"
-      ],
-      "summary": "在周群飞投资版图不断向外延伸之际，其执掌的“果链”巨头蓝思科技正面临着业绩下滑的窘境。",
-      "body": [
-        "在周群飞投资版图不断向外延伸之际，其执掌的“果链”巨头蓝思科技正面临着业绩下滑的窘境。"
-      ]
-    },
-    {
-      "id": "auto-ee74aafa81",
-      "title": "这5只科技股正在避开AI低迷期",
-      "category": "model",
-      "date": "2026-11-26",
-      "time": "09:12",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8218273.html",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "苹果、Gen Digital 和 Take-Two 只是一些在这波 AI 抛售潮中逆势走强的科技股。",
-      "body": [
-        "苹果、Gen Digital 和 Take-Two 只是一些在这波 AI 抛售潮中逆势走强的科技股。"
-      ]
-    },
-    {
-      "id": "auto-8ae881fc0f",
-      "title": "AI时代，MBA的黄金时代到头了吗？",
-      "category": "industry",
-      "date": "2026-11-26",
-      "time": "09:02",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8217713.html",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "MBA仍然值钱，但年轻人的投资逻辑变了。",
-      "body": [
-        "MBA仍然值钱，但年轻人的投资逻辑变了。"
-      ]
-    },
-    {
-      "id": "auto-f0a11d7d71",
-      "title": "机构11月以来调研近1800家上市公司，后市看好物理AI等方向机遇",
-      "category": "industry",
-      "date": "2026-11-26",
-      "time": "08:47",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4085839144168073?f=rss",
-      "featured": false,
-      "tags": [
-        "智能体",
-        "融资",
-        "机器人"
-      ],
-      "summary": "Wind数据显示，11月以来，截至11月25日发稿时，已有近1800家上市公司接待机构调研，机械设备、电子等行业是机构重点关注的方向。",
-      "body": [
-        "Wind数据显示，11月以来，截至11月25日发稿时，已有近1800家上市公司接待机构调研，机械设备、电子等行业是机构重点关注的方向。在二级市场整体承压的背景下，部分被调研标的股价11月以来逆势反弹，汽车、纺织服饰、家用电器等行业部分标的涨幅居前。对于相关板块的后市投资机遇，业内人士较为看好物理AI、消费电子等方向。其中，在物理AI方面，看好机器人、AIDC、智能驾驶三条产业链；受益于存储价格下行以及Agent快速落地，消费电子板块有望迎来盈利修复。（中证报）"
       ]
     }
   ]
