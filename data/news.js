@@ -1,8 +1,226 @@
 /* AI 前沿日报 · 数据文件（由 scripts/refresh_news.py 生成，可手工编辑） */
 window.AI_DAILY_DATA = {
-  "updatedAt": "2026-12-24T14:33:12+08:00",
-  "edition": "2026-12-24",
+  "updatedAt": "2026-12-25T14:44:05+08:00",
+  "edition": "2026-12-25",
   "articles": [
+    {
+      "id": "auto-bf71fca583",
+      "title": "冲刺量产，小鹏机器人加码人才布局，2027年研发团队预计破千人",
+      "category": "model",
+      "date": "2026-12-25",
+      "time": "14:41",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4127274922367492?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "智能体",
+        "机器人"
+      ],
+      "summary": "从多方独立信源处获悉，小鹏副总裁顾捷不再担任动力总成中心负责人，将100%全职投入机器人业务，负责机器人整体硬件体系的建设和量产落地。据悉，小鹏机器人最近招揽了两名核心人才。",
+      "body": [
+        "从多方独立信源处获悉，小鹏副总裁顾捷不再担任动力总成中心负责人，将100%全职投入机器人业务，负责机器人整体硬件体系的建设和量产落地。据悉，小鹏机器人最近招揽了两名核心人才。一位此前获中国科学院大学博士学位，曾在阿里达摩院工作，目前担任小鹏技术产品总监，负责小鹏具身智能技术产品管理与拆解。另一位是机器人算法领域资深研究科学家，此前获新加坡南洋理工大学博士学位，曾在上海人工智能实验室工作，目前负责小鹏机器人System2 高阶决策模型与智能体系统的产研工作。（21财经）"
+      ]
+    },
+    {
+      "id": "auto-3662473a1d",
+      "title": "可灵4.0用户观察｜超7000条评论、3组跨代实测：36氪AI测评独家深度评测",
+      "category": "model",
+      "date": "2026-12-25",
+      "time": "14:29",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4121576025231369?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "多模态"
+      ],
+      "summary": "引言｜4.0夯爆了，普通人一句话也能成片？ 打开可灵4.0官网，最先映入眼帘的不是一串技术参数，而是一支充满视觉冲击力的宣传片。",
+      "body": [
+        "打开可灵4.0官网，最先映入眼帘的不是一串技术参数，而是一支充满视觉冲击力的宣传片。",
+        "从跑车爆炸到弹道射出，从武侠打斗的刀光剑影到高空跳伞的大场面运镜，整体动作衔接都无比丝滑。之前偏向于文戏细腻情感表达的灵这次大幅度强化了动作表现力，赋予创作者更加自由的空间和更炸裂的生成效果。",
+        "视频来源：Keling官网： https://kling.ai/feature/kling-4-ai-video-generation 此前，可灵3.0已经能够生成相当惊艳的电影感画面，但在36氪AI测评《霸王别姬·前世今生》的原创测试中，我们发现，复杂空间调度、多人交互和连续动作仍然需要大量拆分镜头。3.0已经是一个不错的摄影师，但创作者还得承担不少导演和剪辑师的工作。"
+      ]
+    },
+    {
+      "id": "auto-88f381e5f8",
+      "title": "软银搁置AI数据中心子公司SB Energy上市计划",
+      "category": "industry",
+      "date": "2026-12-25",
+      "time": "14:21",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4127255587002884?f=rss",
+      "featured": false,
+      "tags": [
+        "算力",
+        "融资"
+      ],
+      "summary": "12月25日，知情人士透露，软银集团已搁置旗下人工智能（AI）数据中心子公司SB Energy的首次公开募股（IPO）计划。",
+      "body": [
+        "12月25日，知情人士透露，软银集团已搁置旗下人工智能（AI）数据中心子公司SB Energy的首次公开募股（IPO）计划。随着市场对美国AI基础设施建设融资前景的疑虑升温，这项原定以500亿至600亿美元估值募资50亿至70亿美元的上市方案被迫按下暂停键。受此消息影响，软银集团股价在12月25日东京股市下跌2.5%。（新浪财经）"
+      ]
+    },
+    {
+      "id": "auto-d8720d2ddd",
+      "title": "欧态推出CGM专属芯片曜戟Solaris",
+      "category": "industry",
+      "date": "2026-12-25",
+      "time": "13:50",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4127225298868743?f=rss",
+      "featured": false,
+      "tags": [
+        "算力"
+      ],
+      "summary": "36氪获悉，12月25日，欧态科技（无锡）有限公司（简称“欧态”）宣布，其自主设计的用于CGM（持续葡萄糖监测系统，即动态血糖仪）产品的BLE+ADC单片全集成SoC芯片“曜戟 Solaris”",
+      "body": [
+        "36氪获悉，12月25日，欧态科技（无锡）有限公司（简称“欧态”）宣布，其自主设计的用于CGM（持续葡萄糖监测系统，即动态血糖仪）产品的BLE+ADC单片全集成SoC芯片“曜戟 Solaris”，已完成流片及测试验证。"
+      ]
+    },
+    {
+      "id": "auto-d690cfed22",
+      "title": "高盛：AI通胀影响或明年见顶，存储价格2028年明显回落",
+      "category": "industry",
+      "date": "2026-12-25",
+      "time": "13:45",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4127220394957569?f=rss",
+      "featured": false,
+      "tags": [
+        "算力"
+      ],
+      "summary": "高盛最新研究估算，AI相关价格压力目前对美国核心PCE同比涨幅的贡献约为0.5个百分点，而明年，这一贡献将降至0.15个百分点，并在2028年转负，降至负0.05个百分点。",
+      "body": [
+        "高盛最新研究估算，AI相关价格压力目前对美国核心PCE同比涨幅的贡献约为0.5个百分点，而明年，这一贡献将降至0.15个百分点，并在2028年转负，降至负0.05个百分点。这意味着AI对美国通胀的影响将由“推动因素”转为轻微拖累。高盛将AI向消费价格的传导分为四个渠道：计算机软件及配件；计算机及其他消费电子；电力；以及铜、铝等工业金属。其中，存储芯片是本轮价格压力的核心变量。高盛指出，2026年整体存储产品价格上涨约300%，是AI相关通胀的最大来源之一。而高盛分析师预计，到2027年第四季度，整体存储产品价格涨幅将大幅放缓至约10%—15%；到2028年，则将转为下降约15%。分产品看，2027年NAND闪存价格预计下跌5%，DRAM价格预计上涨12%；到2028年，两类产品预计分别下跌13%和17%。（财联社）"
+      ]
+    },
+    {
+      "id": "auto-fac08961e8",
+      "title": "AI 重构增长，老板请回答！20余位重磅嘉宾给出答案 | 2027节点增长大会",
+      "category": "model",
+      "date": "2026-12-25",
+      "time": "12:12",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8249428.html",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "大会围绕“周期之问”“价值主张”“产业扎根”“未来趋势”“创业真相”五大篇章展开，层层递进，从穿越周期需要什么底层能力，到AI叠加全球化如何成就品牌高度",
+      "body": [
+        "大会围绕“周期之问”“价值主张”“产业扎根”“未来趋势”“创业真相”五大篇章展开，层层递进，从穿越周期需要什么底层能力，到AI叠加全球化如何成就品牌高度，再到AI商业价值如何兑现、资本押注AI到底在投什么，直至年轻创业者如何落地、如何搭建体系，层层递进。"
+      ]
+    },
+    {
+      "id": "auto-d6f266c56c",
+      "title": "顶不住AI的压力，手机厂商又打起了砍掉充电器的主意",
+      "category": "model",
+      "date": "2026-12-25",
+      "time": "11:17",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8252655.html",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "AI产业在疯狂做加法，手机行业却不得不开始做减法。",
+      "body": [
+        "AI产业在疯狂做加法，手机行业却不得不开始做减法。"
+      ]
+    },
+    {
+      "id": "auto-a279b218f4",
+      "title": "AI进车企车间什么能做，什么不能做？",
+      "category": "model",
+      "date": "2026-12-25",
+      "time": "11:15",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8252754.html",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "AI进车间并不是一口气吃下整条研发链，而是先挑有据可查、有章可循的活儿，慢慢往前挪。",
+      "body": [
+        "AI进车间并不是一口气吃下整条研发链，而是先挑有据可查、有章可循的活儿，慢慢往前挪。"
+      ]
+    },
+    {
+      "id": "auto-c486139ebe",
+      "title": "具身大脑之争，中联重科把模型装进挖掘机",
+      "category": "model",
+      "date": "2026-12-25",
+      "time": "10:49",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8249409.html",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "机器人"
+      ],
+      "summary": "快思考与机器人本体、物理场景绑定，仍需要结合硬件与实际工况开展针对性研发，这也是装备厂商研发人形机器人的价值所在。",
+      "body": [
+        "快思考与机器人本体、物理场景绑定，仍需要结合硬件与实际工况开展针对性研发，这也是装备厂商研发人形机器人的价值所在。"
+      ]
+    },
+    {
+      "id": "auto-a22d422b3d",
+      "title": "最前线丨AI烹饪品牌虎一科技收购纽交所上市公司旗下品牌",
+      "category": "industry",
+      "date": "2026-12-25",
+      "time": "10:22",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4127019412953858?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "融资"
+      ],
+      "summary": "图源/企业 本文约 1400 字，建议阅读 3 分钟 作者丨欧雪 编辑丨袁斯来 无线温度探针的行业座次正在重排。 硬氪获悉",
+      "body": [
+        "图源/企业 本文约 1400 字，建议阅读 3 分钟 作者丨欧雪 编辑丨袁斯来 无线温度探针的行业座次正在重排。",
+        "硬氪获悉，AI烹饪品牌虎一科技（Typhur）已与美国纽交所上市公司Traeger, Inc.（NYSE: COOK）签署正式收购协议，将收购无线温度探针品类开创者MEATER。交易完成后，虎一科技将同时拥有Typhur与MEATER两大品牌。",
+        "MEATER于2015年创立于英国，开创了真无线智能肉类温度探针品类。2021年，木颗粒烤炉品牌Traeger以约1亿美元将其收购。五年后，收购方换成了2024年才推出首款产品的Typhur。"
+      ]
+    },
+    {
+      "id": "auto-7d4125bffb",
+      "title": "8点1氪丨宏胜多部门降薪，娃哈哈一员工实发月工资8.61元；追觅确认重返CES；美股全线收涨，Anthropic创上市新高",
+      "category": "industry",
+      "date": "2026-12-25",
+      "time": "08:07",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4126886746905345?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "智能体",
+        "多模态"
+      ],
+      "summary": "今日热点导览 曝字节跳动Seed吴永辉即将离职 追觅考虑变卖旗下人形机器人公司？魔法原子：正在核查事实 百度、光环新网等入股芯展速 苹果OLED触控屏新款MacBook Pro销量低迷 软银与Spa…",
+      "body": [
+        "今日热点导览 曝字节跳动Seed吴永辉即将离职 追觅考虑变卖旗下人形机器人公司？魔法原子：正在核查事实 百度、光环新网等入股芯展速 苹果OLED触控屏新款MacBook Pro销量低迷 软银与SpaceX就Starlink Mobile V2签署协议 TOP3大新闻 宏胜多部门降薪，娃哈哈新的董事会已在筹备 12月23日，从娃哈哈知情人士处独家了解到，娃哈哈下沙基地百余名员工，就工厂停工等问题向公司寻求解决方案。下午，娃哈哈一名董事、下沙基地工会主席及一名基地副总与5名员工代表，展开了一场沟通会。另外一边，宏胜饮料集团有限公司的状况似乎也没有更好。记者从多名知情人士处获悉，本月起宏胜陆续通知员工有关薪酬调整的计划，涉及多个部门。有知情人士称，23日晚上已有部分员工接到降薪通知，降幅约为年薪的10%。据知情人士转述，在23日下午的沟通会上，娃哈哈相关负责人透露，半个月左右公司会召开董事会，就重大事项作出决策。当下的诸多问题或许将在这次董事会上得到解决或答案。",
+        "娃哈哈员工降薪的时间或可追溯至2025年。受访员工称，起初降幅较小，进入2026年后，收入下降更为明显。第一财经记者从娃哈哈海宁基地（以下简称“海宁”）、下沙基地及宏胜多家分公司的员工处了解到，已有员工连续数月收入下降。一名下沙员工告诉第一财经记者，他今年有大半年的实发工资仅百余元，工资变动前未收到通知。一位海宁知情人士称，有员工正常上班21天，12月收到的实发工资为8.61元。另有其他基地员工表示，曾收到一笔2.34元的实发工资。",
+        "有海宁知情人士称，降薪主要涉及劳动合同仍与娃哈哈签订的员工，部分员工的“月收入从1万元降至3000多元”。“海宁没有停工，（降薪）针对娃哈哈的员工。”该人士说。据知情人士透露，12月18日，下沙基地员工曾就停工、降薪和无法打卡等问题向公司寻求原因。员工当时被告知，相关问题将在12月23日前后得到明确答复。（第一财经） 追觅回应重返CES：将不设独立展台，安排团队赴现场与合作伙伴开展商务交流及业务对接 12月24日有消息称，追觅将重返CES 2027。追觅科技回应称，今年CES期间，追觅将不设独立展台，而是安排团队赴现场，与全球合作伙伴开展商务交流及业务对接。现阶段，我们更希望将有限的资源投入到产品、经营和客户服务中，以更加务实的方式推进全球业务。（第一财经） 美股三大指数集体收涨，Anthropic股价创上市以来新高 36氪获悉，12月24日收盘，美股三大指数集体上涨，道指涨0.86%，纳指涨0.63%，标普500指数涨0.71%。大型科技股多数上涨，Anthropic涨超2%，收盘价创上市以来新高；微软、奈飞、谷歌涨超1%，苹果、Meta、英伟达、亚马逊小幅上涨；SK海力士跌超2%，英特尔跌超1%。热门中概股涨多跌少，哔哩哔哩、理想汽车涨超2%，小鹏集团、蔚来、网易、京东、老虎证券涨超1%；爱奇艺、名创优品小幅下挫。"
+      ]
+    },
+    {
+      "id": "auto-0d675fa357",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "category": "model",
+      "date": "2026-12-25",
+      "time": "06:32",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "featured": false,
+      "tags": [
+        "智能体"
+      ],
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, b…",
+      "body": [
+        "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+      ]
+    },
     {
       "id": "auto-c6a2feafb8",
       "title": "Bolt正考虑分拆自动驾驶业务部门以吸引投资者",
@@ -5177,219 +5395,6 @@ window.AI_DAILY_DATA = {
       "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly record…",
       "body": [
         "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates."
-      ]
-    },
-    {
-      "id": "auto-9885601a3e",
-      "title": "斯科特·阿伦森：AI实验室可能掌握重大密码分析突破，P≠NP证明或已不再遥远",
-      "category": "model",
-      "date": "2026-11-29",
-      "time": "09:40",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4090159095298436?f=rss",
-      "featured": false,
-      "tags": [
-        "安全"
-      ],
-      "summary": "美国理论计算机科学家斯科特·阿伦森11月25日和27日在个人博客发文称，OpenAI和Anthropic近期在数学及理论计算机科学领域取得一系列突破",
-      "body": [
-        "美国理论计算机科学家斯科特·阿伦森11月25日和27日在个人博客发文称，OpenAI和Anthropic近期在数学及理论计算机科学领域取得一系列突破，包括证明矩阵乘法指数为9/4、证明VNP不等于VP，以及改进傅里叶变换线性电路复杂度界限。他认为，AI正逐步攻克长期悬而未决的复杂性理论难题，证明P≠NP可能已不再遥远。阿伦森还表示，根据多个可靠消息来源，他几乎可以确定，AI实验室目前掌握着一项或多项尚未公开的重大密码分析突破，部分进展可能涉及对现有密码系统的威胁。不过，他尚未掌握具体细节，也无法确认这些突破的性质，因此不愿传播未经核实的传闻。他强调，P≠NP本身并不意味着RSA等现有加密系统已被破解，也不能据此判断相关密码系统的安全性。（界面新闻）"
-      ]
-    },
-    {
-      "id": "auto-f7fe358c6e",
-      "title": "Edge AI Daily 早报（11月29日）",
-      "category": "industry",
-      "date": "2026-11-29",
-      "time": "08:44",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8221674.html",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "智能体",
-        "算力"
-      ],
-      "summary": "马斯克称谷歌拟增租SpaceX算力，高带宽集群租金上行；OpenAI反诉苹果，AI硬件入口与供应链竞争升级。iPhone Duo中国五周销量43.57万台，集邦预计2026年全球出货约500万部。",
-      "body": [
-        "马斯克称谷歌拟增租SpaceX算力，高带宽集群租金上行；OpenAI反诉苹果，AI硬件入口与供应链竞争升级。iPhone Duo中国五周销量43.57万台，集邦预计2026年全球出货约500万部。三星因Maxell专利遭ITC有限排除令。Grok Bot拟公司化，智能体组织能力成门槛。Jev推动模型从生成转向决策；英伟达限制中国先进AI算力。"
-      ]
-    },
-    {
-      "id": "auto-84da8c2624",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "category": "model",
-      "date": "2026-11-29",
-      "time": "04:45",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging ce…",
-      "body": [
-        "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work."
-      ]
-    },
-    {
-      "id": "auto-80b8048383",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "category": "policy",
-      "date": "2026-11-29",
-      "time": "01:46",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "body": [
-        "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own."
-      ]
-    },
-    {
-      "id": "auto-5a75b579b9",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "category": "model",
-      "date": "2026-11-28",
-      "time": "22:00",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "body": [
-        "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models."
-      ]
-    },
-    {
-      "id": "auto-dbcdbe7115",
-      "title": "美团每年砸百亿做AI，王兴不想只做外卖生意",
-      "category": "model",
-      "date": "2026-11-28",
-      "time": "21:14",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8220970.html",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "外卖竞争降温后，美团的利润开始修复，AI投入也到了需要进一步检验成效的时候。",
-      "body": [
-        "外卖竞争降温后，美团的利润开始修复，AI投入也到了需要进一步检验成效的时候。"
-      ]
-    },
-    {
-      "id": "auto-452d53544b",
-      "title": "AI短剧，正把游戏踹下吸金王座",
-      "category": "model",
-      "date": "2026-11-28",
-      "time": "20:40",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8221355.html",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "游戏这门年入三千亿的爽感生意，面临着被AI短剧高效绞杀的局面。",
-      "body": [
-        "游戏这门年入三千亿的爽感生意，面临着被AI短剧高效绞杀的局面。"
-      ]
-    },
-    {
-      "id": "auto-dde3bf4690",
-      "title": "家电卖场为“讨好”AI，正在到处“表演”科技生活",
-      "category": "model",
-      "date": "2026-11-28",
-      "time": "20:40",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8221334.html",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "万平大店越开越多，AI 能填满家电卖场的空场子吗？",
-      "body": [
-        "万平大店越开越多，AI 能填满家电卖场的空场子吗？"
-      ]
-    },
-    {
-      "id": "auto-7a9d71417a",
-      "title": "何小鹏的物理AI野心，已经超出了汽车行业",
-      "category": "model",
-      "date": "2026-11-28",
-      "time": "20:04",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8221505.html",
-      "featured": false,
-      "tags": [
-        "机器人"
-      ],
-      "summary": "从汽车到人形机器人，小鹏押注物理AI，商业化成为下一道门槛。",
-      "body": [
-        "从汽车到人形机器人，小鹏押注物理AI，商业化成为下一道门槛。"
-      ]
-    },
-    {
-      "id": "auto-50ff49ace0",
-      "title": "【数智周报】 黄仁勋回归英伟达，恢复CEO职务；Anthropic CEO以IPO发行价出售337.8万股，套现约2.8亿美元；英伟达暂停向四个东南亚国家出货服务器",
-      "category": "industry",
-      "date": "2026-11-28",
-      "time": "18:37",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8221485.html",
-      "featured": false,
-      "tags": [
-        "算力",
-        "融资"
-      ],
-      "summary": "（11月23日~11月28日）黄仁勋将于12月3日出席美国国会参议院听证会；马斯克称SpaceX AI已落后对手，出租算力比自研更划算；月之暗面宣布Kimi科研支持计划开放申请",
-      "body": [
-        "（11月23日~11月28日）黄仁勋将于12月3日出席美国国会参议院听证会；马斯克称SpaceX AI已落后对手，出租算力比自研更划算；月之暗面宣布Kimi科研支持计划开放申请"
-      ]
-    },
-    {
-      "id": "auto-2fb7293c72",
-      "title": "何小鹏：机器人交付后首年预计实现良好盈利",
-      "category": "industry",
-      "date": "2026-11-28",
-      "time": "17:58",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4089097945250439?f=rss",
-      "featured": false,
-      "tags": [
-        "政策",
-        "机器人",
-        "安全"
-      ],
-      "summary": "小鹏集团董事长、CEO何小鹏表示，机器人作为小鹏的生态产品，交付后首年预计实现良好盈利。技术上IRON已实现全身运控与视听感知打通，触觉是主要攻关难点，压力、扭力等触觉能力有望今明两年取得突破",
-      "body": [
-        "小鹏集团董事长、CEO何小鹏表示，机器人作为小鹏的生态产品，交付后首年预计实现良好盈利。技术上IRON已实现全身运控与视听感知打通，触觉是主要攻关难点，压力、扭力等触觉能力有望今明两年取得突破，期待明年科技日展示新进展。产品设计已兼顾海外多语言、安全、隐私合规要求，将先在国内交付，再拓展海外市场。（证券时报）"
-      ]
-    },
-    {
-      "id": "auto-5ac2c40c5c",
-      "title": "融资数千万元，律动造物想让材料AI从实验室走进工厂",
-      "category": "industry",
-      "date": "2026-11-28",
-      "time": "17:10",
-      "source": "36氪",
-      "url": "https://36kr.com/p/4089197345421957?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "智能体",
-        "融资"
-      ],
-      "summary": "律动造物创始人谢童 文｜赵芮 编辑｜张雨忻 近年来，AI正在从帮科学家查找资料、处理数据，走向直接参与科研，甚至尝试自主设计和执行实验。这一方向也被称为AI for Science（AI4S）。",
-      "body": [
-        "律动造物创始人谢童 文｜赵芮 编辑｜张雨忻 近年来，AI正在从帮科学家查找资料、处理数据，走向直接参与科研，甚至尝试自主设计和执行实验。这一方向也被称为AI for Science（AI4S）。",
-        "材料科学是AI4S发展较快的方向之一。过去，科学家要从大量材料组合中反复试验，寻找符合要求的新材料；如今，AI已经能够帮助预测材料性能、筛选配方、设计实验，缩短早期研发过程。",
-        "但目前，材料学AI4S正在面临的一道难题是：如何从实验室走向工业生产。"
       ]
     }
   ]
