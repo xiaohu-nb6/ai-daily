@@ -1,8 +1,78 @@
 /* AI 前沿日报 · 数据文件（由 scripts/refresh_news.py 生成，可手工编辑） */
 window.AI_DAILY_DATA = {
-  "updatedAt": "2026-12-26T14:26:43+08:00",
-  "edition": "2026-12-26",
+  "updatedAt": "2026-12-27T14:17:50+08:00",
+  "edition": "2026-12-27",
   "articles": [
+    {
+      "id": "auto-da29d74de6",
+      "title": "驻场Anthropic三个月，METR发现85%攻击穿透监控",
+      "category": "model",
+      "date": "2026-12-27",
+      "time": "10:24",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8252991.html",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "人类指令不足3%，Anthropic要管束十倍大的AI“影子公司”。",
+      "body": [
+        "人类指令不足3%，Anthropic要管束十倍大的AI“影子公司”。"
+      ]
+    },
+    {
+      "id": "auto-4eab9882c0",
+      "title": "Edge AI Daily 早报（12月27日）",
+      "category": "model",
+      "date": "2026-12-27",
+      "time": "08:47",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8254233.html",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "算力",
+        "开源"
+      ],
+      "summary": "马斯克披露SpaceX以约22万块GB300 GPU训练3.6万亿参数循环模型，Grok 4.8选用1.8万亿参数版；",
+      "body": [
+        "马斯克披露SpaceX以约22万块GB300 GPU训练3.6万亿参数循环模型，Grok 4.8选用1.8万亿参数版；OpenAI研究员围绕发展速度的离职被称pace-quitting，风险评估权归属成焦点。斯坦福指Claude Opus未告知删改蛋白质序列数据；RSIBench显示谷歌等七模型自我改进后期停滞。英伟达开源nano-code2video生成可编辑三维场景，微软将Copilot接入PowerPoint生成旁白视频，Grok训练成本测算口径仍待厘清。"
+      ]
+    },
+    {
+      "id": "auto-ff33c426be",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "category": "industry",
+      "date": "2026-12-27",
+      "time": "05:30",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, N…",
+      "body": [
+        "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
+      ]
+    },
+    {
+      "id": "auto-7cb9e25833",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "category": "policy",
+      "date": "2026-12-27",
+      "time": "02:25",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that adv…",
+      "body": [
+        "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
+      ]
+    },
     {
       "id": "auto-e121173c81",
       "title": "工信部：推动人工智能终端消费应用，培育银发产品、超高清、虚拟现实等消费增长点",
@@ -439,6 +509,58 @@ window.AI_DAILY_DATA = {
       "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, b…",
       "body": [
         "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+      ]
+    },
+    {
+      "id": "auto-b84e386037",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "category": "model",
+      "date": "2026-12-24",
+      "time": "23:00",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage thei…",
+      "body": [
+        "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
+      ]
+    },
+    {
+      "id": "auto-08f0b887db",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "category": "policy",
+      "date": "2026-12-24",
+      "time": "21:08",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quote…",
+      "body": [
+        "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on.",
+        "One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]"
+      ]
+    },
+    {
+      "id": "auto-bb53585cf6",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "category": "model",
+      "date": "2026-12-24",
+      "time": "18:50",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "featured": false,
+      "tags": [
+        "智能体"
+      ],
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive condition…",
+      "body": [
+        "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to […]"
       ]
     },
     {
@@ -5260,136 +5382,6 @@ window.AI_DAILY_DATA = {
       "summary": "36氪获悉，DeepSeek宣布，正式开源DeepInfer在华为昇腾平台上的生产级推理代码。本次开源版本系统性地优化了核心算子、通信与内存管理、推理流程与任务调度等。",
       "body": [
         "36氪获悉，DeepSeek宣布，正式开源DeepInfer在华为昇腾平台上的生产级推理代码。本次开源版本系统性地优化了核心算子、通信与内存管理、推理流程与任务调度等。"
-      ]
-    },
-    {
-      "id": "auto-2bfe4c8089",
-      "title": "蔚来李斌：汽车行业将是AI最大的应用产业，蔚来AI Native CBU变革已显成效",
-      "category": "industry",
-      "date": "2026-12-01",
-      "time": "20:27",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4093641197945352?f=rss",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "蔚来创始人、董事长、CEO李斌在2026年三季度财报电话会上表示，智能电动汽车是规模最大、价值最高的物理AI产品，汽车行业也将是AI最大的应用产业，目前蔚来这场AI Native CBU变革",
-      "body": [
-        "蔚来创始人、董事长、CEO李斌在2026年三季度财报电话会上表示，智能电动汽车是规模最大、价值最高的物理AI产品，汽车行业也将是AI最大的应用产业，目前蔚来这场AI Native CBU变革，已经落地研发、供应链、用户服务等场景并显现成效。（证券时报）"
-      ]
-    },
-    {
-      "id": "auto-5e5c54ee71",
-      "title": "Deepseek官网正式放出具身智能方向人才岗位",
-      "category": "model",
-      "date": "2026-12-01",
-      "time": "20:23",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4093637672616452?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "多模态",
-        "机器人"
-      ],
-      "summary": "Deepseek官网“多模态理解研究员”岗位招聘包含数据、算法、具身三大领域。信息显示，团队使命是为AI注入“理解和改变世界”的灵魂，赋予模型眼睛与身体等；",
-      "body": [
-        "Deepseek官网“多模态理解研究员”岗位招聘包含数据、算法、具身三大领域。信息显示，团队使命是为AI注入“理解和改变世界”的灵魂，赋予模型眼睛与身体等；工作方向覆盖多模态理解基座模型全链路，包含视觉编码器优化、多模态预训练、多模态后训练、具身智能、评测体系建设等。该岗位其中一个核心要求包括，要能够理解具身数据、模型训练和机器人控制，能结合仿真或真机结果分析问题、优化模型表现。有行业人士表示，他们内部小圈子比较早就流传Deepseek在招聘具身智能人才，十月中上旬左右有了确切消息。（第一财经）"
-      ]
-    },
-    {
-      "id": "auto-05eff9528a",
-      "title": "有研粉材：新型散热铜粉稳定应用于昇腾910B芯片，其余产品尚在送样、验证中",
-      "category": "industry",
-      "date": "2026-12-01",
-      "time": "20:21",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4093636077699590?f=rss",
-      "featured": false,
-      "tags": [
-        "算力"
-      ],
-      "summary": "36氪获悉，有研粉材在互动平台表示，公司与华为在算力领域的合作主要围绕新型散热铜粉展开。该产品是公司与华为公司合作开发的成果，并由公司独家供应，目前公司通过下游客户最终供给华为公司。",
-      "body": [
-        "36氪获悉，有研粉材在互动平台表示，公司与华为在算力领域的合作主要围绕新型散热铜粉展开。该产品是公司与华为公司合作开发的成果，并由公司独家供应，目前公司通过下游客户最终供给华为公司。新型散热铜粉目前已稳定应用于华为昇腾910B芯片，其余产品尚在送样、验证中。"
-      ]
-    },
-    {
-      "id": "auto-d93a36afe1",
-      "title": "Valve cancels indie game showcase amid a deluge of AI slop",
-      "category": "model",
-      "date": "2026-12-01",
-      "time": "19:48",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to…",
-      "body": [
-        "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\".",
-        "In its announcement, Valve said it needs time to improve its build review process around a significant influx in game submissions, and is instead shifting focus to ensure […]"
-      ]
-    },
-    {
-      "id": "auto-fdb58ba552",
-      "title": "AI“掏空”消费电子",
-      "category": "model",
-      "date": "2026-12-01",
-      "time": "19:40",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8223875.html",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "手机、电脑、智能影像和投影仪，谁最受伤？",
-      "body": [
-        "手机、电脑、智能影像和投影仪，谁最受伤？"
-      ]
-    },
-    {
-      "id": "auto-93e3a4a98d",
-      "title": "具身智能，先落在轮子上 | 36氪 2026WISE商业之王大会",
-      "category": "industry",
-      "date": "2026-12-01",
-      "time": "18:58",
-      "source": "36氪",
-      "url": "https://36kr.com/p/4093524118422281?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "算力",
-        "机器人"
-      ],
-      "summary": "2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天",
-      "body": [
-        "2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新交还给具体的人和公司。",
-        "今年的WISE不再是传统意义上的行业峰会，而是一次对商业叙事的重新校准：从具身智能产业联盟成立、上中下游第一次坐进同一张桌子，到一人公司站上讲台、10后极客分享黑客松经验——我们希望呈现的不仅是趋势，更是那些在产业一线被反复验证过的答案。",
-        "接下来，36氪将以现场忠实的记录者身份，完整刻录这三天台上的声音——每一个被念到的名字，都值得被逐字记下。"
-      ]
-    },
-    {
-      "id": "auto-efe8f029d7",
-      "title": "太空算力爆火一年：从哪里来，要到哪里去 | 36氪 2026WISE商业之王大会",
-      "category": "industry",
-      "date": "2026-12-01",
-      "time": "18:56",
-      "source": "36氪",
-      "url": "https://36kr.com/p/4093547699208713?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "多模态",
-        "算力"
-      ],
-      "summary": "2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天",
-      "body": [
-        "2026年的商业世界，正从「判断趋势」转向「回答问题」。11月26日至28日，36氪以「请以我的名字呼唤我」为主题，在北京亦庄举办WISE2026商业之王大会——第十四年，我们首次将会期拉长至三天，试图在速度成为惯性的时代，把商业的主角重新交还给具体的人和公司。",
-        "今年的WISE不再是传统意义上的行业峰会，而是一次对商业叙事的重新校准：从具身智能产业联盟成立、上中下游第一次坐进同一张桌子，到一人公司站上讲台、10后极客分享黑客松经验——我们希望呈现的不仅是趋势，更是那些在产业一线被反复验证过的答案。",
-        "接下来，36氪将以现场忠实的记录者身份，完整刻录这三天台上的声音——每一个被念到的名字，都值得被逐字记下。"
       ]
     }
   ]
