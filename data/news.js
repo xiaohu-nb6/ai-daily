@@ -1,8 +1,223 @@
 /* AI 前沿日报 · 数据文件（由 scripts/refresh_news.py 生成，可手工编辑） */
 window.AI_DAILY_DATA = {
-  "updatedAt": "2026-12-27T14:17:50+08:00",
-  "edition": "2026-12-27",
+  "updatedAt": "2026-12-28T15:12:00+08:00",
+  "edition": "2026-12-28",
   "articles": [
+    {
+      "id": "auto-42f96ee4e9",
+      "title": "继OpenAI和Anthropic后，谷歌限制Gemini用于破解现有密码学系统",
+      "category": "model",
+      "date": "2026-12-28",
+      "time": "15:07",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4131547869259273?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "安全"
+      ],
+      "summary": "12月27日，谷歌旗下人工智能研究机构DeepMind宣布，已开始为最新的Gemini Carbon及Neon模型部署专项安全防护措施，限制用户利用其人工智能模型破解广泛使用的密码学系统。",
+      "body": [
+        "12月27日，谷歌旗下人工智能研究机构DeepMind宣布，已开始为最新的Gemini Carbon及Neon模型部署专项安全防护措施，限制用户利用其人工智能模型破解广泛使用的密码学系统。随着人工智能在数学及密码分析领域的能力快速提升，传统加密技术面临的安全风险正在加速显现，银行业也开始加快推进抗量子密码技术的部署。（新浪财经）"
+      ]
+    },
+    {
+      "id": "auto-92b18423dc",
+      "title": "港股大模型股持续下挫，智谱跌超15%",
+      "category": "model",
+      "date": "2026-12-28",
+      "time": "14:26",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4131507546384135?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型"
+      ],
+      "summary": "36氪获悉，港股大模型股持续下挫，智谱跌超15%，MINIMAX-W跌超7%。",
+      "body": [
+        "36氪获悉，港股大模型股持续下挫，智谱跌超15%，MINIMAX-W跌超7%。"
+      ]
+    },
+    {
+      "id": "auto-d00bd4e655",
+      "title": "知情人称有企业被AI盗划几千万，金蝶用友紧急发出风险提示",
+      "category": "model",
+      "date": "2026-12-28",
+      "time": "14:05",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4131486331201028?f=rss",
+      "featured": false,
+      "tags": [
+        "安全"
+      ],
+      "summary": "国内50余家第三方支付机构的银企直连业务端口及相关结算账户遭到黑客借助AI工具发起的入侵。涉事企业多使用金蝶、用友等主流ERP系统，个别企业账户资金被盗划数百万元，部分攻击链条还涉及第四方接口。",
+      "body": [
+        "国内50余家第三方支付机构的银企直连业务端口及相关结算账户遭到黑客借助AI工具发起的入侵。涉事企业多使用金蝶、用友等主流ERP系统，个别企业账户资金被盗划数百万元，部分攻击链条还涉及第四方接口。记者从金蝶内部人士了解到，上周已紧急通知客户关闭银企互联相关服务器，暂停通过ERP系统发起支付指令。“断电就用不了银企互联了，物理上就断了这个从ERP发起支付的指令。”该人士对记者表示，据其了解，已有数家规模较大的客户被转走数百万元至数千万元资金。截至发稿，金蝶、用友尚未就此次事件向记者作进一步回复，也未对上述金额予以确认。（第一财经）"
+      ]
+    },
+    {
+      "id": "auto-235dfaacbf",
+      "title": "奇安信上线“AI攻击风险雷达”",
+      "category": "model",
+      "date": "2026-12-28",
+      "time": "13:34",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4131456541222657?f=rss",
+      "featured": false,
+      "tags": [
+        "智能体",
+        "安全"
+      ],
+      "summary": "36氪获悉，近日，奇安信威胁情报中心正式上线“AI攻击风险雷达”，对外提供专项AI攻击情报，应对AI攻击从工具辅助向智能体自动化演进带来的安全挑战。",
+      "body": [
+        "36氪获悉，近日，奇安信威胁情报中心正式上线“AI攻击风险雷达”，对外提供专项AI攻击情报，应对AI攻击从工具辅助向智能体自动化演进带来的安全挑战。奇安信监测数据显示，12月中旬以来，公开披露的AI攻击事件密集增加，近两个月收到的安全事件应急请求已远超今年上半年总和。目前，该雷达已收录超过40个活跃于真实网络环境的AI攻击框架，高频利用漏洞中，2026年新披露的漏洞占比超过50%。奇安信指出，AI正加速攻击全流程自动化，大幅降低网络攻击成本，留给企业修复漏洞的时间窗口正从“周”缩短至“天”。"
+      ]
+    },
+    {
+      "id": "auto-ee5ca451e7",
+      "title": "InfiX.ai创始人杨红霞：Scaling Law没有失效，枯竭的是互联网数据",
+      "category": "model",
+      "date": "2026-12-28",
+      "time": "13:14",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8253975.html",
+      "featured": false,
+      "tags": [
+        "大模型"
+      ],
+      "summary": "大模型造不出知识，行业知识要靠“模型飞轮”流动起来。",
+      "body": [
+        "大模型造不出知识，行业知识要靠“模型飞轮”流动起来。"
+      ]
+    },
+    {
+      "id": "auto-bab688d3b2",
+      "title": "优必选联合茉莉奶白，落地全球首家具身智能机器人茶饮旗舰店｜最前线",
+      "category": "industry",
+      "date": "2026-12-28",
+      "time": "12:06",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4131369112790528?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "多模态",
+        "机器人"
+      ],
+      "summary": "作者｜黄楠 编辑｜袁斯来 12月28日，茉莉奶白与优必选合作的具身智能机器人茶饮旗舰店正式开业，用户可在现场体验机器人迎宾、点单、表演、互动、制茶等服务。",
+      "body": [
+        "作者｜黄楠 编辑｜袁斯来 12月28日，茉莉奶白与优必选合作的具身智能机器人茶饮旗舰店正式开业，用户可在现场体验机器人迎宾、点单、表演、互动、制茶等服务。这是人形机器人从展台演示走向线下消费门店日常运营的一次落地尝试。",
+        "全球首家具身智能机器人茶饮旗舰店（图源/企业） 具体到门店动线，不同机器人按分工承担对应功能。商用人形机器人Walker C1基于VLN+VLA视觉语言大模型，完成迎宾、空间导览、活动主持等工作，覆盖顾客进店、参观、体验、打卡全流程，能够根据现场环境动态调整交互逻辑与动作。",
+        "超仿生人形机器人U1 Pro搭载Resonance-LM情感大模型，在顾客等候、饮品介绍、取餐等环节进行交互，依托场景化对话提升门店互动体验。"
+      ]
+    },
+    {
+      "id": "auto-8e86b716de",
+      "title": "何伟文：芯片铁幕和美国AI三大风险",
+      "category": "industry",
+      "date": "2026-12-28",
+      "time": "11:14",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8254979.html",
+      "featured": false,
+      "tags": [
+        "算力",
+        "安全"
+      ],
+      "summary": "12月21日美众院331-0通过《2026年出口管制现代化法》，全面阻断对华先进芯片与算力服务，强制盟友150天对齐；中方坚决反对反制，法案将反噬美国AI投资。",
+      "body": [
+        "12月21日美众院331-0通过《2026年出口管制现代化法》，全面阻断对华先进芯片与算力服务，强制盟友150天对齐；中方坚决反对反制，法案将反噬美国AI投资。"
+      ]
+    },
+    {
+      "id": "auto-fc90bccbf9",
+      "title": "2027年，AI眼镜的牌桌上还能剩下几家？",
+      "category": "model",
+      "date": "2026-12-28",
+      "time": "10:51",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8254672.html",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "如果说2025年是AI眼镜的入场年，那么2026年，行业已经开始进入一场更现实的竞争。",
+      "body": [
+        "如果说2025年是AI眼镜的入场年，那么2026年，行业已经开始进入一场更现实的竞争。"
+      ]
+    },
+    {
+      "id": "auto-5b974f2d5b",
+      "title": "卷完云端，大模型公司开始抢机器人了？",
+      "category": "model",
+      "date": "2026-12-28",
+      "time": "10:51",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8254675.html",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "机器人"
+      ],
+      "summary": "DeepSeek正在用投资和招聘拼凑一张具身地图",
+      "body": [
+        "DeepSeek正在用投资和招聘拼凑一张具身地图"
+      ]
+    },
+    {
+      "id": "auto-7df7222453",
+      "title": "硅谷精英：左手AI，右手玄学",
+      "category": "industry",
+      "date": "2026-12-28",
+      "time": "09:54",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8254626.html",
+      "featured": false,
+      "tags": [
+        "算力"
+      ],
+      "summary": "绕了一圈，那些掌握着最先进算力的人，又重新抬头望向了星空。",
+      "body": [
+        "绕了一圈，那些掌握着最先进算力的人，又重新抬头望向了星空。"
+      ]
+    },
+    {
+      "id": "auto-cdbeb1115b",
+      "title": "8点1氪丨雷军：暂无造火箭计划；开业仅四个多月，贾国龙旗下“天边羊多”首店停业；Anthropic在东亚收书超850吨，扫描后全部销毁",
+      "category": "industry",
+      "date": "2026-12-28",
+      "time": "08:05",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4131132002199046?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "多模态",
+        "算力"
+      ],
+      "summary": "今日热点导览 个人所得税App更名为“个人税费” 美团进军线下健身房，推出品牌“香蕉熊” 抖音治理同质化短剧，严重雷同账号当月限额上传 全球房价连跌16个季度",
+      "body": [
+        "今日热点导览 个人所得税App更名为“个人税费” 美团进军线下健身房，推出品牌“香蕉熊” 抖音治理同质化短剧，严重雷同账号当月限额上传 全球房价连跌16个季度，为2008年以来最长连续跌幅 韩股2026年盘点：上半年暴涨、下半年暴跌，年内涨幅几乎抹平 TOP3大新闻 雷军：暂无造火箭计划 12月25日，小米集团创始人、董事长兼CEO雷军在哈尔滨开启直播，直播间的弹幕化身“许愿池”，纷纷追问小米下一步的计划，面对网友从MPV、摩托车到火箭、机器人的接连追问，雷军颇为“耐心”地回应称：“可以肯定地告诉大家，任何新产品计划都不能说，希望大家理解，但10年之内不会造摩托车，目前也没有造火箭的计划。”（澎湃新闻） 贾国龙旗下“天边羊多”首店停业，开业仅四个多月 12月27日，记者获悉，贾国龙旗下“天边”系列第二个独立品牌“天边羊多”全国首店已暂停营业。对此，每经记者向内蒙古西贝餐饮集团有限公司（以下简称西贝）求证并询问暂停原因，截至发稿，暂未获得回应。每经记者在大众点评平台看到，“天边羊多”北京丰科万达店当前状态已显示为“暂停营业”。多位接近西贝的相关人士向每经记者独家确认，该门店已于12月21日正式停止运营，后续是重启、调整后换牌或是彻底撤店，目前尚无最终定论。（每日经济新闻） 美国AI巨头Anthropic被曝从东亚地区扫货超850吨实体书，扫描投喂AI后销毁 据央视新闻报道，购买实体书、拆脊扫描后进行销毁，如今已成为美国人工智能公司为了以更低成本获取语料的途径。根据CCTV国际时讯此前报道，美国AI公司已将目光投向全球实体书市场：元宇宙（Meta）平台公司通过其内部代号“羊皮纸项目”的计划，采购并破坏性扫描多达2000万册图书；亚马逊公司被调查发现在拉斯维加斯对大批量图书进行切脊、扫描后销毁；安特罗匹克公司（Anthropic）更是被曝已将其触角伸至东亚，从韩国、日本及中国台湾地区购入合计超过850吨、约数十万册的纸质书，扫描后销毁。（央视新闻） AI最前沿 马斯克：AI或将在2027年全方位超越人类 北京时间12月25日，SpaceX创始人埃隆·马斯克在社交平台X上表示：“到2027年，数字超级智能（Digital super intelligence）将全方位超越几乎所有（甚至可能是全部）人类。”马斯克当天转发了一名用户的帖文。该帖援引麻省理工学院物理学家马克斯·泰格马克（Max Tegmark）的观点，讨论人类可能在2027年失去对AI的控制。马斯克近期已多次谈及AI超越人类的议题。他在12月初接受美国播客主持人蒂姆·普尔（Tim Pool）采访时表示，世界已经进入“奇点”阶段，并称“10年或15年后，很可能会有数十亿个机器人。人工智能也就是超级智能，将比全人类加起来聪明几个数量级。”（澎湃新闻） 中国日均词元调用量，超1200万亿 据国家数据局消息，截至2026年11月底，中国日均词元调用量已超过1200万亿。这一数据从2024年初的1000亿增至今年6月的500万亿，近半年时间又增长了一倍多。（财联社） 今年2月以来，OpenAI、Anthropic和DeepMind，至少16名研究人员、工程师离职 当全球AI巨头争分夺秒地推出更强大的大模型时，一批亲手参与大模型研发的人却接连选择辞职。据统计，自今年2月以来，OpenAI、Anthropic和谷歌DeepMind已有至少16名研究人员和工程师离职。翻看其中多人的辞职声明，字里行间都透露出对AI发展速度的焦虑。有人担心人类很快就会失去对AI的控制，有人开始怀疑自己供职的公司是否还有存在的价值，甚至有人直言，留给人类避免灭绝的时间可能已经不多了。为此，TechCrunch专门造了一个新词——“Pace-quitting”，用来形容这股因AI发展过快而掀起的离职潮。（财联社） 多家中国公司抵制Anthropic 据报道，Anthropic公司被曝大量使用全球各类知识内容训练大模型，其中包括侵犯他人知识产权的盗版资料，以及通过破坏性方式扫描的纸质书籍。但Anthropic却限制外界使用其AI模型进行AI领域的研究，还对中国地区的用户实施无差别访问限制。这些举动引发了全球科技界和广大网民的反感。近日，多家中国公司宣布采取多种行动，抵制Anthropic使用本公司的劳动成果。除中国公司外，海外科技界人士也对Anthropic的种种行为表达强烈不满。截至26日，MITNC-1.0许可协议在代码托管与协作开发平台GitHub上已获得超2万个关注收藏，大量开发者试图通过这一协议以及其他技术手段对Anthropic进行反制。（第一财经） 大公司/大事件 SK海力士宣布完成HBM4E的研发并提前启动量产 SK海力士12月27日宣布，公司已完成面向AI的下一代超高性能DRAM新产品HBM4E的开发，并提前开始量产。该产品较上一代HBM4，性能和能效均实现全面提升。其引脚速率达16Gbps以上，实现了业界最高水平的数据处理速度，并将能效提升20%以上，满足了客户在多样化人工智能系统环境中的性能要求。（财联社） 抖音治理同质化短剧，严重雷同账号当月限额上传 抖音集团短剧创作者中心发布“同质化AI剧治理公告”，将根据AI剧内容的同质化程度及其对平台生态的影响，对相关内容和发布账号实施治理，并动态监控供给变化。首批治理账号通知将于12月28日发送，被认定为严重同质化内容集中的账号，将被限制当月AI短剧上传数量。（新浪科技） 全球房价连跌16个季度，为2008年以来最长连续跌幅 据英国《金融时报》中文网27日报道，全球房价正经历近二十年前开始记录以来持续时间最长的实际跌势，高企的借贷成本和不断上升的通胀正压低房产价值。潘默·利伯伦(Panmure Liberum)首席经济学家西蒙·弗伦奇(Simon French)表示：“我们看到，全球金融周期正通过资金成本上升而显现：融资变贵，降低了人们的购买力，并给包括住房在内的许多资产类别带来下行压力。”“我认为，未来12个月全球房地产价格仍将承压；再往后，情况就难以预料了。”（中新经纬） 美团进军线下健身房，推出品牌“香蕉熊” 12月26日消息，鞭牛士发现，美团推出24小时自助健身品牌“香蕉熊”，正式入局自助健身赛道。小红书平台显示，账号“香蕉熊自助健身”已经认证上线，简介“美团旗下｜香蕉熊24H自助健身”，多条招商笔记正在对外招募合伙人。根据披露信息，香蕉熊主打约200㎡规模的社区门店，采用无人值守的24小时自助模式，会员卡方面，当前设有健身次卡、月卡、季卡、年卡等产品，其中新客首店次卡8元、次卡24.9元、月卡179元、季卡349元、年卡999元。（鞭牛士） 山东首趟直达香港高铁列车开行 12月28日6时56分，G870次列车从青岛站始发前往香港西九龙站，山东省首趟直达香港特别行政区的高铁列车成功开行。G870次（济南西站变更为G871）列车6时56分自青岛站始发，途经济南西、合肥西、南昌西、深圳北等27个车站，串联沿途5省18市，于当日20时10分抵达香港西九龙站，全程运行13小时14分。（央视新闻） 个人所得税App更名为“个人税费” 12月26日，21世纪经济报道小编登录手机应用商店发现，个人所得税App进行了更名，更名为“个人税费”App。苹果App Store、华为应用市场更新日志均显示，此次版本更新提及“优化部分功能的用户体验”。国家税务总局微信公众号此前消息，2027年度个人所得税专项附加扣除信息确认将在2026年12月31日截止，税务部门提醒，符合条件的居民个人请及时通过个人所得税App进行信息确认。（21世纪经济报道） Tim称影视飓风几乎没人实际用手剪片 12月26日，2026大疆校园创作者大会在深圳举行。大会上影视飓风的潘天鸿（Tim）推荐多款AI软件，称自家公司几乎没人实际用手在剪。他笑称“也就我跟你们说些掏心窝子的话，别人报班听这些要花两万”。（羊城晚报） 谷歌限制Gemini协助破解加密 谷歌DeepMind周日表示，已经为最新Gemini模型Carbon和Neon上线防护机制，防止用户利用它们破解主流加密软件。公司在博客中称，同时会更新禁止使用条款，明确禁止借助其模型破解这类加密技术。谷歌称，人工智能正在快速加剧互联网加密体系面临的风险。谷歌表示，这套防护机制只会针对少量特定提问。安全团队仍然可以使用Gemini完成向后量子加密迁移的代码开发，模型也可用于密码分析相关课程学习。谷歌承认，防护机制偶尔会拦截合法请求。（新浪财经） 有报道称三星电子发生数据泄露，员工个人信息外泄 韩国《韩民族日报》周日报道称，三星电子发生数据泄露事件，超过1,600条包含个人信息的记录遭到泄露，其中包括员工的电话号码。该报援引了韩国国会议员金炯渊办公室获得的文件。该报援引事故报告称，一名黑客从三星电子半导体部门一家承包商的源代码存储库中窃取了数字证书，并利用该证书访问三星电子的内部文件共享平台，下载了文件。三星电子已限制外部访问，并收紧私钥生成和存储方面的规定，正在等待韩国互联网振兴院的调查结果。",
+        "韩股2026年盘点：上半年暴涨、下半年暴跌，年内涨幅几乎抹平 韩国股市今年经历前所未有的大幅波动，上半年接连创下涨幅纪录，下半年却急转直下。韩国综合股价指数（KOSPI）一度突破9000点大关，随后在全球主要股指中跌幅靠前，几乎抹掉全年全部涨幅。KOSPI上半年大涨101.4%，涨幅居全球股市之首。但进入下半年，受美伊长期冲突推高油价、加息、市场担忧巨额AI投资回报等因素压制，投资者情绪转弱，股指大幅下行。英伟达首席执行官黄仁勋被曝丑闻，也令市场对这家美国芯片企业主导的AI融资体系产生疑虑。受多重因素影响，KOSPI在11月23日盘中下探至4586.80点，12月回落至5000点附近。（新浪财经） 全球IPO资金向AI企业集中 全球新股发行（IPO）市场中，资金明显向人工智能企业集中。2026年相关募资规模较上年翻番，达到3806亿美元（约合61万亿日元），其中Anthropic、SpaceX两家公司的募资额占到总量的一半。另一方面，非科技领域募资规模下滑，市场表现冷暖分化。（新浪财经） 苹果、伯克希尔成为AI交易对冲标的 今年以来，当芯片股频频遭遇重挫时，科技巨头苹果和投资巨头伯克希尔·哈撒韦却屡屡逆势上涨，成为华尔街对冲人工智能（AI）交易风险的意外之选。据相关统计，在1997年以来的典型年份，费城半导体指数单日下跌至少2%时，苹果逆势上涨的比例通常仅为七分之一左右，伯克希尔则不足三分之一。这意味着，苹果今年的逆势上涨比例达到历史通常水平的约四倍。（新浪财经） 李在明宣布：启动核潜艇建造程序 韩国总统李在明26日在社交媒体上宣布，韩国已启动核动力潜艇建造程序，将通过落实相关预算，着手展开详细的设计工作。李在明称，韩国可以凭借自主技术建造核动力潜艇。根据此前韩美两国元首达成的协议，美方已同意韩国将核材料用于潜艇建造。目前，韩美双方正就从美国引进潜艇燃料用浓缩铀的相关程序进行协商。2025年11月，李在明宣布韩美敲定两国关税和国家安全磋商成果文件“联合事实清单”。根据该清单，韩美通过协商，就共同推进韩国建造核动力潜艇事宜达成一致。（澎湃新闻） 高盛：今年存储芯片价格已暴涨300%，预计2028年转跌 美国知名投行高盛最新发布报告说，今年强劲的市场需求推动全球存储芯片价格上涨约300%，到2028年，芯片价格将迎来周期性下跌，对通胀的影响也将减弱。这份报告由高盛首席美国经济学家大卫·梅里克团队撰写。梅里克团队指出，受人工智能数据中心的爆发式需求推动，今年全球存储芯片价格涨幅达到约300%。涨价潮还持续向消费电子终端传导，受存储成本飙升推动，预计到2027年底，电脑和智能手机价格仍将分别上涨10%和5%。（央视财经） 德国2026年工业产出预计连续第五年下降 据德国工业联合会预测，2026年德国工业产出将下降1.5%，为连续第五年下降。德新社12月26日援引德国工业联合会负责人塔娅·根纳的话报道，2026年，德国许多工厂以远低于产能的水平运转，越来越多的中小企业倒闭，这威胁到支撑德国工业的供应链。根纳表示，由于成本高昂，德国在吸引新投资的竞争中被其他欧洲国家甩在后面。投资和新的生产线正越来越多地转移到国外，导致德国工业产出和就业岗位减少。据德国工业联合会之前估计，德国每月约有1.5万个工业岗位流失。（新华社） 娃哈哈巢湖工厂已正式关停，绝大多数员工签了0.6N离职补偿协议 娃哈哈又一座老工厂关停了。12月26日，娃哈哈巢湖工厂一位生产主管向记者证实，该工厂已经在12月24日关停，绝大多数员工签署了0.6N的离职补偿协议，部分员工的补偿款已经到账。关停的巢湖工厂成立于1999年，这家工厂今年8月份刚刚更名，更名前是“巢湖娃哈哈饮料有限公司”，更名后为“巢湖宏胜饮料有限公司”。据《中国新闻周刊》，虽然名字变成了宏胜，但巢湖工厂一位生产主管告诉记者：“巢湖工厂一直在生产娃哈哈产品，主要包括八宝粥、纯净水和AD钙奶，直至今年12月24日才停产。”（21世纪经济报道） 风投巨头投资“脱衣”应用和性爱聊天机器人：将女性照片脱衣并换上比基尼，提供有性暗示聊天功能 据英国《金融时报》中文网26日报道，颇具影响力的风投巨头安德里森·霍洛维茨（Andreessen Horowitz）已向提供露骨对话或图像的人工智能公司投资数亿美元，其中一些公司允许用户虚拟脱去照片中人物的衣服。安德里森·霍洛维茨公司创立于2009年，是全球规模最大、投资最活跃的风险投资公司之一，持有SpaceX、OpenAI、Databricks和Anduril的股份。（中新经纬） 整理丨 昌怡"
+      ]
+    },
+    {
+      "id": "auto-1e5bbc73e5",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "category": "industry",
+      "date": "2026-12-28",
+      "time": "06:15",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that…",
+      "body": [
+        "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\""
+      ]
+    },
     {
       "id": "auto-da29d74de6",
       "title": "驻场Anthropic三个月，METR发现85%攻击穿透监控",
@@ -5168,220 +5383,6 @@ window.AI_DAILY_DATA = {
       "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the codin…",
       "body": [
         "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\""
-      ]
-    },
-    {
-      "id": "auto-1625a53ab1",
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "category": "industry",
-      "date": "2026-12-03",
-      "time": "00:55",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China.",
-      "body": [
-        "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China.",
-        "He also testified that JD Vance had pressured Nvidia's board to reinstate him."
-      ]
-    },
-    {
-      "id": "auto-0232c2ff0c",
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "category": "model",
-      "date": "2026-12-03",
-      "time": "00:00",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure…",
-      "body": [
-        "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says."
-      ]
-    },
-    {
-      "id": "auto-d39c523cab",
-      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-      "category": "policy",
-      "date": "2026-12-02",
-      "time": "23:55",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their f…",
-      "body": [
-        "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled.",
-        "In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations.",
-        "The new image labeling rule […]"
-      ]
-    },
-    {
-      "id": "auto-72eeec54e5",
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "category": "model",
-      "date": "2026-12-02",
-      "time": "22:35",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
-      "body": [
-        "OpenAI is also updating ChatGPT mobile app's design with a tab for dots."
-      ]
-    },
-    {
-      "id": "auto-4510ebb1a7",
-      "title": "OpenAI just dropped the cost of Dots by $80 a month",
-      "category": "model",
-      "date": "2026-12-02",
-      "time": "22:21",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the…",
-      "body": [
-        "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced.",
-        "OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users.",
-        "Dots are also coming to the European Economic Area, the […]"
-      ]
-    },
-    {
-      "id": "auto-a5027a6017",
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "category": "model",
-      "date": "2026-12-02",
-      "time": "22:00",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Clau…",
-      "body": [
-        "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time."
-      ]
-    },
-    {
-      "id": "auto-ec2d2e905e",
-      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-      "category": "policy",
-      "date": "2026-12-02",
-      "time": "21:01",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's glob…",
-      "body": [
-        "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them."
-      ]
-    },
-    {
-      "id": "auto-a3779f7b86",
-      "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
-      "category": "model",
-      "date": "2026-12-01",
-      "time": "22:55",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
-      "featured": false,
-      "tags": [
-        "算力"
-      ],
-      "summary": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect…",
-      "body": [
-        "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space.",
-        "They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, built for cableless, […]"
-      ]
-    },
-    {
-      "id": "auto-3a3b5c71d1",
-      "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
-      "category": "industry",
-      "date": "2026-12-01",
-      "time": "22:00",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "The startup offers a connected breath-testing device and app that provide users with at-home insigh…",
-      "body": [
-        "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S."
-      ]
-    },
-    {
-      "id": "auto-de666f8f05",
-      "title": "美股大型科技股盘前涨多跌少，英伟达涨超4%",
-      "category": "model",
-      "date": "2026-12-01",
-      "time": "20:46",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4093659882930945?f=rss",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "36氪获悉，美股大型科技股盘前涨多跌少，截至发稿，英伟达涨超4%，SK海力士涨超3%，英特尔涨超2%，闪迪涨超1%，Meta涨0.63%，特斯拉涨0.49%，谷歌涨0.35%；",
-      "body": [
-        "36氪获悉，美股大型科技股盘前涨多跌少，截至发稿，英伟达涨超4%，SK海力士涨超3%，英特尔涨超2%，闪迪涨超1%，Meta涨0.63%，特斯拉涨0.49%，谷歌涨0.35%；亚马逊跌超1%，苹果跌0.59%，微软跌0.47%，奈飞跌0.3%。"
-      ]
-    },
-    {
-      "id": "auto-89a1c3aab3",
-      "title": "币安的 AI 会劝人少交易吗？我们在曼谷问了何一",
-      "category": "model",
-      "date": "2026-12-01",
-      "time": "20:38",
-      "source": "36氪",
-      "url": "https://36kr.com/p/4093116375368201?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "开源",
-        "安全"
-      ],
-      "summary": "11月28日，在曼谷的一场媒体群访中，36氪问了币安联合创始人、联席CEO何一一个问题：假如对一个用户最有利的选择是少交易，甚至不交易，币安的AI会给出这样的建议吗？",
-      "body": [
-        "11月28日，在曼谷的一场媒体群访中，36氪问了币安联合创始人、联席CEO何一一个问题：假如对一个用户最有利的选择是少交易，甚至不交易，币安的AI会给出这样的建议吗？如果这意味着平台要少收手续费，公司靠哪些产品规则或考核指标，确保用户利益优先？",
-        "何一从利润谈起。她说，行业有红利的时候，利润自然高，等竞争成熟，利润就会变薄。她算的是另一笔账。平台有足够多的用户，哪怕从每个人身上赚很少的钱，生意也能做下去。",
-        "一天后，在另一场面向华语用户的问答里，一位做新手教育的内容创作者，从用户一侧追问用户的利益和平台的手续费收入该如何平衡。何一这次说得很直接：“手续费确实是我们的核心商业模型。” 同一个周末，媒体和用户都在追问这件事，有个很现实的原因。币安已经开始展示如何用一句自然语言指令生成交易策略。当软件可以接手更多决定，一个人原先要犹豫几次才会做的事，现在可能只需要开一次口。这些被省掉的犹豫里，有多少本该保留？"
-      ]
-    },
-    {
-      "id": "auto-fa98446f24",
-      "title": "DeepSeek开源生产级昇腾推理代码",
-      "category": "model",
-      "date": "2026-12-01",
-      "time": "20:38",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4093652279902724?f=rss",
-      "featured": false,
-      "tags": [
-        "开源"
-      ],
-      "summary": "36氪获悉，DeepSeek宣布，正式开源DeepInfer在华为昇腾平台上的生产级推理代码。本次开源版本系统性地优化了核心算子、通信与内存管理、推理流程与任务调度等。",
-      "body": [
-        "36氪获悉，DeepSeek宣布，正式开源DeepInfer在华为昇腾平台上的生产级推理代码。本次开源版本系统性地优化了核心算子、通信与内存管理、推理流程与任务调度等。"
       ]
     }
   ]
