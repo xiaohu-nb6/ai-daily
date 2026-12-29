@@ -1,8 +1,221 @@
 /* AI 前沿日报 · 数据文件（由 scripts/refresh_news.py 生成，可手工编辑） */
 window.AI_DAILY_DATA = {
-  "updatedAt": "2026-12-28T15:12:00+08:00",
-  "edition": "2026-12-28",
+  "updatedAt": "2026-12-29T15:32:47+08:00",
+  "edition": "2026-12-29",
   "articles": [
+    {
+      "id": "auto-a872cdf722",
+      "title": "机器人亏本进厂，优艾智合上市前两天“踩刹车”",
+      "category": "industry",
+      "date": "2026-12-29",
+      "time": "15:11",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8255984.html",
+      "featured": false,
+      "tags": [
+        "融资",
+        "机器人"
+      ],
+      "summary": "优艾智合表示，将全额退回认购款，同时仍致力于在适当时候完成全球发售及上市。",
+      "body": [
+        "优艾智合表示，将全额退回认购款，同时仍致力于在适当时候完成全球发售及上市。"
+      ]
+    },
+    {
+      "id": "auto-9296422b86",
+      "title": "人形机器人量产前夜，关节模组正在迎来一场变化",
+      "category": "model",
+      "date": "2026-12-29",
+      "time": "15:11",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8256328.html",
+      "featured": false,
+      "tags": [
+        "机器人"
+      ],
+      "summary": "人形机器人这场竞争，哪家整机企业能笑到最后还不好说，做关节的倒是先成了赢家。",
+      "body": [
+        "人形机器人这场竞争，哪家整机企业能笑到最后还不好说，做关节的倒是先成了赢家。"
+      ]
+    },
+    {
+      "id": "auto-9873dc53ea",
+      "title": "高盛预计：明年AI投资支出达1.4万亿美元",
+      "category": "industry",
+      "date": "2026-12-29",
+      "time": "14:53",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4132940792948228?f=rss",
+      "featured": false,
+      "tags": [
+        "算力"
+      ],
+      "summary": "高盛最新发布的研究报告预计，即使美国各地社区正在组织反对数据中心建设，但到明年年底，美国AI年化支出仍将达到1.4万亿美元，这意味着投资规模将较今年再增加5000亿美元。",
+      "body": [
+        "高盛最新发布的研究报告预计，即使美国各地社区正在组织反对数据中心建设，但到明年年底，美国AI年化支出仍将达到1.4万亿美元，这意味着投资规模将较今年再增加5000亿美元。不过，高盛似乎更担心2028年的情况：届时，投入大量资本的AI企业可能面临来自股东的更多拷问，科技企业高管们急需拿出足够优秀的收入成绩来证明AI支出的回报前景。（新浪财经）"
+      ]
+    },
+    {
+      "id": "auto-7beec9aa79",
+      "title": "刘强东内部启动“涅槃计划”：在AI、机器人浪潮下力保京东一线员工岗位",
+      "category": "model",
+      "date": "2026-12-29",
+      "time": "14:52",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4132948742694405?f=rss",
+      "featured": false,
+      "tags": [
+        "智能体",
+        "机器人"
+      ],
+      "summary": "京东集团宣布，将在江苏宿迁落地全球第一个智能体全球运控中心，同步启用京东集团机器人全球运控中心、京东集团无人机全球运控中心、京东集团无人车全球运控中心。",
+      "body": [
+        "京东集团宣布，将在江苏宿迁落地全球第一个智能体全球运控中心，同步启用京东集团机器人全球运控中心、京东集团无人机全球运控中心、京东集团无人车全球运控中心。京东集团SEC副主席、京东集团CEO许冉现场表示，未来五年，京东将以JoyAI、具身智能、六大中心作为物理AI的“三驾马车”，完成超百亿次真实世界任务。",
+        "而AI时代，如何保住百万员工的就业岗位？许冉现场分享称，今年，京东集团创始人刘强东在京东内部启动了“涅槃计划”，根本目的就是，在AI、机器人的浪潮中，尽最大努力保住员工，尤其是一线员工的就业岗位。（每经网）"
+      ]
+    },
+    {
+      "id": "auto-edab65e9f5",
+      "title": "马斯克回应英伟达芯片打折传闻：与其他客户同价",
+      "category": "industry",
+      "date": "2026-12-29",
+      "time": "14:47",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4132943535908608?f=rss",
+      "featured": false,
+      "tags": [
+        "算力"
+      ],
+      "summary": "SpaceX首席执行官马斯克在社交平台称，“据我所知，我们支付的价格和其他所有人一样。英伟达在定价一致性方面非常严格。",
+      "body": [
+        "SpaceX首席执行官马斯克在社交平台称，“据我所知，我们支付的价格和其他所有人一样。英伟达在定价一致性方面非常严格。我们正在与英伟达合作开发基于Vera Rubin平台的Starmind版本，但这已是公开信息。（新浪财经）"
+      ]
+    },
+    {
+      "id": "auto-560aa24f20",
+      "title": "安芯网盾姜向前：AI安全时代，一根火柴就可能点燃一栋大楼",
+      "category": "model",
+      "date": "2026-12-29",
+      "time": "11:45",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8255946.html",
+      "featured": false,
+      "tags": [
+        "安全"
+      ],
+      "summary": "AI可能进一步放大网络安全攻守双方的力量差距。",
+      "body": [
+        "AI可能进一步放大网络安全攻守双方的力量差距。"
+      ]
+    },
+    {
+      "id": "auto-fa14e41968",
+      "title": "OpenAI连发8篇论文，剑指世界七大数学难题之一",
+      "category": "model",
+      "date": "2026-12-29",
+      "time": "11:42",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8256147.html",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "公开8篇相互关联的研究手稿，共计2478页。",
+      "body": [
+        "公开8篇相互关联的研究手稿，共计2478页。"
+      ]
+    },
+    {
+      "id": "auto-6261d75770",
+      "title": "8点1氪丨中国境内发现针对人工智能开发环境的木马病毒；“羊了个羊”成被执行人，官方回应；人工智能法草案提请全国人大常委会初次审议",
+      "category": "industry",
+      "date": "2026-12-29",
+      "time": "07:53",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4132535926433283?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "智能体",
+        "多模态"
+      ],
+      "summary": "今日热点导览 大疆竞业纠纷仲裁结果出炉，裁决三名前员工支付违约金 从开源授权到内容访问，多家公司对Anthropic设限 谷歌Gemini加密码学护栏",
+      "body": [
+        "今日热点导览 大疆竞业纠纷仲裁结果出炉，裁决三名前员工支付违约金 从开源授权到内容访问，多家公司对Anthropic设限 谷歌Gemini加密码学护栏，禁止用Gemini破解密码系统 泄密、违规做求职辅导，字节跳动三季度辞退86名员工 OpenAI四季度营收增长放缓，表现落后内部预期 TOP3大新闻 中国境内发现针对人工智能开发环境的木马病毒 近日，国家计算机病毒应急处理中心和计算机病毒防治技术国家工程实验室依托国家计算机病毒协同分析平台在中国境内发现针对Windows平台人工智能开发环境的木马病毒，该木马病毒伪装成Windows系统服务隐藏在操作系统后台长期驻留，不仅利用本机的CPU和GPU算力恶意“挖矿”，还意图窃取用户的人工智能编程助手以及用户浏览器中存储的登录凭据，可能造成用户个人和所在单位敏感信息泄露以及经济损失。（央视新闻） “羊了个羊”成被执行人，官方回应：公司和股东之间因公司治理事项产生的纠纷 36氪获悉，天眼查法律诉讼信息显示，近日，羊了个羊关联公司北京简游科技有限公司新增一则被执行人信息，执行法院为北京市海淀区人民法院。该公司成立于2021年1月，法定代表人为张佳旭，注册资本约131.6万人民币，经营范围包括软件开发、动漫游戏开发、数字内容制作服务等，由张佳旭、厦门雷霆网络科技股份有限公司、天津简乐企业管理咨询合伙企业（有限合伙）共同持股。",
+        "12月28日，《羊了个羊》官方发布声明回应网传“成被执行人”一事。官方表示，公司各项业务、合作均正常开展，游戏持续稳定运行。本次相关执行案件，是公司和股东之间因公司治理事项产生的纠纷，判决不涉及金钱给付，不涉及债务清偿或偿付能力问题。",
+        "人工智能法草案提请全国人大常委会会议初次审议 《中华人民共和国人工智能法（草案）》12月28日提请十四届全国人大常委会第二十六次会议初次审议。人工智能法是中国人工智能领域的基础性、综合性立法，立足人工智能发展形势、国内治理需求和全球治理能力建设，全面阐释自主创新、应用牵引、生态协同、开放共赢、安全可控的中国特色人工智能发展之路，保障人工智能以人为本、向上向善、造福人类，向全球贡献人工智能治理中国方案。草案从人工智能发展、治理和国际合作等方面作出规定，同时为人工智能在各行业应用发展预留制度空间，共6章81条。（财联社） AI最前沿 谷歌Gemini加密码学护栏，禁止用Gemini破解密码系统 Alphabet旗下的谷歌当地时间周日（27日）宣布，已开始为最新的Gemini Carbon和Neon模型部署专门的密码分析防护措施，防止用户利用其破解广泛使用的加密方案，或削弱密码学所依赖的数学难度假设。谷歌DeepMind同时表示，将更新《生成式AI禁止使用政策》，进一步明确禁止利用模型降低主流加密技术的安全性。谷歌的最新举措指向了一个趋势：AI模型的使用边界正在从网络攻击、恶意代码生成等传统风险，延伸至密码分析和底层数学研究。"
+      ]
+    },
+    {
+      "id": "auto-abed226909",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "category": "model",
+      "date": "2026-12-29",
+      "time": "06:30",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating constr…",
+      "body": [
+        "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
+      ]
+    },
+    {
+      "id": "auto-11c9bc71a5",
+      "title": "Can a word-guessing game keep AI under control?",
+      "category": "model",
+      "date": "2026-12-29",
+      "time": "05:27",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not…",
+      "body": [
+        "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+      ]
+    },
+    {
+      "id": "auto-1932125017",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "category": "industry",
+      "date": "2026-12-29",
+      "time": "04:33",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share…",
+      "body": [
+        "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
+      ]
+    },
+    {
+      "id": "auto-5f23c9befd",
+      "title": "I’m ready to hand my inbox over to AI",
+      "category": "model",
+      "date": "2026-12-29",
+      "time": "00:33",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "I never want to look directly into my email inbox ever again.",
+      "body": [
+        "I never want to look directly into my email inbox ever again.",
+        "I delete the emails, then they come right back the next day.",
+        "I unsubscribe from a list, and then somehow I'm signed right back up."
+      ]
+    },
     {
       "id": "auto-42f96ee4e9",
       "title": "继OpenAI和Anthropic后，谷歌限制Gemini用于破解现有密码学系统",
@@ -5173,216 +5386,6 @@ window.AI_DAILY_DATA = {
       "summary": "2026 年的企业 AI，正在走过 “接入即进步” 的阶段。接下来被反复追问的，不会是部署了多少个智能体，而是每一个岗位的账，能不能在损益表上算得清楚。",
       "body": [
         "2026 年的企业 AI，正在走过 “接入即进步” 的阶段。接下来被反复追问的，不会是部署了多少个智能体，而是每一个岗位的账，能不能在损益表上算得清楚。"
-      ]
-    },
-    {
-      "id": "auto-802f5749bd",
-      "title": "Edge AI Daily 早报（12月4日）",
-      "category": "model",
-      "date": "2026-12-04",
-      "time": "08:45",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8228099.html",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "智能体"
-      ],
-      "summary": "OpenAI周活12亿、付费超1亿，Dots及Salesforce、SpaceX合作推进智能体入口；AWS将Claude和OpenAI下沉企业机房",
-      "body": [
-        "OpenAI周活12亿、付费超1亿，Dots及Salesforce、SpaceX合作推进智能体入口；AWS将Claude和OpenAI下沉企业机房，Anthropic发布Managed Agents。谷歌推出0.39秒延迟Gemini 4 Live、搜索转向个人管家，微软Excel Copilot接入多模型。"
-      ]
-    },
-    {
-      "id": "auto-b23c69bc5a",
-      "title": "90后华人女首富做VC，意外赚走Anthropic上亿美元",
-      "category": "model",
-      "date": "2026-12-04",
-      "time": "08:43",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8227813.html",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "24岁做VC，31岁身家15亿美元，华人女生闯入硅谷财富圈。",
-      "body": [
-        "24岁做VC，31岁身家15亿美元，华人女生闯入硅谷财富圈。"
-      ]
-    },
-    {
-      "id": "auto-35c0d3e57a",
-      "title": "国金证券：端侧AI处于厚积薄发蓄势期",
-      "category": "industry",
-      "date": "2026-12-04",
-      "time": "08:37",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4097189879989510?f=rss",
-      "featured": false,
-      "tags": [
-        "算力"
-      ],
-      "summary": "36氪获悉，国金证券研报称，PCB产业链涨价已从上游材料（玻纤布盈利历史高位、CCL利润率超历史高位）传导至PCB端，2026年三季度是PCB第一个加速季度；",
-      "body": [
-        "36氪获悉，国金证券研报称，PCB产业链涨价已从上游材料（玻纤布盈利历史高位、CCL利润率超历史高位）传导至PCB端，2026年三季度是PCB第一个加速季度；技术迭代叙事强化—英伟达Rubin托盘内线束被PCB板取代、正交背板应用、CoWoP封装使载板价值向PCB转移，系统带宽扩容与柜内集成度提升对高端PCB/CCL提出多方位要求。端侧AI处于厚积薄发蓄势期，国产端侧SoC持续推进新品迭代，2027年有望迎来新产品导入及量产，AI眼镜等AI原生硬件加速落地。2027年看好半导体设备/材料、国产算力芯片、AI PCB/核心算力硬件及端侧AI硬件受益产业链。"
-      ]
-    },
-    {
-      "id": "auto-eb2fdeac6b",
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "category": "industry",
-      "date": "2026-12-04",
-      "time": "08:35",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip s…",
-      "body": [
-        "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive."
-      ]
-    },
-    {
-      "id": "auto-47348898bf",
-      "title": "马斯克：人形机器人预计2027年Q4实现规模化生产",
-      "category": "industry",
-      "date": "2026-12-04",
-      "time": "08:34",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4097187719316737?f=rss",
-      "featured": false,
-      "tags": [
-        "算力",
-        "机器人"
-      ],
-      "summary": "在特斯拉股东大会上，马斯克预计，人形机器人将于2027年四季度前后实现规模化生产，并表示目前几乎所有制造设备均由特斯拉自主生产。",
-      "body": [
-        "在特斯拉股东大会上，马斯克预计，人形机器人将于2027年四季度前后实现规模化生产，并表示目前几乎所有制造设备均由特斯拉自主生产。特斯拉人形机器人已在弗里蒙特工厂的大规模生产线上投产，目标年产能达到100万台。AI 5芯片预计将于明年第二季度实现量产，为人形机器人的智能化水平进一步提升提供支持。此外，特斯拉正在大力拓展太阳能领域的业务， 目标是在美国每年建设100吉瓦的太阳能产能。最新发布的Powercore产品计划于2027年投入运行。特斯拉得州储能超级工厂已正式投产，并启动Megapack 3生产。"
-      ]
-    },
-    {
-      "id": "auto-679af5cfdd",
-      "title": "白宫AI工作组要求前沿实验室年底前聘请外部安全审计机构",
-      "category": "policy",
-      "date": "2026-12-04",
-      "time": "08:30",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4097183722308867?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "安全"
-      ],
-      "summary": "据报道，白宫人工智能工作组负责人周四同意，将12月31日设为前沿实验室聘请外部安全审计机构的最后期限。报道称，人工智能公司承诺在1月底前建立模型安全内部管控机制。",
-      "body": [
-        "据报道，白宫人工智能工作组负责人周四同意，将12月31日设为前沿实验室聘请外部安全审计机构的最后期限。报道称，人工智能公司承诺在1月底前建立模型安全内部管控机制。据报道，工作组与前沿实验室达成的非约束性协议包括设定最后期限这一要求。（财联社）"
-      ]
-    },
-    {
-      "id": "auto-01b5d43d22",
-      "title": "Meta称与苹果关系逐渐缓和，认为苹果AI布局落后为双方合作创造机会",
-      "category": "industry",
-      "date": "2026-12-04",
-      "time": "08:25",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4097178899661826?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "算力"
-      ],
-      "summary": "当地时间12月3日，Meta首席技术官安德鲁·博斯沃思（Andrew Bosworth）表示，Meta与苹果之间长期紧张的关系正“逐日缓和”。",
-      "body": [
-        "当地时间12月3日，Meta首席技术官安德鲁·博斯沃思（Andrew Bosworth）表示，Meta与苹果之间长期紧张的关系正“逐日缓和”。他认为，苹果在人工智能领域面临的挑战，使其对外部合作更加开放，也让部分苹果员工开始考虑新的职业机会。博斯沃思称，苹果此前处于行业领先地位，缺乏与其他公司合作的动力，但其当前AI战略已使其在数据、算力、人才和模型等方面落后于行业同行。他表示，Meta希望与苹果在多个领域开展合作，同时也会继续竞争。（界面）"
-      ]
-    },
-    {
-      "id": "auto-3770bf8d4d",
-      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "category": "model",
-      "date": "2026-12-03",
-      "time": "04:46",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen…",
-      "body": [
-        "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators."
-      ]
-    },
-    {
-      "id": "auto-357123441e",
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "category": "model",
-      "date": "2026-12-03",
-      "time": "03:29",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, sim…",
-      "body": [
-        "The cyberattack targeting Perplexity was carried out using an open-source harness called Cairn, similar to the widely used Artex hacking tool."
-      ]
-    },
-    {
-      "id": "auto-92e5a697e1",
-      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-      "category": "model",
-      "date": "2026-12-03",
-      "time": "03:01",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says c…",
-      "body": [
-        "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation.",
-        "As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]"
-      ]
-    },
-    {
-      "id": "auto-dd9fdb488a",
-      "title": "Anthropic seemed poised to end privacy — then its research dropped",
-      "category": "policy",
-      "date": "2026-12-03",
-      "time": "02:55",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
-      "featured": false,
-      "tags": [
-        "融资"
-      ],
-      "summary": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or m…",
-      "body": [
-        "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it.",
-        "High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial infrastructure, and cryptocurrency."
-      ]
-    },
-    {
-      "id": "auto-9c1b967d27",
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "category": "model",
-      "date": "2026-12-03",
-      "time": "01:02",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the codin…",
-      "body": [
-        "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\""
       ]
     }
   ]
