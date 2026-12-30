@@ -1,8 +1,231 @@
 /* AI 前沿日报 · 数据文件（由 scripts/refresh_news.py 生成，可手工编辑） */
 window.AI_DAILY_DATA = {
-  "updatedAt": "2026-12-29T15:32:47+08:00",
-  "edition": "2026-12-29",
+  "updatedAt": "2026-12-30T14:58:46+08:00",
+  "edition": "2026-12-30",
   "articles": [
+    {
+      "id": "auto-8208b1dff1",
+      "title": "背后工作室获阅文集团投资，希望做出 AI 时代的《盛世天下》｜36氪融资首发",
+      "category": "industry",
+      "date": "2026-12-30",
+      "time": "14:50",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4127139571833353?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "多模态",
+        "融资"
+      ],
+      "summary": "文｜兰杰 编辑｜乔芊 36氪获悉，AI互动影视游戏公司背后工作室（Mystery Crown）近期完成了Pre-A轮融资，投资方是阅文集团。 据创始人刘亦周介绍，此轮融资主要用于拉升产能。",
+      "body": [
+        "文｜兰杰 编辑｜乔芊 36氪获悉，AI互动影视游戏公司背后工作室（Mystery Crown）近期完成了Pre-A轮融资，投资方是阅文集团。",
+        "据创始人刘亦周介绍，此轮融资主要用于拉升产能。二者的合作体现为，阅文提供IP与移动端发行渠道，背后工作室负责内容制作与Steam平台的发行、运营。",
+        "对于阅文来讲，选中背后工作室，是因为后者的游戏基因，以及在互动影游30多款不同类型的项目积累。"
+      ]
+    },
+    {
+      "id": "auto-a7f1c71366",
+      "title": "对Anthropic安全员Tao Lin的末日预言，先别太当真",
+      "category": "model",
+      "date": "2026-12-30",
+      "time": "14:35",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8257638.html",
+      "featured": false,
+      "tags": [
+        "安全"
+      ],
+      "summary": "Anthropic 安全研究员 Tao Lin 一段 62 分钟访谈，被剪成 9 分钟片段后，引发上百万次围观。",
+      "body": [
+        "Anthropic 安全研究员 Tao Lin 一段 62 分钟访谈，被剪成 9 分钟片段后，引发上百万次围观。"
+      ]
+    },
+    {
+      "id": "auto-819af450b5",
+      "title": "Anthropic的野望，与L5的逻辑不自洽",
+      "category": "model",
+      "date": "2026-12-30",
+      "time": "14:33",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8257543.html",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "当卖铲子的人终于忍不住亲自下矿，他采矿的每一铲，都在替自己挖空“只卖铲子”时那块最稳的地基。",
+      "body": [
+        "当卖铲子的人终于忍不住亲自下矿，他采矿的每一铲，都在替自己挖空“只卖铲子”时那块最稳的地基。"
+      ]
+    },
+    {
+      "id": "auto-f39a3c5e39",
+      "title": "小米发布通用机器人基座模型Xiaomi-Robotics-2",
+      "category": "model",
+      "date": "2026-12-30",
+      "time": "14:17",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4134314944816648?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "机器人"
+      ],
+      "summary": "36氪获悉，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型Xiaomi-Robotics-2。该模型可在未见过的环境中，仅凭自然语言指令完成200+开放任务",
+      "body": [
+        "36氪获悉，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型Xiaomi-Robotics-2。该模型可在未见过的环境中，仅凭自然语言指令完成200+开放任务，并支持复杂新任务低成本适配及真实场景长时间自主作业。"
+      ]
+    },
+    {
+      "id": "auto-b9a883170b",
+      "title": "原力灵机临界点签约共研，回应大模型冲击",
+      "category": "model",
+      "date": "2026-12-30",
+      "time": "11:56",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8257564.html",
+      "featured": false,
+      "tags": [
+        "大模型"
+      ],
+      "summary": "12月29日的签约仪式后，两位创始人用30多分钟回答了同一个问题，通用大模型冲到面前之后，模型加灵巧手的组合还剩多少空间。",
+      "body": [
+        "12月29日的签约仪式后，两位创始人用30多分钟回答了同一个问题，通用大模型冲到面前之后，模型加灵巧手的组合还剩多少空间。"
+      ]
+    },
+    {
+      "id": "auto-18cf7d1489",
+      "title": "36氪首发丨按摩理疗机器人公司完成近亿元融资，启赋资本、金沙江创投等领投，已累计部署数百台",
+      "category": "industry",
+      "date": "2026-12-30",
+      "time": "10:47",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4134121137939972?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "融资",
+        "机器人"
+      ],
+      "summary": "作者 | 乔钰杰 编辑 | 袁斯来 本文约3500字，建议阅读9分钟 硬氪获悉，广东具身风暴机器人有限公司（以下简称「风暴智能」）近日连续完成Pre-A轮及Pre-A+轮融资",
+      "body": [
+        "作者 | 乔钰杰 编辑 | 袁斯来 本文约3500字，建议阅读9分钟 硬氪获悉，广东具身风暴机器人有限公司（以下简称「风暴智能」）近日连续完成Pre-A轮及Pre-A+轮融资，累计融资金额近亿元人民币。其中，Pre-A轮由启赋资本、金沙江创投共同领投，产业方湖南灵犀资本跟投；Pre-A+轮由清智资本领投，洛可可创新设计集团等产业方跟投。向阳资本担任财务顾问。",
+        "风暴智能成立于2024年，是一家AI原生的智能理疗科技企业，自主研发人体感知、个性化决策与柔顺控制技术，旨在将传统依赖人工经验的身体护理服务转化为可标准化、规模化交付的智能服务。",
+        "创始人李晓辉博士毕业于新南威尔士大学系统与控制方向，曾在鹏城实验室从事具身智能研究；CTO莫继学博士毕业于哈尔滨工业大学机械工程方向，曾任深圳市人工智能与机器人研究院副研究员。"
+      ]
+    },
+    {
+      "id": "auto-54eaddedd3",
+      "title": "都说AI抢了人类工作，为什么今年韩国出生了45年最多的小孩？",
+      "category": "model",
+      "date": "2026-12-30",
+      "time": "10:47",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8257014.html",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "东亚出生率考试，多年垫底的国家，在2026年摘掉了倒数第一的帽子。",
+      "body": [
+        "东亚出生率考试，多年垫底的国家，在2026年摘掉了倒数第一的帽子。"
+      ]
+    },
+    {
+      "id": "auto-fe08ac9a56",
+      "title": "前美团高管创业做“机器人原生新一代平台”，拿下千方、鼎晖、九合等超亿元融资｜硬氪首发",
+      "category": "industry",
+      "date": "2026-12-30",
+      "time": "09:55",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4124254097051912?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "政策",
+        "融资"
+      ],
+      "summary": "作者｜黄楠 编辑｜袁斯来 硬氪获悉，机器人原生新一代平台「原子跳动」近日完成Pre-A轮融资，本轮融资实现超募，距离天使轮交割仅过去六个月，公司累计融资规模突破亿元",
+      "body": [
+        "作者｜黄楠 编辑｜袁斯来 硬氪获悉，机器人原生新一代平台「原子跳动」近日完成Pre-A轮融资，本轮融资实现超募，距离天使轮交割仅过去六个月，公司累计融资规模突破亿元，投资方包括千方科技（002373.SZ）、鼎晖VGC、九合创投、南山战新投等。义柏资本担任财务顾问。",
+        "本轮资金，将重点投向机器人原生履约与调度系统的持续建设、加快技术迭代与平台构建，市场落地以及团队扩充，持续推进Robovan无人货运车队规模化落地。",
+        "原子跳动成立于2026年，创始成员来自美团等头部科技大厂，公司定位机器人技术原生的新一代平台，以面向物理AI的机器人履约系统与调度系统技术为核心，瞄准同城货运场景，搭建开放的“机器人生产力公有云”。"
+      ]
+    },
+    {
+      "id": "auto-f9917c2611",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "category": "model",
+      "date": "2026-12-30",
+      "time": "08:02",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "body": [
+        "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+      ]
+    },
+    {
+      "id": "auto-a00164bfa4",
+      "title": "8点1氪丨黄仁勋无偿捐赠93.3万股英伟达股票；多地婚姻登记处元旦不打烊；美国国防部将长鑫存储移出“中国军方企业”名单",
+      "category": "industry",
+      "date": "2026-12-30",
+      "time": "07:48",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4133946246620680?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "智能体",
+        "算力"
+      ],
+      "summary": "今日热点导览 曝OpenAI拟卖自研芯片，预计广告收入将覆盖免费用户 字节跳动：员工不得出借工作账号，不得从事经营性求职辅导活动 米村拌饭再回应店员“罚站”：管理层已向店员致歉 复旦大学发明能吃的面…",
+      "body": [
+        "今日热点导览 曝OpenAI拟卖自研芯片，预计广告收入将覆盖免费用户 字节跳动：员工不得出借工作账号，不得从事经营性求职辅导活动 米村拌饭再回应店员“罚站”：管理层已向店员致歉 复旦大学发明能吃的面条电池，每条可供电24小时 法国财政部遭到黑客攻击 TOP 3大新闻 黄仁勋无偿捐赠93.3万股英伟达股票，总市值近9亿元人民币 当地时间12月28日，美国证券交易委员会（SEC）文件显示，英伟达CEO黄仁勋于12月22日通过信托无偿捐赠93.3万股英伟达股票，其中62.2万股捐赠给黄仁勋与妻子共同设立的慈善基金会，另有31.1万股转入捐赠者建议基金。按照英伟达12月28日收盘股价141.85美元计算，黄仁勋此次捐赠的股票价值约1.3亿美元（现汇率约合8.7亿元人民币）。黄仁勋也曾在今年9月赠出合计43.8万股公司股票，其中29.2万股赠予黄仁勋夫妇基金会，14.6万股赠予一家捐赠人建议基金。",
+        "此外，当地时间12月9日，英伟达补交季度报告（10-Q），同时披露的还有一则重大事项公告。公告显示，黄仁勋辞职时放弃了价值1.89亿美元的未归属股权奖励。重新获任后，公司薪酬委员会决定，在截至2028财年期间，黄仁勋年度基本薪酬降至1美元，且不会获得现金激励或新的股权奖励。(IT之家、中新经纬) 多地婚姻登记处元旦不打烊 1月1日，承载着“一心一意、一生一世”的美好寓意，不少准新人选择在新年的第一天登记结婚。多地民政部门元旦当天开放结婚登记服务，“为爱加班”。根据报道，合肥、深圳、东莞、珠海、泰州等多地的部分婚姻登记处表示元旦不休息，正常受理结婚登记业务。",
+        "此外，奖励结婚的地方越来越多。近日，湖北省丹江口市出台“生育友好丹十条”，其中，新婚有礼，发放666元新婚红包、6万元购房消费券和万元文旅商务消费券。建国饭店、均州宾馆等12家重点酒店，丹江口大坝、“南水北调号”游船等8大核心景区同步向新人让利，鼓励婚假延至30天、待遇不变。（第一财经） 美国国防部将长鑫存储移出“中国军方企业”名单 当地时间12月28日，美国国防部发布公告，决定将中国存储芯片制造商长鑫存储移出“中国军方企业”名单。美国国防部同时表示，不排除基于其他或补充理由重新将该公司列入名单。"
+      ]
+    },
+    {
+      "id": "auto-5c58b75d2c",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "category": "model",
+      "date": "2026-12-30",
+      "time": "07:02",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this…",
+      "body": [
+        "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times.",
+        "In a recording obtained by the paper, he said, \"We're such retards."
+      ]
+    },
+    {
+      "id": "auto-bc4ae01e25",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "category": "model",
+      "date": "2026-12-30",
+      "time": "00:05",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI star…",
+      "body": [
+        "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups.",
+        "Here are the semiconductor giant's largest investments."
+      ]
+    },
     {
       "id": "auto-a872cdf722",
       "title": "机器人亏本进厂，优艾智合上市前两天“踩刹车”",
@@ -5176,216 +5399,6 @@ window.AI_DAILY_DATA = {
         "今日热点导览 国内金饰克价涨至1123元 Qwen4-35B开源，平头哥真武芯片提供大规模推理服务 微信读书回应大量账号被封 Anthropic将于12月21日纳入纳斯达克100指数 马斯克：人形机器人预计2027年Q4实现规模化生 TOP3大新闻 小林制药毒保健品已致数百人死亡 日本小林制药含红曲成分保健品风波后续研究公布：涉事产品因红曲原料被青霉菌污染，产生软毛青霉酸，造成使用者肾小管损伤。初诊一年半之后，七成受害者肾功能难恢复；截至2026年11月29日，小林制药问题保健品致3400余人就医。据悉，这起风波最早在2024年3月曝光。据日本官方公布数据显示，截至2024年9月9日，服用该问题保健品的消费者中，已有391人死亡。此外，据报道，涉事产品未在中国大陆上市销售。通过跨境平台或代购渠道购买的消费者，不在小林制药认定的约520人赔偿对象名单之内。(封面新闻) 英伟达向部分员工发放一次性股票奖励，归属期缩短至两年 12月4日，据报道，英伟达正向部分员工发放一次性限制性股票奖励，员工满足相关条件后可获得公司股票，归属期为两年，明显短于科技行业常见的四年。此举旨在股价大幅下跌后稳定员工队伍，降低人才流失风险。此外，英伟达此前已承诺提前发放另一项员工股权奖励，将原定于2027年3月发放的奖励提前至今年12月。（界面新闻） 一汽-大众宝来车型目前已停产停售，多数经销商门店无库存 12月3日，据报道，知情人士透露，一汽-大众宝来车型目前已停产停售，多数经销商门店无库存。这款国产25年、累计销量超过370万辆，已成为一代明星车型，并一度与速腾并称为“家轿双雄”的车型退出中国市场。截至12月4日发稿，一汽大众相关负责人未回应停产原因及后续规划。（界面新闻） AI最前沿 Qwen4-35B开源，平头哥真武芯片提供大规模推理服务 36氪获悉，12月4日，阿里开源Qwen4系列首款中小尺寸模型Qwen4-35B-A3B，该模型原生支持多模态理解与百万上下文，智能水平和推理速度均显著提升。目前Qwen4-35B-A3B基于平头哥真武芯片算力对外提供稳定、快速的大规模推理服务。据了解，基于真武芯片的超节点已适配Qwen、Kimi、GLM、MiniMax等国产模型，是国内首个成功运行超2万亿参数模型的超节点算力。",
         "腾讯云Agentic SOC开放体验 36氪获悉，据腾讯安全消息，腾讯云安全推出AI工作台-Agentic SOC（AI原生安全运营中心），由AI Agent接手看告警、查事件，7×24运行并给出失陷、可疑、正常三级结论和可复核报告。",
         "阿里巴巴向全球科学家开放科研大模型服务 36氪获悉，阿里巴巴12月4日宣布，开放其研发的“百慕大”科研大模型系统，为全球科学家提供服务，推动跨学科知识融合，加速科学发现与创新进程。"
-      ]
-    },
-    {
-      "id": "auto-706429bcb4",
-      "title": "Edge AI Daily 早报（12月5日）",
-      "category": "model",
-      "date": "2026-12-05",
-      "time": "09:07",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8229909.html",
-      "featured": false,
-      "tags": [
-        "智能体",
-        "政策"
-      ],
-      "summary": "谷歌Gemini 4 Neon接入搜索、开放百万Token上下文，Gemini API支持会话中途更新指令与工具；Meta以Muse智能体贯穿挂件与眼镜入口。",
-      "body": [
-        "谷歌Gemini 4 Neon接入搜索、开放百万Token上下文，Gemini API支持会话中途更新指令与工具；Meta以Muse智能体贯穿挂件与眼镜入口。OpenAI年化营收约500亿美元、持平且低于内部目标，AI板块周期性重估；英伟达出口合规受参议院审查。"
-      ]
-    },
-    {
-      "id": "auto-d4489f312b",
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "category": "industry",
-      "date": "2026-12-05",
-      "time": "08:14",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its…",
-      "body": [
-        "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving."
-      ]
-    },
-    {
-      "id": "auto-94d1f0825f",
-      "title": "Rumors of the encryption AI apocalypse keep coming",
-      "category": "model",
-      "date": "2026-12-05",
-      "time": "06:09",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthe…",
-      "body": [
-        "Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X.",
-        "\"hearing … it's probably over for [Bitcoin],\" read a popular X post.",
-        "More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies."
-      ]
-    },
-    {
-      "id": "auto-2b5d4a9d82",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "category": "model",
-      "date": "2026-12-05",
-      "time": "05:02",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "body": [
-        "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints."
-      ]
-    },
-    {
-      "id": "auto-6eb4257655",
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "category": "industry",
-      "date": "2026-12-05",
-      "time": "02:52",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effec…",
-      "body": [
-        "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
-      ]
-    },
-    {
-      "id": "auto-0a47acb560",
-      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-      "category": "industry",
-      "date": "2026-12-05",
-      "time": "01:44",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI dat…",
-      "body": [
-        "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges.",
-        "The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to […]"
-      ]
-    },
-    {
-      "id": "auto-9ea733bc30",
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "category": "model",
-      "date": "2026-12-05",
-      "time": "01:11",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users a…",
-      "body": [
-        "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November.",
-        "According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted."
-      ]
-    },
-    {
-      "id": "auto-07351455f3",
-      "title": "AirTrunk将在日本投资约200亿美元用于新数据中心开发",
-      "category": "industry",
-      "date": "2026-12-04",
-      "time": "09:11",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4097223959414022?f=rss",
-      "featured": false,
-      "tags": [
-        "算力"
-      ],
-      "summary": "黑石集团支持的AirTrunk将在日本投资约200亿美元用于新数据中心开发。（新浪财经）",
-      "body": [
-        "黑石集团支持的AirTrunk将在日本投资约200亿美元用于新数据中心开发。（新浪财经）"
-      ]
-    },
-    {
-      "id": "auto-16b3ab13aa",
-      "title": "Anthropic将于12月21日纳入纳斯达克100指数",
-      "category": "industry",
-      "date": "2026-12-04",
-      "time": "09:02",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4097215036212224?f=rss",
-      "featured": false,
-      "tags": [
-        "融资"
-      ],
-      "summary": "当地时间12月3日，纳斯达克宣布，人工智能公司Anthropic将成为纳斯达克100指数成分股，纳入安排将与指数年度12月调整同步进行，并于12月21日开盘前生效。",
-      "body": [
-        "当地时间12月3日，纳斯达克宣布，人工智能公司Anthropic将成为纳斯达克100指数成分股，纳入安排将与指数年度12月调整同步进行，并于12月21日开盘前生效。此次纳入依据纳斯达克100指数编制规则中的快速纳入机制，适用于符合相关资格要求的新上市公司。年度调整的完整结果，包括其他成分股的新增与剔除名单，将于12月11日收盘后公布。（界面）"
-      ]
-    },
-    {
-      "id": "auto-1ee3f2b2df",
-      "title": "中金：AI重塑内容范式或成为传媒行业未来三到五年核心投资机会主线",
-      "category": "industry",
-      "date": "2026-12-04",
-      "time": "08:51",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4097203780011266?f=rss",
-      "featured": false,
-      "tags": [
-        "多模态"
-      ],
-      "summary": "36氪获悉，中金公司研报称，AI重塑内容范式或成为传媒行业未来三到五年核心投资机会主线，板块兼具市场风格再平衡中的超额机遇与AI成长性潜力。",
-      "body": [
-        "36氪获悉，中金公司研报称，AI重塑内容范式或成为传媒行业未来三到五年核心投资机会主线，板块兼具市场风格再平衡中的超额机遇与AI成长性潜力。2027年，传媒行业或呈现以下四个趋势：多模态能力持续突破，AI内容从“效率重构”走向“供给重构”与“体验重构”。“华流”出海从“产品出海”走向“工业能力出海”，AI进一步降低全球化复制成本。产业并购整合提速，头部文娱企业有望借助资本市场实现外延式成长。AI降低IP可视化门槛，稀缺优质IP价值有望进一步放大。"
-      ]
-    },
-    {
-      "id": "auto-b0dd5622ce",
-      "title": "建筑央企抢滩“六张网”： 水网、电网、算力网订单增长",
-      "category": "industry",
-      "date": "2026-12-04",
-      "time": "08:48",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4097201445225733?f=rss",
-      "featured": false,
-      "tags": [
-        "算力",
-        "融资"
-      ],
-      "summary": "“十五五”开局之年，水网、新型电网、算力网、新一代通信网、城市地下管网、物流网——“六张网”建设正由顶层部署转入全面实施。",
-      "body": [
-        "“十五五”开局之年，水网、新型电网、算力网、新一代通信网、城市地下管网、物流网——“六张网”建设正由顶层部署转入全面实施。据国家发展改革委初步估算，今年仅“六张网”及相关重点领域建设的投资规模就超过7万亿元。多家建筑央企相关负责人表示，“六张网”既是稳投资、扩内需的重要抓手，也正成为建筑央企订单的稳定器和业务结构的转型器。其中，水网、电网、算力网订单增速尤为明显，毛利率普遍高于传统基建板块，第二增长曲线渐显。然而，订单端的暖意尚未同步传导至估值端，如何做实价值创造、做好价值传递，成为建筑央企市值管理的必答题。（中证报）"
-      ]
-    },
-    {
-      "id": "auto-7d20c748bb",
-      "title": "AI 上车容易算账难：从工具插件到硅基员工，企业 AI 的价值兑现困境",
-      "category": "model",
-      "date": "2026-12-04",
-      "time": "08:47",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8227963.html",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "2026 年的企业 AI，正在走过 “接入即进步” 的阶段。接下来被反复追问的，不会是部署了多少个智能体，而是每一个岗位的账，能不能在损益表上算得清楚。",
-      "body": [
-        "2026 年的企业 AI，正在走过 “接入即进步” 的阶段。接下来被反复追问的，不会是部署了多少个智能体，而是每一个岗位的账，能不能在损益表上算得清楚。"
       ]
     }
   ]
