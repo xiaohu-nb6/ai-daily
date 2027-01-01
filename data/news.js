@@ -1,8 +1,192 @@
 /* AI 前沿日报 · 数据文件（由 scripts/refresh_news.py 生成，可手工编辑） */
 window.AI_DAILY_DATA = {
-  "updatedAt": "2026-12-31T15:03:08+08:00",
-  "edition": "2026-12-31",
+  "updatedAt": "2027-01-01T15:27:16+08:00",
+  "edition": "2027-01-01",
   "articles": [
+    {
+      "id": "auto-bfed93f716",
+      "title": "12 Big Calls for 2027: The Great Repricing -- A New Year’s Letter from Jany Hejuan Zhao, Founder & CEO of NextFin.AI",
+      "category": "model",
+      "date": "2027-01-01",
+      "time": "13:24",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8259994.html",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "The world begins to reprice everything. Humanity is entering an era in which intelligence is gettin…",
+      "body": [
+        "The world begins to reprice everything.",
+        "Humanity is entering an era in which intelligence is getting cheaper while capital is getting more expensive.",
+        "As AI takes on a larger share of the work of creating wealth, who gets to keep it?"
+      ]
+    },
+    {
+      "id": "auto-fc8e1afb58",
+      "title": "Anthropic首席技术官就隐私事件致歉：承诺全面审查数据收集与供应商关系",
+      "category": "policy",
+      "date": "2027-01-01",
+      "time": "11:47",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4136994610832905?f=rss",
+      "featured": false,
+      "tags": [
+        "安全"
+      ],
+      "summary": "Anthropic首席技术官Rahul Patil就公司近期披露的两起用户隐私事件公开发文道歉，承认在隐私保护和反欺诈系统方面存在失误，并承诺在未来数周内采取一系列整改措施。",
+      "body": [
+        "Anthropic首席技术官Rahul Patil就公司近期披露的两起用户隐私事件公开发文道歉，承认在隐私保护和反欺诈系统方面存在失误，并承诺在未来数周内采取一系列整改措施。他坦言，公司未能达到应有标准：过去一周披露了两起隐私事件，而用户很可能在收到公司直接通报之前已从其他渠道获悉，且公司在沟通上“太慢了”。Patil重申，其个人使命是让Claude成为最可靠的AI，确保用户在使用产品时不仅能够构建未来，也能感到安全和支持。为此，他列出了接下来几天到几周内用户可以期待的举措：公司将公布一套原则，明确公司在用户隐私保护方面的运营准则。公司目前正在对所有供应商合作关系进行全面审查，并将在发现任何问题后对外公布。公司正在审查自身的数据收集做法，并删除所有不必要的数据。公司正在增加这一领域的人员配置和基础设施投入，以避免此类问题再次发生。（财联社）"
+      ]
+    },
+    {
+      "id": "auto-1934853d08",
+      "title": "今年投资超7亿元！汤臣倍健，悄悄变身AI圈“隐形金主”",
+      "category": "industry",
+      "date": "2027-01-01",
+      "time": "10:06",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8259641.html",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "过去依靠品牌扩张和渠道建设形成的增长模式，开始面临新的挑战。",
+      "body": [
+        "过去依靠品牌扩张和渠道建设形成的增长模式，开始面临新的挑战。"
+      ]
+    },
+    {
+      "id": "auto-1e35915d00",
+      "title": "Edge AI Daily 早报（1月1日）",
+      "category": "model",
+      "date": "2027-01-01",
+      "time": "09:12",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8259821.html",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "开源"
+      ],
+      "summary": "谷歌Gemini Flash API涨价、英伟达加码开放模型并投资三星电机封装基板，OpenAI与苹果竞逐后手机入口，微软称AI办公工具仍属“玩具”并改造Office。",
+      "body": [
+        "谷歌Gemini Flash API涨价、英伟达加码开放模型并投资三星电机封装基板，OpenAI与苹果竞逐后手机入口，微软称AI办公工具仍属“玩具”并改造Office。美对华半导体设备维护、H200销售受限、二次电池337调查与后量子迁移同步推进，Anthropic阻断入侵，Meta与Grok训练版权争议持续，加州青少年推荐限制生效，开源NVIDIA驱动性能达官方约六成。"
+      ]
+    },
+    {
+      "id": "auto-702611da61",
+      "title": "AI is coming up with math that even experts find strange",
+      "category": "model",
+      "date": "2027-01-01",
+      "time": "03:27",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "body": [
+        "AI may be coming up with ideas of its own now, including a strange new kind of math."
+      ]
+    },
+    {
+      "id": "auto-713f468172",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "category": "model",
+      "date": "2027-01-01",
+      "time": "02:30",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the…",
+      "body": [
+        "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
+      ]
+    },
+    {
+      "id": "auto-e1a9456696",
+      "title": "换主半年后签下31.61亿算力大单，金海高科第二曲线待验收",
+      "category": "industry",
+      "date": "2026-12-31",
+      "time": "21:45",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8259607.html",
+      "featured": false,
+      "tags": [
+        "算力"
+      ],
+      "summary": "算力大单是否能转化为业绩，还要看后面几个交付节点。",
+      "body": [
+        "算力大单是否能转化为业绩，还要看后面几个交付节点。"
+      ]
+    },
+    {
+      "id": "auto-ab259b802c",
+      "title": "2027年，很可能是AI游戏元年？| 游戏风向标",
+      "category": "model",
+      "date": "2026-12-31",
+      "time": "17:11",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4135869922961152?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "多模态"
+      ],
+      "summary": "文 | 果脯 2026年的最后一篇文章，我想先提一嘴今年见到的两款AI赛车游戏。 2月2日，OpenAI发布编程工具Codex的桌面应用",
+      "body": [
+        "文 | 果脯 2026年的最后一篇文章，我想先提一嘴今年见到的两款AI赛车游戏。",
+        "2月2日，OpenAI发布编程工具Codex的桌面应用，曾拿一款叫《Voxel Velocity》的卡丁车游戏作为样例。而12月19日，开发者社区LINUX DO上一位叫「花色毛衣」的网友，也晒了一段八人同屏飙车的演示。",
+        "他以前没设计过游戏，这回想趁过年，跟家里人挤在一块儿玩。这俩游戏除了对手分别是电脑和玩家，其他设计几乎不存在太大差别。考虑到操作问题，花色毛衣让AI额外设计了一套功能：大家掏出手机，扫个码，手机就能变成手柄。他还把这套手柄和多台设备之间的通信功能单独做成了工具包，打算下一款游戏接着用。"
+      ]
+    },
+    {
+      "id": "auto-0cb643a13b",
+      "title": "求购Deepseek老股份额；求购月之暗面老股份额｜资情留言板第186期",
+      "category": "model",
+      "date": "2026-12-31",
+      "time": "17:03",
+      "source": "36氪",
+      "url": "https://36kr.com/p/3989837206338560?f=rss",
+      "featured": false,
+      "tags": [
+        "算力",
+        "政策",
+        "融资"
+      ],
+      "summary": "资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费",
+      "body": [
+        "资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。",
+        "本文是这个栏目的第186期。如果你对本文提到的相关的交易线索感兴趣，希望接触这些潜在的交易对手，或者如果你手中直接握有希望交易的资金或者资产，欢迎与我们联系。（邮箱：zcjy@36kr.com） 一、本月新增 1、求购Deepseek老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约5000万人民币 交易方式：直接老股交易，可以接受锚定份额和进入结构 联系方式：zcjy@36kr.com 2、求购月之暗面老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约3000万美金 交易方式：优先老股交易，可以接受进入结构 联系方式：zcjy@36kr.com 3、求购月之暗面老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约5000万人民币 交易方式：可以接受进入结构 联系方式：zcjy@36kr.com 4、求购银河通用老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约3000万美金 交易方式：直接老股交易，可以接受进入结构 联系方式：zcjy@36kr.com 5、求购航天驭星公司老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约2000-3000万人民币 交易方式：直接老股交易 联系方式：zcjy@36kr.com 6、求购具身智能行业头部公司老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约3000-5000万人民币 交易方式：直接老股交易，可以接受锚定份额和进入结构 联系方式：zcjy@36kr.com 7、转让持有深开鸿股份的基金LP份额（预期估值面议） 卖家性质：直接卖家 交易价格：预期估值面议 资产规模：约3000万人民币 交易方式：两层LP份额，有管理费和carry 联系方式：zcjy@36kr.com 8、转让持有卫蓝新能源股份的基金LP份额（预期估值面议） 卖家性质：直接卖家 交易价格：预期估值面议 资产规模：约3000万人民币 交易方式：两层LP份额，有管理费和carry 联系方式：zcjy@36kr.com 9、求购乐聚机器人老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约3000万人民币 交易方式：直接老股交易，可以接受锚定份额和进入结构 联系方式：zcjy@36kr.com 10、求购斯思格新能源老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约5000万人民币 交易方式：直接老股交易，可以接受锚定份额和进入结构 联系方式：zcjy@36kr.com 二、资产求购 1、求购Neuralink公司老股份额（预期估值面议） 交易价格：预期估值面议，市场公允价格即可 资产规模：约3000-5000万美元 交易方式：老股份额和LP份额均可接受，具体看价格和架构 联系方式：zcjy@36kr.com 2、求购Momenta公司老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约1000-2000万人民币 交易方式：可以接受进结构，价格具体看是否承担管理费和carry 联系方式：zcjy@36kr.com 3、求购强脑科技公司老股份额（预期估值16亿美元） 交易价格：预期估值16亿美元 资产规模：约3000万人民币 交易方式：要求可以人民币交易的结构 联系方式：zcjy@36kr.com 4、求购Rokid公司老股（预期估值面议） 卖家性质：直接卖家 交易价格：预期估值面议，市场公允即可 资产规模：约1000万美元份额 交易方式：直接老股份额 5、求购智元机器人老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约5000万人民币 交易方式：直接老股交易 联系方式：zcjy@36kr.com 三、股权转让/增资 1、转让持有固态电池行业头部企业老股的基金LP份额（预期估值面议） 卖家性质：直接卖家 交易价格：预期估值约面议 资产规模：约2000万份额 交易方式：两层LP份额，有管理费和carry 2、转让智能驾驶头部企业纵目驾驶专项基金LP份额 卖家性质：直接卖家 交易价格：投前90亿人民币 当前轮次：Pre-IPO轮 资产规模：2000万人民币份额 交易方式：管理费2%，carry20% 其他说明：LP份额，一层结构，显名直投 3、转让半导体硅片领域头部企业股份（预期估值面谈） 资产介绍：公司拥有国内技术和规模领先的200mm半导体硅片生产基地，以及行业内先进的300mm半导体硅片全自动智能化生产线，已成为中国大陆大尺寸硅片生产与销售的领先企业之一。",
+        "交易价格：预期估值面谈 资产规模：约1500万人民币份额 交易方式：LP份额 联系方式：zcjy@36kr.com ** 说明1 需要说明的是：“资情留言板”栏目的相关信息均为动态信息，可能因市场情况变化或者交易完成而失效。36氪仅提供相关交易信息，具体交易需交易相关方另行协商并签署有关协议，交易各方必须依靠自己的法律、审计和税务专家的专业知识来处理法律、监管、审计和税务问题，36氪无意为交易各方提供承销服务或任何需持有特定资质或牌照方可从事的服务。"
+      ]
+    },
+    {
+      "id": "auto-93399d5d22",
+      "title": "求购具身智能行业公司老股份额；求购月之暗面老股份额｜资情留言板第185期",
+      "category": "industry",
+      "date": "2026-12-31",
+      "time": "17:02",
+      "source": "36氪",
+      "url": "https://36kr.com/p/3929011297746054?f=rss",
+      "featured": false,
+      "tags": [
+        "算力",
+        "政策",
+        "融资"
+      ],
+      "summary": "资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费",
+      "body": [
+        "资产交易市场，信息瞬息万变，消息真假难辨，即使买卖双方花费大量的时间、精力，推动成交往往困难重重。为了能够帮助买卖双方更快速链接市场信息和潜在交易对手，避免不必要的投入与浪费，我们特地打造了这样一档栏目。",
+        "本文是这个栏目的第185期。如果你对本文提到的相关的交易线索感兴趣，希望接触这些潜在的交易对手，或者如果你手中直接握有希望交易的资金或者资产，欢迎与我们联系。（邮箱：zcjy@36kr.com） 一、本月新增 1、求购Deepseek老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约5000万人民币 交易方式：直接老股交易，可以接受锚定份额和进入结构 联系方式：zcjy@36kr.com 2、求购月之暗面老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约3000万美金 交易方式：直接老股交易，可以接受进入结构 联系方式：zcjy@36kr.com 3、求购银河通用老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约3000万美金 交易方式：直接老股交易，可以接受进入结构 联系方式：zcjy@36kr.com 4、求购航天驭星公司老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约2000-3000万人民币 交易方式：直接老股交易 联系方式：zcjy@36kr.com 5、求购具身智能行业头部公司老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约3000-5000万人民币 交易方式：直接老股交易，可以接受锚定份额和进入结构 联系方式：zcjy@36kr.com 6、转让持有深开鸿股份的基金LP份额（预期估值面议） 卖家性质：直接卖家 交易价格：预期估值面议 资产规模：约3000万人民币 交易方式：两层LP份额，有管理费和carry 联系方式：zcjy@36kr.com 7、求购乐聚机器人老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约3000万人民币 交易方式：直接老股交易，可以接受锚定份额和进入结构 联系方式：zcjy@36kr.com 8、求购斯思格新能源老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约5000万人民币 交易方式：直接老股交易，可以接受锚定份额和进入结构 联系方式：zcjy@36kr.com 9、转让持有月之暗面股份的基金LP份额（预期估值约500亿+美元） 卖家性质：直接卖家 交易价格：预期估值面议 资产规模：约5000万美元份额 交易方式：需要进入结构，有管理费和carry 联系方式：zcjy@36kr.com 10、转让持有胜宏科技股份的基金LP份额（预期估值面议） 卖家性质：直接卖家 交易价格：预期估值面议 资产规模：约5000万港币或同等美元份额 交易方式：LP份额，有管理费和carry 联系方式：zcjy@36kr.com 二、资产求购 1、求购Neuralink公司老股份额（预期估值面议） 交易价格：预期估值面议，市场公允价格即可 资产规模：约3000-5000万美元 交易方式：老股份额和LP份额均可接受，具体看价格和架构 联系方式：zcjy@36kr.com 2、求购Momenta公司老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约1000-2000万人民币 交易方式：可以接受进结构，价格具体看是否承担管理费和carry 联系方式：zcjy@36kr.com 3、求购强脑科技公司老股份额（预期估值16亿美元） 交易价格：预期估值16亿美元 资产规模：约3000万人民币 交易方式：要求可以人民币交易的结构 联系方式：zcjy@36kr.com 4、求购Rokid公司老股（预期估值面议） 卖家性质：直接卖家 交易价格：预期估值面议，市场公允即可 资产规模：约1000万美元份额 交易方式：直接老股份额 5、求购智元机器人老股份额（预期估值面议） 交易价格：预期估值面议 资产规模：约5000万人民币 交易方式：直接老股交易 联系方式：zcjy@36kr.com 三、股权转让/增资 1、转让持有固态电池行业头部企业老股的基金LP份额（预期估值面议） 卖家性质：直接卖家 交易价格：预期估值约面议 资产规模：约2000万份额 交易方式：两层LP份额，有管理费和carry 2、转让智能驾驶头部企业纵目驾驶专项基金LP份额 卖家性质：直接卖家 交易价格：投前90亿人民币 当前轮次：Pre-IPO轮 资产规模：2000万人民币份额 交易方式：管理费2%，carry20% 其他说明：LP份额，一层结构，显名直投 3、转让半导体硅片领域头部企业股份（预期估值面谈） 资产介绍：公司拥有国内技术和规模领先的200mm半导体硅片生产基地，以及行业内先进的300mm半导体硅片全自动智能化生产线，已成为中国大陆大尺寸硅片生产与销售的领先企业之一。",
+        "交易价格：预期估值面谈 资产规模：约1500万人民币份额 交易方式：LP份额 联系方式：zcjy@36kr.com ** 说明1 需要说明的是：“资情留言板”栏目的相关信息均为动态信息，可能因市场情况变化或者交易完成而失效。36氪仅提供相关交易信息，具体交易需交易相关方另行协商并签署有关协议，交易各方必须依靠自己的法律、审计和税务专家的专业知识来处理法律、监管、审计和税务问题，36氪无意为交易各方提供承销服务或任何需持有特定资质或牌照方可从事的服务。"
+      ]
+    },
     {
       "id": "auto-69b00c337c",
       "title": "英伟达拟向三星电机投资67.45亿美元，扩大基板产能",
@@ -211,6 +395,42 @@ window.AI_DAILY_DATA = {
       "summary": "2026年7亿人用上AI，单价大跌、股价回调。从应用、模型、算力、资本四笔账，看清中国AI真实变局。",
       "body": [
         "2026年7亿人用上AI，单价大跌、股价回调。从应用、模型、算力、资本四笔账，看清中国AI真实变局。"
+      ]
+    },
+    {
+      "id": "auto-fd85dff6ca",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "category": "model",
+      "date": "2026-12-31",
+      "time": "00:07",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work…",
+      "body": [
+        "Claude's version of Google Docs makes perfect sense.",
+        "If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot?",
+        "But something slippery nagged at me as I tried using Claude's office suite over the […]"
+      ]
+    },
+    {
+      "id": "auto-07870bbf92",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "category": "model",
+      "date": "2026-12-30",
+      "time": "23:27",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "body": [
+        "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
       ]
     },
     {
@@ -5171,222 +5391,6 @@ window.AI_DAILY_DATA = {
         "作者｜黄楠 编辑｜袁斯来 硬氪获悉，机器人关节公司「零差云控」近日完成数亿元C++++轮融资，投资方包括鲁信创投、海汇投资、国元创新、唐兴资本。资金将重点投向核心技术研发，产能扩建及自动化升级，同时推进全球市场渠道搭建与海外业务布局。一苇资本和源式资本等共同担任融资财务顾问。",
         "零差云控成立于2016年，公司长期聚焦高精度、高可靠性一体化谐波关节模组、磁性编码器的研发与规模化制造，面向工业自动化、医疗手术设备、电力作业、人形与具身智能机器人输出标准化动力单元解决方案，服务全球自动化产业。",
         "依托全栈自研能力，公司完成从编码器、驱动器、控制算法，到模组结构设计、精密制造与全工况检测的完整能力建设。官方数据显示，2025年营收同比实现100%增长，预计2026年营收达数亿元；其中人形机器人相关订单快速放量，成为重要增长引擎。目前，零差云控已服务下游客户超过2000家，覆盖海内外机器人、医疗、自动化、汽车领域头部企业。"
-      ]
-    },
-    {
-      "id": "auto-cc08b83602",
-      "title": "新一代机器人走进了果园",
-      "category": "model",
-      "date": "2026-12-07",
-      "time": "13:16",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8231053.html",
-      "featured": false,
-      "tags": [
-        "机器人"
-      ],
-      "summary": "未来，果园里或许不只会出现一批新机器，还会出现一批专门经营机器人作业的新农机手。",
-      "body": [
-        "未来，果园里或许不只会出现一批新机器，还会出现一批专门经营机器人作业的新农机手。"
-      ]
-    },
-    {
-      "id": "auto-26af01f7a2",
-      "title": "8点1氪丨法拉第未来被纳斯达克通知退市；VOGUE回应“求职大学生被挂”；摩尔线程交付2万卡全功能GPU刷新单体纪录",
-      "category": "industry",
-      "date": "2026-12-07",
-      "time": "07:54",
-      "source": "36氪",
-      "url": "https://36kr.com/p/4101394815992833?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "算力",
-        "政策"
-      ],
-      "summary": "今日热点导览 AI有望辅助肾癌早期筛查 比尔·盖茨炮轰马斯克：你的团队造成“数十万”死亡 国内首款口服GLP-1减肥药开卖",
-      "body": [
-        "今日热点导览 AI有望辅助肾癌早期筛查 比尔·盖茨炮轰马斯克：你的团队造成“数十万”死亡 国内首款口服GLP-1减肥药开卖，666元起 钟睒睒捐赠100亿元股份建钱塘大学 英伟达确认推迟提交季度10-Q文件，称内控存在重大缺陷 TOP 3大新闻 贾跃亭的法拉第未来，被纳斯达克通知退市 当地时间12月4日，法拉第未来宣布，已收到纳斯达克工作人员出具的认定函，告知公司已不再满足纳斯达克上市规则第5550(a)(2)条的持续上市要求；该规则要求上市证券须维持每股最低买盘价不低于1美元。由于公司在过去一年内实施反向拆股，公司无权享有常规的180个自然日合规整改宽限期。据此，纳斯达克向公司出具通知，公司证券面临自纳斯达克资本市场摘牌。法拉第未来表示，公司拟按期向纳斯达克听证委员会提交听证申请，就监管认定提出抗辩，并采取其他主动补救措施，力争维持持续上市地位。在听证程序中，公司计划提交一套方案，争取重新满足纳斯达克持续上市标准。（界面新闻） VOGUE回应“求职大学生被挂”：员工张某某被停职 据《VOGUE服饰与美容》微博消息，康仕广告（上海）有限公司12月5日发布关于员工违规行为的声明：公司发现，员工张某某存在一系列严重违规行为，已违反公司的员工行为准则。公司高度重视，已第一时间对其作出停职处理，并将依据公司制度对其进行处分。公司感谢广大公众的监督和关注。（界面新闻） 摩尔线程：面向大模型训练的20000卡全功能GPU产品交付 36氪获悉，摩尔线程公告，公司全功能GPU产品MTT S5000首次在单体智算集群层面实现20000卡交付。近期，公司收到终端客户反馈，由上述产品搭建的GPU智算集群已全部成功上架、点亮，系公司相关产品在大规模训练智算集群场景下取得的重要应用进展。公告提到，本次产品交付是公司智算GPU产品截至目前实现的单体智算集群层面最大规模批量交付。",
-        "AI最前沿 MiniMax创始人闫俊杰：H3开源四个月下载量破2亿，近30天约26次/秒 12月6日举办的MiniMax伙伴日活动上，MiniMax公布了其开源视频模型H3的最新生态成绩单。数据显示，H3开放权重仅4个月，累计下载量已强势突破2.05亿次，成为当前最活跃的开源视频生态。据MiniMax创始人、CEO闫俊杰介绍，H3在过去两个月内下载量呈爆发式增长。近30天内，该模型平均下载速度高达约26次/秒。在生态建设方面，H3已衍生出1893个衍生仓库，并被全球超过100家高校和实验室采纳，作为底层基础进行前沿科研与运营创新。（新浪科技） YouTube停发纯AI音乐订阅分成，以保护真人音乐人 谷歌旗下视频平台YouTube将停止为完全由AI生成的音乐发放订阅分成，以此保护音乐人收益，抵御海量粗制滥造内容的冲击。YouTube唱片音乐业务全球负责人瓦利德・迪亚布在接受采访时表示：“我们发现平台涌入了大量粗制滥造的音乐作品，这类内容正在瓜分市场份额，挤占真人音乐人的收入。”此举标志着音乐行业为管控AI带来的冲击，迈出力度显著升级的一步。（新浪财经） Anthropic和OpenAI将把后量子密码技术迁移提前至2027年上半年 Anthropic和OpenAI在一份联合声明中表示，两家公司分别发现了用于保护互联网的一些加密技术存在弱点。两家公司迅速向美国政府报告了这些弱点，此后一直与政府密切合作，包括就披露哪些信息以及何时披露进行密切磋商，同时强调必须以负责任的方式迅速采取行动。两家公司重申，坚决支持美国政府关于加快向后量子密码技术迁移的呼吁。Anthropic和OpenAI正积极将自身系统的迁移时间表从数年后大幅提前至2027年上半年，关键系统将更早完成迁移。（新浪财经） 大公司/大事件 美国证券交易所新增隔夜交易时段，每日交易时间延至23小时 当地时间12月6日，美国纳斯达克股票交易所和纽交所旗下电子交易所Arca正式转向“23/5”交易模式，即每周5天、每天23小时交易。此次转向“23/5”交易模式大幅扩展了交易窗口，新增了美东时间21时至次日凌晨4时的“隔夜交易”时段。为进行系统维护，美东时间20时至21时将暂停交易。",
-        "按冬令时换算，纳斯达克首个隔夜交易时段从北京时间12月7日上午10点持续到下午4点55分，与A股上午10点至11点半、下午1点至3点的交易时间重合，合计三个半小时。过去，A股投资者通常要在开盘时集中消化前一晚的美股行情，新增时段开启后，A股交易期间出现的消息，可以同时反映在两地报价中。（央视新闻） AI热潮催生“登月型富豪”，全球亿万富豪首次突破3000人 瑞士投资银行巨头瑞银集团（UBS）的一份年度报告显示，在人工智能（AI）热潮的推动下，全球亿万富豪（净资产达十亿美元）的数量在一年内激增逾13%，首次突破3000人。《2026年亿万富豪雄心报告》指出，这是五年来的最高年增长率，涵盖47个市场的3302位亿万富豪。其中三分之二的财富属于白手起家的富豪，主要涵盖科技、人工智能和金融市场，其中包括英伟达首席执行官黄仁勋和OpenAI首席执行官萨姆·奥尔特曼等人。所谓的“登月型亿万富豪”（Moonshot Billionaires），即投资于AI和机器人等高风险和颠覆性领域的人群财富增长最为迅猛。（澎湃新闻） 红果清理“重生”“穿越”等分类标签 12月5日，红果短剧App显示，平台搜索导航中已不再显示“重生”“穿越”等此前长期存在的题材标签。在搜索框输入相关关键词，虽仍能返回部分剧集结果，但以题材为单位的分类入口已被撤下。这一变化发生在国家广播电视总局12月1日召开微短剧专项治理推进会之后，被业内视为平台对监管要求的直接响应。（北京日报） 凯迪拉克：已对“虚假召回”诈骗行为取证，将追责 36氪获悉，凯迪拉克发布声明称，近日有不法分子冒用\"上汽通用\"\"凯迪拉克\"等看似官方的名义，向凯迪拉克车主发送虚假短信，谎称车辆涉及召回，\"以逾期召回将取消质保服务\"等理由相要挟，将不明链接谎称为上汽通用或凯迪拉克官网地址，诱导车主提供个人信息、办理所谓召回手续。上述虚假短信中提及的产品召回纯属虚构。凯迪拉克官方已对该侵权行为取证，将追究相关主体法律责任，并提醒广大车主提高警惕，切勿点击可疑链接、回复相关信息或向不明来源提供个人及车辆信息，谨防上当受骗。"
-      ]
-    },
-    {
-      "id": "auto-5134f7379b",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "category": "industry",
-      "date": "2026-12-07",
-      "time": "05:42",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "body": [
-        "Anything is recommending that its app-building customers migrate to rival Replit."
-      ]
-    },
-    {
-      "id": "auto-1a9cecc753",
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "category": "model",
-      "date": "2026-12-07",
-      "time": "04:29",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-      "body": [
-        "attorney general appeared on multiple Sunday news shows to defend Nvidia."
-      ]
-    },
-    {
-      "id": "auto-e01a741854",
-      "title": "Apple could build an App Store for AI agents",
-      "category": "model",
-      "date": "2026-12-07",
-      "time": "03:11",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it…",
-      "body": [
-        "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services.",
-        "There had been speculation that those third-party extensions could get their own section of the App Store.",
-        "But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]"
-      ]
-    },
-    {
-      "id": "auto-68a93b8ad9",
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "category": "model",
-      "date": "2026-12-07",
-      "time": "00:32",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “…",
-      "body": [
-        "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
-      ]
-    },
-    {
-      "id": "auto-ee99a0760e",
-      "title": "YouTube is demonetizing AI music",
-      "category": "model",
-      "date": "2026-12-07",
-      "time": "00:21",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "YouTube is demonetizing AI-generated music across its platforms.",
-      "body": [
-        "YouTube is demonetizing AI-generated music across its platforms.",
-        "The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools.",
-        "It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices."
-      ]
-    },
-    {
-      "id": "auto-4dd315547b",
-      "title": "CoreWeave敲定43亿美元GPU抵押贷款，为AI基础设施扩张提供资金",
-      "category": "industry",
-      "date": "2026-12-06",
-      "time": "15:42",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4100365850133767?f=rss",
-      "featured": false,
-      "tags": [
-        "算力",
-        "融资"
-      ],
-      "summary": "12月6日，AI云计算服务商CoreWeave敲定一笔规模达43亿美元的延迟提款定期贷款，以满足已签约客户的算力需求，并为进一步扩大AI基础设施规模提供资金支持。",
-      "body": [
-        "12月6日，AI云计算服务商CoreWeave敲定一笔规模达43亿美元的延迟提款定期贷款，以满足已签约客户的算力需求，并为进一步扩大AI基础设施规模提供资金支持。该笔贷款以数千块用于云计算基础设施的GPU作为抵押，获得投资级信用评级，贷款利率为有担保隔夜融资利率（SOFR）加300个基点。（新浪财经）"
-      ]
-    },
-    {
-      "id": "auto-b928293f9e",
-      "title": "【数智周报】DeepSeek开源华为昇腾平台生产级推理代码；OceanBase首轮融资超40亿元，估值超240亿元；Anthropic因AI安全推迟下一代模型训练",
-      "category": "model",
-      "date": "2026-12-06",
-      "time": "15:30",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8230067.html",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "算力",
-        "政策"
-      ],
-      "summary": "（11月30日-12月5日）DeepSeek发布AI风险管理政策；鸿蒙生态设备规模已破14.8亿；DeepSeek单款模型达100万亿Token创历史新高；ChatGPT付费用户规模突破1亿；",
-      "body": [
-        "（11月30日-12月5日）DeepSeek发布AI风险管理政策；鸿蒙生态设备规模已破14.8亿；DeepSeek单款模型达100万亿Token创历史新高；ChatGPT付费用户规模突破1亿；谷歌170亿美元加码数据中心；智元完成最新一轮融资，估值超600亿元；Cognition完成超30亿美元融资，估值达780亿美元……"
-      ]
-    },
-    {
-      "id": "auto-fb5dcdd527",
-      "title": "聚焦“人工智能+”脑机接口，国家知识产权局发布专利申请指引",
-      "category": "model",
-      "date": "2026-12-06",
-      "time": "15:21",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4100354067055620?f=rss",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "记者今天（6日）了解到，国家知识产权局组织编制“人工智能+”战略性新兴产业和未来产业专利申请系列指引，现发布“人工智能+”脑机接口相关专利申请指引",
-      "body": [
-        "记者今天（6日）了解到，国家知识产权局组织编制“人工智能+”战略性新兴产业和未来产业专利申请系列指引，现发布“人工智能+”脑机接口相关专利申请指引，指引旨在阐释现行专利法律框架下“人工智能+”脑机接口相关审查标准，引导创新主体提升专利申请质量，助推产业创新发展。（央视新闻）"
-      ]
-    },
-    {
-      "id": "auto-dce04a544a",
-      "title": "MiniMax创始人闫俊杰：H3开源四个月下载量破2亿，近30天约26次/秒",
-      "category": "model",
-      "date": "2026-12-06",
-      "time": "14:21",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4100359782532105?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "开源"
-      ],
-      "summary": "今日举办的MiniMax伙伴日活动上，MiniMax公布了其开源视频模型H3的最新生态成绩单。数据显示，H3开放权重仅4个月，累计下载量已强势突破2.05亿次，成为当前最活跃的开源视频生态。",
-      "body": [
-        "今日举办的MiniMax伙伴日活动上，MiniMax公布了其开源视频模型H3的最新生态成绩单。数据显示，H3开放权重仅4个月，累计下载量已强势突破2.05亿次，成为当前最活跃的开源视频生态。据MiniMax创始人、CEO闫俊杰介绍，H3在过去两个月内下载量呈爆发式增长。近30天内，该模型平均下载速度高达约26次/秒。在生态建设方面，H3已衍生出1893个衍生仓库，并被全球超过100家高校和实验室采纳，作为底层基础进行前沿科研与运营创新。（新浪科技）"
-      ]
-    },
-    {
-      "id": "auto-38e25b86cc",
-      "title": "AI有望辅助肾癌早期筛查",
-      "category": "model",
-      "date": "2026-12-06",
-      "time": "13:50",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4100270616396802?f=rss",
-      "featured": false,
-      "tags": [
-        "AI"
-      ],
-      "summary": "英国剑桥大学研究人员利用最新开发的人工智能（AI）工具复核了一项肾癌筛查试验中近4000人的计算机断层扫描（CT）影像，成功识别出其中全部已确诊的13例肾癌。这项技术有望用于辅助肾癌早期筛查。",
-      "body": [
-        "英国剑桥大学研究人员利用最新开发的人工智能（AI）工具复核了一项肾癌筛查试验中近4000人的计算机断层扫描（CT）影像，成功识别出其中全部已确诊的13例肾癌。这项技术有望用于辅助肾癌早期筛查。（新华社）"
       ]
     }
   ]
