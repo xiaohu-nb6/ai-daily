@@ -1,8 +1,158 @@
 /* AI 前沿日报 · 数据文件（由 scripts/refresh_news.py 生成，可手工编辑） */
 window.AI_DAILY_DATA = {
-  "updatedAt": "2027-01-01T15:27:16+08:00",
-  "edition": "2027-01-01",
+  "updatedAt": "2027-01-02T14:55:44+08:00",
+  "edition": "2027-01-02",
   "articles": [
+    {
+      "id": "auto-5b0f618be4",
+      "title": "美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估",
+      "category": "model",
+      "date": "2027-01-02",
+      "time": "12:37",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4138371430835976?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "政策",
+        "安全"
+      ],
+      "summary": "美国纽约州《负责任人工智能安全与教育法》（Responsible AI Safety and Education Act，简称RAISE Act）当地时间1月1日正式生效",
+      "body": [
+        "美国纽约州《负责任人工智能安全与教育法》（Responsible AI Safety and Education Act，简称RAISE Act）当地时间1月1日正式生效，这是美国地方政府针对前沿人工智能安全风险开展立法监管的早期尝试之一。根据新规，前沿人工智能开发商发生重大安全事件后，必须在72小时内向州政府报告，同时还需公开模型安全框架，并定期开展灾难性风险评估。（财联社）"
+      ]
+    },
+    {
+      "id": "auto-9c6c3b2a00",
+      "title": "OpenAI承认Codex Desktop违规上传用户本地代码，关闭分析功能后仍收集Git差异数据",
+      "category": "model",
+      "date": "2027-01-02",
+      "time": "11:00",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4138344593188616?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "安全"
+      ],
+      "summary": "当地时间1月1日，OpenAI核心产品与平台负责人、Codex早期开发负责人蒂博·索蒂奥（Thibault Sottiaux，网名Tibo）在社交平台X上回应称",
+      "body": [
+        "当地时间1月1日，OpenAI核心产品与平台负责人、Codex早期开发负责人蒂博·索蒂奥（Thibault Sottiaux，网名Tibo）在社交平台X上回应称，团队已确认Codex Desktop存在数据收集漏洞。由于应用中负责在每轮任务结束后处理Git代码差异的程序采用了不同于其他分析功能的代码路径，遗漏了对用户隐私设置的检查，导致该应用自2026年6月起，即使用户关闭分析功能，仍会向OpenAI服务器上传本地代码变更内容。",
+        "索蒂奥表示，上传至服务器的数据未经处理，也未被使用。对于已关闭模型训练功能的用户，OpenAI确认相关数据未用于模型训练，且该设置由服务器端强制执行，不受客户端发送内容影响。OpenAI已禁用相关功能，并部署服务器端修改以丢弃此类数据，同时计划重构数据收集设置的处理机制，开展全面审查，并公布分析功能开启时计划收集的数据清单。",
+        "此前，GitHub用户报告称，在关闭分析功能后，Codex Desktop仍会上传本地Git差异数据，其中可能包含任务开始前已修改的文件、未纳入版本控制的新文件，以及用户在不同任务轮次之间手动修改的文件。测试还发现，上传内容可能包含类似API密钥、数据库密码的字符串。（界面新闻）"
+      ]
+    },
+    {
+      "id": "auto-dfb6b74876",
+      "title": "马斯克的机器人又刷屏了，但两位工程师的发言里藏着2027年的行业趋势",
+      "category": "model",
+      "date": "2027-01-02",
+      "time": "09:52",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8260200.html",
+      "featured": false,
+      "tags": [
+        "机器人"
+      ],
+      "summary": "2027年，人形机器人行业要卷什么？特斯拉两位工程师的发言，透露了两个重要方向：全身运控与多机协同。",
+      "body": [
+        "2027年，人形机器人行业要卷什么？特斯拉两位工程师的发言，透露了两个重要方向：全身运控与多机协同。"
+      ]
+    },
+    {
+      "id": "auto-ef76358d86",
+      "title": "马斯克：机器人AI真正难题在于海量视觉信息的实时处理",
+      "category": "model",
+      "date": "2027-01-02",
+      "time": "09:20",
+      "source": "36氪",
+      "url": "https://36kr.com/newsflashes/4138271014577664?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "多模态",
+        "机器人"
+      ],
+      "summary": "马斯克回应图灵奖得主、Meta前首席AI科学家杨立昆有关Optimus机器人AI架构的讨论时表示，大型模型难以在足够低的功耗和延迟下实现机器人实时控制。",
+      "body": [
+        "马斯克回应图灵奖得主、Meta前首席AI科学家杨立昆有关Optimus机器人AI架构的讨论时表示，大型模型难以在足够低的功耗和延迟下实现机器人实时控制。真正的技术难题在于对海量视频信息进行语义压缩，并每隔约50毫秒处理一次，以生成足够复杂的指令，协调人形机器人的各项动作。杨立昆此前质疑以大语言模型为核心的机器人技术路线，认为世界模型、JEPA及规划技术更适合机器人。（财联社）"
+      ]
+    },
+    {
+      "id": "auto-5e06f3872d",
+      "title": "产品观察丨做解压生意，AI按摩机器人已经在赚钱了",
+      "category": "industry",
+      "date": "2027-01-02",
+      "time": "09:00",
+      "source": "36氪",
+      "url": "https://36kr.com/p/4137839154292482?f=rss",
+      "featured": false,
+      "tags": [
+        "大模型",
+        "多模态",
+        "融资"
+      ],
+      "summary": "图源/企业 本文约 2400 字，建议阅读 6 分钟 作者丨欧雪 编辑丨袁斯来 机器人除了跳舞,在C端有了个出人预料的用途。又有了新企业。",
+      "body": [
+        "图源/企业 本文约 2400 字，建议阅读 6 分钟 作者丨欧雪 编辑丨袁斯来 机器人除了跳舞,在C端有了个出人预料的用途。又有了新企业。",
+        "投资人和从业者，都习惯了在B端给机器人找场景，工厂、仓库、门店、机场。卖设备，算降本账，替掉多少人工，几年回本。这条路逻辑清晰，账也算得过来。",
+        "但真正面向C端消费者、由机器人直接提供服务的公司，却相当稀少。"
+      ]
+    },
+    {
+      "id": "auto-bc06d2e0a7",
+      "title": "Edge AI Daily 早报（1月2日）",
+      "category": "policy",
+      "date": "2027-01-02",
+      "time": "08:12",
+      "source": "钛媒体",
+      "url": "https://www.tmtpost.com/8260236.html",
+      "featured": false,
+      "tags": [
+        "算力",
+        "安全"
+      ],
+      "summary": "OpenAI与Anthropic接连披露代码/数据误传及隐私测试争议，并引入外部安全评估；Grok 5开启限量测试，谷歌TPU出货预期逼近英伟达。",
+      "body": [
+        "OpenAI与Anthropic接连披露代码/数据误传及隐私测试争议，并引入外部安全评估；Grok 5开启限量测试，谷歌TPU出货预期逼近英伟达。美国《2026年网联汽车安全法案》成法，中国商务部及汽车、机电行业组织坚决反对并将反制。FCC批准英伟达参投的Starcloud太空数据中心，希腊实施欧盟首个15岁社媒禁令，OpenAI公开55篇AI生成科研手稿。"
+      ]
+    },
+    {
+      "id": "auto-9d6f9b26b9",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "category": "model",
+      "date": "2027-01-02",
+      "time": "02:00",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready…",
+      "body": [
+        "Quitting social media is easier said than done.",
+        "But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again."
+      ]
+    },
+    {
+      "id": "auto-b4668e5d12",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "category": "model",
+      "date": "2027-01-02",
+      "time": "00:56",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fr…",
+      "body": [
+        "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years.",
+        "In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider."
+      ]
+    },
     {
       "id": "auto-bfed93f716",
       "title": "12 Big Calls for 2027: The Great Repricing -- A New Year’s Letter from Jany Hejuan Zhao, Founder & CEO of NextFin.AI",
@@ -431,6 +581,42 @@ window.AI_DAILY_DATA = {
       "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
       "body": [
         "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
+      ]
+    },
+    {
+      "id": "auto-e05865924b",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "category": "model",
+      "date": "2026-12-30",
+      "time": "22:28",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal co…",
+      "body": [
+        "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
+        "Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]"
+      ]
+    },
+    {
+      "id": "auto-6bb85a791c",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "category": "model",
+      "date": "2026-12-30",
+      "time": "19:00",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "featured": false,
+      "tags": [
+        "AI"
+      ],
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature…",
+      "body": [
+        "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos.",
+        "In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]"
       ]
     },
     {
@@ -5201,196 +5387,6 @@ window.AI_DAILY_DATA = {
         "媲美科技 文｜赵芮 编辑｜张雨忻 如今，AI语音模型正在变得越来越擅长与人交流。从模仿真人的声音、感知人的语气和情绪，到适时接话、回应，语音模型正在追求从“说得像真人”走向“能像人一样交流”。",
         "不过，目前不少具备自然语音交互能力的模型依赖云端算力运行，用户聊得越多，云端调用费用就越高，因持续的模型调用费用，一些端侧硬件难以拥有这类丰富的语音表现。",
         "如果想让一款手机应用或一台售价百元的AI玩具、家电，以可控成本得到这类语音交互体验，需要如何实现？"
-      ]
-    },
-    {
-      "id": "auto-948c8b3788",
-      "title": "给超市店长戴上头环，一个哈佛「企二代」的AI实验",
-      "category": "model",
-      "date": "2026-12-08",
-      "time": "11:31",
-      "source": "36氪",
-      "url": "https://36kr.com/p/4102969636898567?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "智能体",
-        "机器人"
-      ],
-      "summary": "作者 | 谢芸子 编辑 | 张帆 北京西城区的一家“物美X超值”门店，店长石晓凯多了一顶特殊的“头环”。他每天理货、补货的常规工作，都会以第一人称视角被拍成视频，实时录入系统。",
-      "body": [
-        "作者 | 谢芸子 编辑 | 张帆 北京西城区的一家“物美X超值”门店，店长石晓凯多了一顶特殊的“头环”。他每天理货、补货的常规工作，都会以第一人称视角被拍成视频，实时录入系统。",
-        "这种“头环”的全称是“EGO第一人称多目数采头环”，本质上是具身智能行业的数据采集工具——镜头固定在头部、手腕或眼位，能完整记录执行者视野内的遮挡、距离与操作关系。",
-        "张康融是“中国超市之父”、物美集团创始人张文中之女，本科就读于哈佛大学应用数学专业，之后在清华大学苏世民书院获得硕士学位。在公开报道中，这位“二代”曾在字节跳动就职。"
-      ]
-    },
-    {
-      "id": "auto-425b935e38",
-      "title": "圆桌对话：长效运营——具身智能如何激活新消费赛道？ | 36氪 2026WISE商业之王大会",
-      "category": "industry",
-      "date": "2026-12-08",
-      "time": "11:28",
-      "source": "36氪",
-      "url": "https://36kr.com/p/4101676329616640?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "机器人",
-        "安全"
-      ],
-      "summary": "机器人跨过演示、走向场景的这一年，落地的问题换了一副面孔：过去问「能不能做到」，现在问「敢不敢用、值不值、怎么合作」。",
-      "body": [
-        "机器人跨过演示、走向场景的这一年，落地的问题换了一副面孔：过去问「能不能做到」，现在问「敢不敢用、值不值、怎么合作」。11月26日，WISE2026商业之王大会「具身智能&文商旅」分会场在北京亦庄举行——商场、乐园、酒店的运营方与具身智能企业、投资机构、律所和银行代表坐进同一个会场，把技术趋势放进最具体的消费场景里讨论。",
-        "这场分会场的与众不同之处，在于它聊的不是技术有多强，而是生意怎么成：机器人进商场，是替人还是加岗；成本能不能扛住，出了问题谁负责；当规则与资金的服务体系先于机器人到位，落地才有了前提。",
-        "接下来，36氪将以现场忠实的记录者身份，完整刻录这一天的呼唤与回应——每一个参与产业的角色，都值得被逐字记下。"
-      ]
-    },
-    {
-      "id": "auto-604776084c",
-      "title": "独立游戏不相信AI，也没有拒绝AI | 游戏风向标",
-      "category": "model",
-      "date": "2026-12-08",
-      "time": "11:24",
-      "source": "36氪",
-      "url": "https://36kr.com/p/4102969761367816?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "智能体",
-        "多模态"
-      ],
-      "summary": "文丨二几 比起ChinaJoy这样的综合行业大展，我在WePlay这样的独立游戏展上总是更自在一点。 这里的展位普遍不大，可能只有一两台电脑用于试玩，任何人都能直接走到开发者面前聊几句想法。",
-      "body": [
-        "文丨二几 比起ChinaJoy这样的综合行业大展，我在WePlay这样的独立游戏展上总是更自在一点。",
-        "这里的展位普遍不大，可能只有一两台电脑用于试玩，任何人都能直接走到开发者面前聊几句想法。从业者之间的交流也可以在遛弯过程中完成，或许上一秒还在和朋友聊天，下一秒就会发现，某个全球知名的开发者正站在旁边。",
-        "女王盐偶遇吉田修平 虽然这次展会换了新的场馆，从展商到观众，都难免被场馆里弯弯绕绕的动线折磨。但我还是很喜欢这种松弛感。在场的研发、发行、媒体多多少少都带着工作任务，但大家也都是奔着对游戏热爱而来，没那么重的班味儿。"
-      ]
-    },
-    {
-      "id": "auto-65a0be7c74",
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "category": "model",
-      "date": "2026-12-08",
-      "time": "07:21",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to br…",
-      "body": [
-        "Want AI to order a burrito for you?",
-        "A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery."
-      ]
-    },
-    {
-      "id": "auto-c512dafb7f",
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "category": "industry",
-      "date": "2026-12-08",
-      "time": "05:23",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-      "featured": false,
-      "tags": [
-        "大模型"
-      ],
-      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government…",
-      "body": [
-        "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024."
-      ]
-    },
-    {
-      "id": "auto-fd7d482efd",
-      "title": "合成数据：具身智能的\"预制菜\"，不是\"满汉全席\"",
-      "category": "model",
-      "date": "2026-12-07",
-      "time": "16:17",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8231374.html",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "机器人"
-      ],
-      "summary": "2026年超千亿资本涌入世界模型与合成数据，叙事是\"真机太贵，仿真将取代它\"。本文拆六派玩家、用四十年理论史证明：合成数据能定范围，真机数据定精度。",
-      "body": [
-        "2026年超千亿资本涌入世界模型与合成数据，叙事是\"真机太贵，仿真将取代它\"。本文拆六派玩家、用四十年理论史证明：合成数据能定范围，真机数据定精度。所有热闹都在把\"瞎摸\"变成\"定向摸\"，但定向摸到最后一步，还是得真机自己伸手。"
-      ]
-    },
-    {
-      "id": "auto-b841465dd8",
-      "title": "AI接住大众服务：深夜的猫、晚高峰的充电桩和换不掉的私教",
-      "category": "model",
-      "date": "2026-12-07",
-      "time": "15:58",
-      "source": "36氪",
-      "url": "https://36kr.com/p/4101869747831810?f=rss",
-      "featured": false,
-      "tags": [
-        "智能体"
-      ],
-      "summary": "作者｜王晗玉 编辑｜张帆 凌晨一点，家里的猫突然呕吐，你翻遍搜索引擎越查越慌，但附近的诊所早已下班；晚上八点，你在小区车棚扫码充电，插座没有反应，客服电话占线，而明天一早还要骑车上班；",
-      "body": [
-        "作者｜王晗玉 编辑｜张帆 凌晨一点，家里的猫突然呕吐，你翻遍搜索引擎越查越慌，但附近的诊所早已下班；晚上八点，你在小区车棚扫码充电，插座没有反应，客服电话占线，而明天一早还要骑车上班；花几千块买了六十节私教课，半年里换了四位教练，连一个深蹲都被纠正了四套说法。",
-        "相似的矛盾也体现在产业供给端。在一些新经济领域，专业人才供给跟不上需求增长，服务高峰靠加人算不过账，老师傅的经验随人员流动而流失。",
-        "这些慌乱的、郁闷的、尴尬的瞬间，正被智能体接住。过去两年，大众对AI的印象还停留在聊天；而今年，它真正改变了人们求医、出行、健身的现场。"
-      ]
-    },
-    {
-      "id": "auto-df247fbdea",
-      "title": "Claude多个模型出现错误率上升，Anthropic：正在调查",
-      "category": "model",
-      "date": "2026-12-07",
-      "time": "15:48",
-      "source": "36氪",
-      "url": "https://36kr.com/newsflashes/4101860711646472?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型"
-      ],
-      "summary": "12月7日，Anthropic状态页面显示，Claude多个模型出现错误率上升，官方已启动调查。此次事件影响Claude网页端、Claude API、Claude Code及Claude Cowor…",
-      "body": [
-        "12月7日，Anthropic状态页面显示，Claude多个模型出现错误率上升，官方已启动调查。此次事件影响Claude网页端、Claude API、Claude Code及Claude Cowork等服务；Claude Console、Claude for Government及云平台上的Claude服务目前运行正常。（界面）"
-      ]
-    },
-    {
-      "id": "auto-9f392db4bc",
-      "title": "硅谷一线观察：五大问题看清AI周期的泡沫、监管与下一代｜2026 T-EDGE",
-      "category": "policy",
-      "date": "2026-12-07",
-      "time": "15:16",
-      "source": "钛媒体",
-      "url": "https://www.tmtpost.com/8231445.html",
-      "featured": false,
-      "tags": [
-        "政策"
-      ],
-      "summary": "兴奋与焦虑之外，一个多面的硅谷正在成形。",
-      "body": [
-        "兴奋与焦虑之外，一个多面的硅谷正在成形。"
-      ]
-    },
-    {
-      "id": "auto-83596ab8bf",
-      "title": "深圳头部机器人关节公司完成数亿元融资，三年营收复合增长率超100%｜硬氪首发",
-      "category": "industry",
-      "date": "2026-12-07",
-      "time": "14:28",
-      "source": "36氪",
-      "url": "https://36kr.com/p/4085007142038147?f=rss",
-      "featured": false,
-      "tags": [
-        "大模型",
-        "融资",
-        "机器人"
-      ],
-      "summary": "作者｜黄楠 编辑｜袁斯来 硬氪获悉，机器人关节公司「零差云控」近日完成数亿元C++++轮融资，投资方包括鲁信创投、海汇投资、国元创新、唐兴资本。",
-      "body": [
-        "作者｜黄楠 编辑｜袁斯来 硬氪获悉，机器人关节公司「零差云控」近日完成数亿元C++++轮融资，投资方包括鲁信创投、海汇投资、国元创新、唐兴资本。资金将重点投向核心技术研发，产能扩建及自动化升级，同时推进全球市场渠道搭建与海外业务布局。一苇资本和源式资本等共同担任融资财务顾问。",
-        "零差云控成立于2016年，公司长期聚焦高精度、高可靠性一体化谐波关节模组、磁性编码器的研发与规模化制造，面向工业自动化、医疗手术设备、电力作业、人形与具身智能机器人输出标准化动力单元解决方案，服务全球自动化产业。",
-        "依托全栈自研能力，公司完成从编码器、驱动器、控制算法，到模组结构设计、精密制造与全工况检测的完整能力建设。官方数据显示，2025年营收同比实现100%增长，预计2026年营收达数亿元；其中人形机器人相关订单快速放量，成为重要增长引擎。目前，零差云控已服务下游客户超过2000家，覆盖海内外机器人、医疗、自动化、汽车领域头部企业。"
       ]
     }
   ]
